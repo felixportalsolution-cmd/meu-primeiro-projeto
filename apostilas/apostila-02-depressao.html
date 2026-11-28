@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apostila de Exercícios Psicanalíticos para Depressão — Módulo 02 de 16</title>
+<style>
+  /* ============ DESIGN SYSTEM — SÉRIE SÓBRIO ============ */
+  @page cover{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+  }
+  @page normal{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+    @frame header_frame{ -pdf-frame-content:header_content; left:56pt; width:483pt; top:28pt; height:14pt; }
+    @frame footer_frame{ -pdf-frame-content:footer_content; left:56pt; width:483pt; top:806pt; height:18pt; }
+  }
+
+  body{ font-family:Georgia,"Times New Roman",serif; color:#1c1e21;
+        font-size:10.5pt; line-height:1.6; margin:0; }
+
+  /* ---- Tipografia ---- */
+  h1{ font-size:23pt; line-height:1.25; font-weight:normal; margin:0 0 2mm; color:#1c1e21; }
+  h2{ font-size:14.5pt; font-weight:normal; color:#47566e;
+      border-bottom:0.5pt solid #d8d5cf; padding-bottom:1.8mm; margin:10mm 0 4mm; }
+  h3{ font-size:11.5pt; font-weight:bold; margin:6mm 0 2mm; color:#1c1e21; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  ul{ margin:1mm 0 3mm 6mm; padding:0; }
+  li{ margin-bottom:1.4mm; }
+  em{ font-style:italic; }
+  .kicker{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; letter-spacing:0.18em;
+           text-transform:uppercase; color:#47566e; margin-bottom:2mm; }
+  .small{ font-size:9pt; color:#565b60; }
+
+  /* ---- Cabeçalho e rodapé correntes ---- */
+  #header_content{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+                   letter-spacing:0.14em; text-transform:uppercase; color:#8a8d90; text-align:right; }
+  #footer_content{ font-family:Georgia,serif; font-size:9pt; color:#565b60; text-align:center; }
+
+  /* ---- Capa e contracapa ---- */
+  .cover{ -pdf-page-break:always; padding:38mm 22mm 0; }
+  .cover .module{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.5pt;
+                  letter-spacing:0.22em; text-transform:uppercase; color:#565b60; }
+  .cover .rule{ border-top:1.6pt solid #1c1e21; width:44mm; margin:6mm 0 8mm; }
+  .cover h1{ font-size:30pt; line-height:1.22; }
+  .cover .series{ margin-top:40mm; font-size:9.5pt; color:#565b60; line-height:1.7; }
+  .ficha{ page-break-before:always; padding-top:6mm; }
+  .ficha table{ width:100%; border-collapse:collapse; font-size:9pt; color:#3a3d40; }
+  .ficha td{ padding:1.4mm 0; border-bottom:0.4pt solid #d8d5cf; vertical-align:top; }
+  .ficha td.k{ width:38mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.1em; text-transform:uppercase; color:#47566e; padding-right:4mm; }
+
+  /* ---- Abertura de parte ---- */
+  .part{ page-break-before:always; padding-top:26mm; }
+  .part .num{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:44pt; color:#d8d5cf; line-height:1; }
+  .part h2{ font-size:21pt; color:#1c1e21; border-bottom:none; margin:4mm 0 6mm; }
+  .part p{ max-width:150mm; }
+
+  /* ---- Caixas ---- */
+  .box{ border:0.5pt solid #d8d5cf; border-left:2.2pt solid #47566e;
+        background:#f2f3f7; padding:4mm 5mm 3mm; margin:4mm 0 5mm;
+        page-break-inside:avoid; }
+  .box .label{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.16em; text-transform:uppercase; color:#47566e;
+               display:block; margin-bottom:1.6mm; }
+  .box p{ margin-bottom:2mm; }
+  .box ul{ margin:1mm 0 2mm 5mm; }
+  .box li{ margin-bottom:1.4mm; }
+  .box.care{ border-left-color:#7a3b3b; background:#faf6f5; }
+  .box.care .label{ color:#7a3b3b; }
+  .box.exercise{ background:#fbfbf9; }
+  .box.exercise .label{ color:#1c1e21; }
+  .box.key{ border-left-color:#565b60; background:#f7f6f3; }
+  .box.key .label{ color:#565b60; }
+  .meta{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; color:#565b60; margin-bottom:2mm; }
+
+  /* ---- Registro de escrita guiado ---- */
+  .lines{ border-bottom:0.4pt solid #b9b5ad; height:7mm; margin-bottom:1.5mm; }
+
+  /* ---- Caso clínico ---- */
+  .vignette{ font-style:italic; color:#3a3d40; padding:1mm 6mm; margin:4mm 0;
+             border-left:0.5pt solid #b9b5ad; page-break-inside:avoid; }
+  .vignette p{ margin-bottom:2mm; }
+
+  /* ---- Resumo de seção ---- */
+  .summary{ margin:5mm 0 2mm; padding:2.5mm 0 0; border-top:0.4pt solid #d8d5cf;
+            font-size:9.5pt; color:#565b60; page-break-inside:avoid; }
+  .summary strong{ color:#1c1e21; font-weight:bold; }
+
+  /* ---- Mapa da apostila (índice) ---- */
+  .map table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm; }
+  .map td{ padding:1.6mm 2mm; border-bottom:0.4pt solid #e6e3dd; vertical-align:top; }
+  .map td.n{ width:9mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt;
+             color:#47566e; text-align:right; padding-right:3mm; }
+  .map td.pg{ width:16mm; text-align:right; color:#565b60; font-size:8.5pt; white-space:nowrap; }
+
+  /* ---- Tabelas de conteúdo (diário etc.) ---- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 4mm; }
+  table.grid th{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt; letter-spacing:0.08em;
+                 text-transform:uppercase; color:#47566e; text-align:left;
+                 border-bottom:0.8pt solid #47566e; padding:1.5mm 2mm; }
+  table.grid td{ border-bottom:0.4pt solid #d8d5cf; padding:2mm 2mm; color:#3a3d40; }
+
+  /* ---- Referências ---- */
+  .refs{ font-size:9pt; line-height:1.55; }
+  .refs li{ margin-bottom:2mm; }
+</style>
+</head>
+<body>
+
+<div id="header_content">Módulo 02 · Depressão</div>
+<div id="footer_content"><pdf:pagenumber></div>
+
+<!-- ==================== CAPA ==================== -->
+<section style="page-break-before:always;">
+  <div style="padding-top:38mm;">
+    <div class="module">Módulo 02 de 16</div>
+    <div class="rule"></div>
+    <h1>Apostila de Exercícios<br>Psicanalíticos<br>para Depressão</h1>
+    <div class="series">
+      Formação Psicanalítica para Estudo Independente<br>
+      Série Exercícios Clínicos Aplicados<br><br>
+      <span class="small">Material de estudo — não substitui tratamento clínico.</span>
+    </div>
+  </div>
+</section>
+
+<pdf:nexttemplate name="normal"/>
+<pdf:nextpage/>
+
+<!-- ==================== FICHA ==================== -->
+<section class="ficha">
+  <div class="kicker">Ficha do módulo</div>
+  <h2 style="margin-top:2mm;">Depressão: o módulo 02</h2>
+  <table>
+    <tr><td class="k">Tema</td><td>A depressão como acontecimento psíquico — a perda que se volta para dentro em Freud (<em>Luto e melancolia</em>), a culpa e a reparação em Klein, o valor da depressão em Winnicott, a experiência vivida que Solomon testemunha e a fronteira descritiva do sofrimento normal ao episódio clínico.</td></tr>
+    <tr><td class="k">Para quem</td><td>Estudantes de psicanálise em formação, estudando sozinhos, sem tutor.</td></tr>
+    <tr><td class="k">O que você saberá fazer ao final</td><td>Distinguir tristeza, luto, melancolia e depressão; ler as autocríticas como reproches deslocados; reconhecer culpa e defesa maníaca nos próprios registros; aplicar 14 exercícios graduados de elaboração; reconhecer os sinais que exigem encaminhamento profissional imediato.</td></tr>
+    <tr><td class="k">Tempo de estudo</td><td>8 a 12 sessões de 60 a 90 minutos. Módulo dimensionado para um mês de estudo em ritmo constante.</td></tr>
+    <tr><td class="k">Material necessário</td><td>Caderno exclusivo do curso (ou pasta digital), caneta e um horário fixo e tranquilo de estudo.</td></tr>
+    <tr><td class="k">Fontes do módulo</td><td>Freud (1917 [1915]/2010), Klein (1921–1945/2023), Winnicott (1963/1999), Solomon (2002), Roudinesco (2000), DSM-5-TR (APA, 2023), NICE (NG222, 2022), OMS (2025), Pinheiro et al. (2010), Mendlowicz (2000). Lista completa em Referências.</td></tr>
+  </table>
+
+  <div class="box care" style="margin-top:8mm;">
+    <span class="label">Cuidado e ética — leia primeiro</span>
+    <p>Este material é de estudo. Ele ensina a compreender e elaborar estados depressivos leves e reativos do cotidiano e serve de base de formação para quem atende. Ele <strong>não substitui</strong> psicoterapia, psicanálise, psiquiatria ou atendimento de emergência.</p>
+    <p>Depressão clínica não se enfrenta só com exercício de escrita. Se houver, na sua vida ou na de quem você acompanha: desânimo persistente há mais de duas semanas, perda de peso ou de sono sem causa, desesperança instalada, ideação de morte ou de suicídio, ou incapacidade crescente de trabalhar e cuidar de si — procure um profissional de saúde. Se houver risco imediato, acesse a emergência. No Brasil: <strong>CVV — 188</strong> (ligação gratuita, 24 horas, sigilosa) ou chat em cvv.org.br.</p>
+  </div>
+</section>
+
+<!-- ==================== COMO USAR ==================== -->
+<section style="page-break-before:always;">
+  <div class="kicker">Antes de começar</div>
+  <h2>Como usar esta apostila</h2>
+
+  <p>Você vai estudar sozinho, e este módulo foi escrito para isso: cada conceito é definido antes de ser usado, cada exercício traz instruções completas, tempo estimado e uma saída para quando a escrita travar. Seguindo a sequência, você fará um percurso completo — do conceito psicanalítico ao registro aplicado da própria vida interior.</p>
+
+  <h3>O contrato de aprendizagem</h3>
+  <p>Estudar sozinho exige um acordo simples entre você e o material. A apostila se obriga a: definir cada termo na primeira aparição; nunca remeter a explicação que esteja fora desta apostila; distinguir teoria consolidada, hipótese e analogia. Você se obriga a: escrever. Na depressão mais do que em qualquer outro tema, o registro escrito é o contraponto da memória que o estado deprimido distorce — o caderno guarda o testemunho que a mente, nos dias maus, contesta. O caderno é metade do método.</p>
+
+  <h3>As quatro partes e o ciclo de estudo</h3>
+  <p>O módulo segue um ciclo que se repete: <strong>conceito › cena › exercício › registro › releitura</strong>.</p>
+  <div class="map">
+    <table>
+      <tr><td class="n">I</td><td><strong>Compreender a depressão.</strong> Teoria em oito seções curtas: do vocabulário preciso ao mapa do corpo deprimido, passando por Freud, Klein e Winnicott.</td><td class="pg">8 seções</td></tr>
+      <tr><td class="n">II</td><td><strong>Reconhecer em si.</strong> Quatro instrumentos de auto-observação: diário de humor e energia, mapa de perdas, círculo do retraimento e inventário da voz crítica.</td><td class="pg">4 instrumentos</td></tr>
+      <tr><td class="n">III</td><td><strong>Exercícios graduados.</strong> 14 exercícios em três fases — imersão, articulação e integração — cada um com tempo, instruções e critério de sucesso.</td><td class="pg">14 exercícios</td></tr>
+      <tr><td class="n">IV</td><td><strong>Aprofundar.</strong> Leituras comentadas das fontes primárias e guia de continuidade de estudo.</td><td class="pg">leituras</td></tr>
+      <tr><td class="n">—</td><td><strong>Síntese e revisão.</strong> Mapa do módulo e 10 perguntas de verificação, com chaves de reflexão.</td><td class="pg">revisão</td></tr>
+    </table>
+  </div>
+
+  <h3>Como estudar (regra prática)</h3>
+  <ul>
+    <li><strong>Uma seção ou um exercício por sessão.</strong> Em estado de ânimo baixo, a concentração é o primeiro recurso que escasseia: sessões curtas e frequentes rendem mais que maratonas.</li>
+    <li><strong>Escreva nos dias bons, releia nos dias maus.</strong> O que você registrou num dia claro vale como testemunho nos dias em que nada parece valer.</li>
+    <li><strong>Leia duas vezes.</strong> Na primeira, sem parar. Na segunda, com caneta, marcando o que você discorda ou não entendeu — discordar é parte do método.</li>
+    <li><strong>Não pule a Parte II.</strong> Os exercícios da Parte III dependem dos registros que você fará lá.</li>
+    <li><strong>Respeite os limites.</strong> Se um exercício trouxer sofrimento que não cede, pare, aplique o cuidado da caixa de ética e procure apoio. Parar não é fracasso: é manejo.</li>
+  </ul>
+
+  <div class="box">
+    <span class="label">Uma nota sobre o vocabulário</span>
+    <p>Em português corrente, <em>depressão</em> nomeia de tudo — um dia ruim, uma queda passageira de humor, um diagnóstico psiquiátrico. Nestas páginas, <strong>depressão</strong> designa o fenômeno psíquico como um todo; <strong>luto</strong>, a reação à perda de um objeto real; e <strong>melancolia</strong>, o nome freudiano para o luto que fracassou e se voltou contra o próprio eu. A <strong>depressão clínica</strong>, no sentido dos manuais, será tratada na seção 8. Quando a distinção fizer diferença, ela será marcada no texto.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> sessões curtas, caneta na mão, sequência em ordem — e nos dias maus, releia; não reescreva. Conceito, cena, exercício, registro, releitura.</div>
+</section>
+
+<!-- ==================== ABERTURA ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Abertura</div>
+  <h2>A maré que baixa sem aviso</h2>
+
+  <div class="vignette">
+    <p>“Não é tristeza. Tristeza eu conheço — vem com motivo, passa. Isto é outra coisa: como se a maré baixasse dentro de mim e levasse junto o interesse por tudo. Eu acordo às cinco, bem antes do despertador, e o primeiro pensamento já é uma acusação: o que eu fiz errado, com quem eu falhei, por que os outros conseguem. No trabalho, eu seguro. As pessoas nem notam — uma colega me disse semana passada que eu pareço tranquilo. Eu não sei explicar para ela que apertar cada tecla exige uma decisão. À noite, quando sobra corpo, sobra a voz que diz que tudo isso é covardia, que tem gente passando fome. Eu queria que alguém me explicasse por que eu não consigo querer as coisas que eu, teoricamente, quero.”</p>
+    <p style="text-align:right;">— M., 41 anos.</p>
+  </div>
+
+  <p>O relato acima é uma <strong>ficção ética</strong>: uma cena composta a partir de padrões clínicos bem descritos, sem correspondência com uma pessoa real. Ele está aqui porque contém, em poucas linhas, quase tudo o que este módulo vai tratar: a anedonia que não é tristeza (“o interesse por tudo” que a maré levou), o despertar precoce com pensamento acusatório, o esforço invisível de funcionar (“apertar cada tecla exige uma decisão”), a culpa que se justifica com comparativa (“tem gente passando fome”) e a pergunta de quem perdeu acesso ao próprio desejo (“as coisas que eu, teoricamente, quero”).</p>
+
+  <p>Repare no detalhe mais revelador: M. <em>desempenha</em>. Colegas não notam. A depressão que o módulo vai estudar não é, em sua forma mais frequente, um colapso à vista de todos — é um déficit invisível cobrado em moeda de vontade. E é por isso que ela engana duas vezes: engana os outros, que leem desempenho e concluem saúde; e engana o próprio deprimido, que leem a mesma cena e concluem preguiça, fraqueza, má-fé.</p>
+
+  <p>Este módulo propõe uma inversão de ponto de vista que é o coração da leitura psicanalítica: <strong>a depressão não é, de início, uma pane da vontade — é um trabalho que a psique faz</strong>, com um endereço e uma história. O que parece indolência é, quase sempre, energia inteira consumida num empreendimento que ninguém vê: processar uma perda, sustentar uma culpa, suportar um ódio cuja existência não é permitida. O problema clínico raramente é o fato de o humor estar baixo; quase sempre é o humor baixo que ninguém pode declarar, ou a perda que não tem nome para ser chorada.</p>
+
+  <div class="box key">
+    <span class="label">Chave de leitura do módulo</span>
+    <p>Guarde esta pergunta para o percurso inteiro — você voltará a ela na síntese final:</p>
+    <p><em>O que exatamente se perdeu quando o meu humor caiu — e quem está sendo acusado?</em></p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> a depressão é um trabalho invisível que consome a vontade como combustível. O módulo ensina a ler esse trabalho — não a acelerá-lo, nem a chamá-lo de preguiça.</div>
+</section>
+
+<!-- ==================== PARTE I ==================== -->
+<div class="part">
+  <div class="num">I</div>
+  <h2>Compreender a depressão</h2>
+  <p>Oito seções curtas. Cada uma entrega um conceito, uma cena e um gancho para o estudo prático. Leia com caneta; ao fim de cada seção há um resumo de três a cinco linhas. A Parte I não pede exercícios de execução — pede compreensão. Ela é o mapa que as Partes II e III vão percorrer.</p>
+  <p class="small">Seções: 1. O vocabulário · 2. Luto e melancolia · 3. Klein: a posição depressiva · 4. Winnicott: o valor da depressão · 5. A depressão por dentro · 6. O corpo deprimido · 7. Depressão e mal-estar contemporâneo · 8. Normal e patológico</p>
+</div>
+
+<!-- ===== §1 ===== -->
+<section>
+  <h2>1. O vocabulário: tristeza, luto, melancolia, depressão</h2>
+
+  <p>Comece pela disciplina mínima de qualquer formação: usar as palavras com precisão. Quatro termos circulam nesse território — <strong>tristeza</strong>, <strong>luto</strong>, <strong>melancolia</strong> e <strong>depressão</strong> — e confundi-los tem consequências práticas: leva gente a patologizar um luto normal e, na direção oposta, a naturalizar um episódio clínico que precisa de cuidado.</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Tristeza</strong> é um afeto: uma resposta emocional a uma perda ou frustração, com início, intensidade e fim. <strong>Luto</strong> é um <em>processo</em>: o trabalho psíquico de retirar os investimentos de um objeto perdido — uma pessoa, uma função, um projeto, uma imagem de si. <strong>Melancolia</strong> é o nome freudiano para o que acontece quando esse trabalho fracassa e o objeto perdido é instalado dentro do próprio eu. <strong>Depressão</strong> é o nome corrente, clínico e cotidiano, para os estados em que humor deprimido e perda de interesse dominam a vida — termo-chave que vai do sintoma ao diagnóstico.</p>
+  </div>
+
+  <p>O critério que separa luto de melancolia é, para Freud, surpreendentemente simples: <strong>a autoestima</strong>. Descrevendo o quadro da melancolia — abatimento doloroso, perda de interesse pelo mundo, inibição de toda atividade —, ele observa que o luto profundo exibe <em>os mesmos traços, com exceção de um: nele a autoestima não é afetada</em> (FREUD, 1917 [1915]/2010, p. 127). O enlutado se sente empobrecido, esvaziado, sem interesse — mas não se sente <em>vil</em>. O melancólico, sim: a depreciação recai sobre ele próprio.</p>
+
+  <p>Esse único traço que falta no luto — a queda da autoestima — é o fio condutor do módulo inteiro. Guarde-o: ele volta na seção 2 (de onde vem a depreciação), na Parte II (como registrar a própria voz crítica) e nos exercícios (como confrontá-la).</p>
+
+  <p>A psicanálise brasileira contemporânea consolidou a mesma tripla distinção. Pinheiro et al. (2010) propõem separar, teórico e clinicamente, três fenômenos que o discurso cotidiano funde: a <strong>depressão</strong> como afeto ou sintoma que pode atravessar qualquer estrutura psíquica, o <strong>luto</strong> como processo ligado a uma perda com endereço conhecido, e a <strong>melancolia</strong> como estado marcado pela impossibilidade de elaborar a perda — cada um pedindo um enquadre clínico diferente. Mendlowicz (2000), revisitando Freud a partir de casos clínicos, lembra que o destino de uma perda não está escrito de antemão: a mesma perda pode ser elaborada em luto ou precipitar melancolia — o que decide não é a perda em si, é a economia psíquica que ela encontra.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> tristeza é afeto; luto é processo com endereço; melancolia é o luto que fracassou e virou contra o eu; depressão é o nome guarda-chuva do fenômeno. O teste de Freud: no luto, a autoestima sobrevive.</div>
+</section>
+
+<!-- ===== §2 ===== -->
+<section>
+  <h2>2. Luto e melancolia: a perda que se volta para dentro</h2>
+
+  <p>Em <em>Luto e melancolia</em> — texto de 1915, publicado em 1917 —, Freud monta uma comparação que virou o alicerce de todo o entendimento psicanalítico da depressão. Ele parte do que o luto tem de comum com a melancolia e avança pelo que as distingue. A diferença central, verificada na passagem que a seção 1 registrou, é a autoestima. A pergunta que o texto passa a responder é: de onde vem essa autoagressão que falta no luto normal?</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p>No luto, o exame da realidade constata que o objeto amado não existe mais, e o psiquismo empreende a retirada gradual de todo o investimento que nele estava depositado — esse processo lento e doloroso é o <strong>trabalho do luto</strong>. Na melancolia, o objeto não é reconhecido como perdido: o investimento é retirado, mas não vai para outro objeto — <em>recua e se deposita no próprio eu</em>, que passa a ser tratado como se fosse o objeto abandonado.</p>
+  </div>
+
+  <p>Daí a formulação mais citada do texto: o eu se deixa julgar por uma instância crítica como se fosse o objeto perdido, e <em>a sombra do objeto caiu sobre o eu</em> — de modo que <strong>a perda do objeto se transformou numa perda do eu</strong> (FREUD, 1917 [1915]/2010, p. 133). Leia a frase com atenção, porque ela inverte a leitura ingênua da depressão: o deprimido não está acusando a si mesmo por um erro de cálculo moral. Ele está acusando, com as palavras de si mesmo, um outro — um objeto amado que o decepcionou, abandonou, feriu — só que esse outro já não pode ser acusado de frente, e a acusação precisou de um corpo para se instalar.</p>
+
+  <p>As consequências clínicas são precisas. Primeira: as <strong>autodeclamações do melancólico são reproches deslocados</strong> — “eu sou um fracasso” pode ser a forma que “você me abandonou” tomou depois de atravessar a fronteira do eu. Segunda: quando a acusação se volta para dentro, ela ganha o privilégio de quem fala sem ser contestado — ninguém pode se defender dentro de uma só boca. Terceira, e menos óbvia: a autodepreciação melancólica é <em>prazerosa</em> para uma parte da psique — Freud chama a isso de satisfação sádica da consciência crítica —, o que explica por que a voz crítica não se cansa, e por que simplesmente pedir a ela que pare não funciona.</p>
+
+  <p>Falta ao melancólico algo que o enlutado tem de graça: a <strong>clareza do endereço da perda</strong>. O enlutado sabe de quem está sentindo falta. O melancólico, não — a perda pode ser de uma relação, de um ideal, de uma estima, de uma versão de si mesmo; muitas vezes é uma perda que ninguém ao redor reconheceria como perda. É por isso que um dos primeiros trabalhos clínicos da depressão é <em>historiar</em>: devolver à queda de humor um endereço de perda. A Parte II deste módulo (Instrumento B) começará exatamente aí.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> na melancolia, o investimento do objeto perdido recua e se deposita no eu — a sombra do objeto cai sobre ele. As autocríticas são reproches ao outro, deslocados. O primeiro gesto clínico é devolver um endereço à perda.</div>
+</section>
+
+<!-- ===== §3 ===== -->
+<section>
+  <h2>3. Klein: a posição depressiva, a culpa e a reparação</h2>
+
+  <p>Melanie Klein desloca a depressão do episódio para a <em>estrutura</em>. Para ela, o que Freud descreveu na melancolia é a versão aguda de um momento universal do desenvolvimento: a entrada na <strong>posição depressiva</strong> — assim chamada não porque produza doença, mas porque o sentimento central desse momento é depressivo.</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p>Por volta dos quatro a seis meses, a criança começa a perceber que a pessoa que ela ama e da qual depende é a mesma que ela odeia quando frustrada. Essa descoberta — o objeto único é ambivalente, e eu também sou — produz <strong>culpa</strong>: o medo de ter danificado, pela agressividade fantasiada, o objeto de que dependo. A resposta madura a essa culpa é a <strong>reparação</strong>: o impulso de restaurar, em fantasia e em ato, o objeto danificado. Klein considerava essa mudança a base da moralidade egossintônica — a culpa depressiva pelos danos reais e fantasiados infligidos aos objetos amados (KLEIN, 1921–1945/2023).</p>
+  </div>
+
+  <p>Três desdobramentos importam para o estudo da depressão em adultos.</p>
+
+  <p>Primeiro: <strong>a posição depressiva nunca é concluída</strong>. Ela é reaberta a cada perda, a cada frustração, a cada nova experiência da própria agressividade. Um episódio depressivo na vida adulta pode ser lido, na chave kleiniana, como uma regressão a essa posição que a vida reabriu — com sua culpa, seu luto pelos objetos internos e sua tarefa de reparação pendente.</p>
+
+  <p>Segundo: <strong>a culpa não é o vilão</strong>. Klein insiste que a capacidade de sentir culpa é um marco de desenvolvimento — Winnicott, seu contemporâneo, dirá o mesmo com outras palavras (seção 4). A vilã da história clínica é a <strong>defesa maníaca</strong>: o conjunto de recursos — controle, triunfo, desdém, atividade febril — usados para negar a dependência do objeto e a culpa por ele, em vez de atravessá-las. A pessoa que nunca para, que transforma tudo em conquistas, que ironiza antes de sentir, pode estar exatamente aí: defendendo-se da depressão com movimento — e pagando por isso a impossibilidade de elaborar o que a gerou.</p>
+
+  <p>Terceiro: <strong>reparação é o oposto do auto-elogio</strong>. Reparar não é decidir que afinal “não foi tão ruim”; é retomar o investimento no objeto e no mundo — o gesto concreto de ligar para quem se magoou, retomar o projeto abandonado, cuidar do corpo que foi negligenciado. É também o critério de melhora mais confiável da leitura kleiniana: não a ausência de tristeza, mas o retorno da capacidade de se importar.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> a posição depressiva é um marco universal: perceber que se ama e se odeia o mesmo objeto, e carregar a culpa disso. A defesa maníaca evita a culpa pelo preço de não elaborá-la; a reparação é o caminho real de saída.</div>
+</section>
+
+<!-- ===== §4 ===== -->
+<section>
+  <h2>4. Winnicott: o valor da depressão</h2>
+
+  <p>Winnicott leva a leitura kleiniana ao terreno clínico do dia a dia e afirma algo que soa contraintuitivo: em condições adequadas, <em>a depressão traz dentro de si mesma o germe da recuperação</em> (WINNICOTT, 1963/1999, cap. 5). Quando ele era estudante de medicina, conta, aprendeu isso como dado de observação; a teoria kleiniana deu-lhe o porquê. Se o humor deprimido significa que a culpa está operando — que o indivíduo sentiu o próprio ódio e a própria destrutividade e <em>não se desintegrou</em> —, então há ali um indício de organização, não de ruína: a capacidade de sentir culpa é, para ele, um sinal de desenvolvimento saudável.</p>
+
+  <p>Seu argumento tem uma sequência que vale transcrever em três passos:</p>
+
+  <ul>
+    <li><strong>O humor tem sentido.</strong> Contra a leitura do humor deprimido como ruído sem mensagem, Winnicott sustenta que “o humor e as várias impurezas que conduzem a características patológicas têm, sim, um sentido” — e que a resistência a essa ideia é parte do problema clínico.</li>
+    <li><strong>O humor deprimido marca uma nova experiência da destrutividade que vem com o amor.</strong> A principal causa do humor deprimido, ele escreve, é justamente essa: amar é descobrir-se capaz de destruir, e descobrir-se capaz de destruir obriga a sentir culpa e a elaborá-la. O nevoeiro depressivo — ele usa a imagem de um nevoeiro sobre uma cidade — é o período em que o psiquismo reorganiza seus elementos internos: uma guerra interna sendo negociada.</li>
+    <li><strong>O humor deprimido pode se dissipar com segurança quando a reorganização avança.</strong> O humor diminui de intensidade “e a vida se inicia outra vez, aqui e ali, onde há menos tensões”. A saída da depressão não é um interruptor: é um derretimento desigual — por isso a melhora real costuma ser irregular, com dias bons e dias maus entremeados, e por isso um dia ruim no meio da melhora não desmente a melhora.</li>
+  </ul>
+
+  <p>Winnicott adiciona uma peça que o módulo vai usar nos exercícios: a distinção entre a depressão <em>com</em> e <em>sem</em> investimento. Mesmo em distúrbios afetivos severos, escreve ele, a presença do humor depressivo dá alguma base para acreditar que o eu não está rompido — o sofrimento pressupõe alguém que sofre, e esse alguém está operando. O quadro que deve alarmar mais não é, portanto, o de quem chora e se acusa; é o de quem desaparece do próprio sofrimento. Na prática: na depressão em que a pessoa ainda se debate, há uma aliança de trabalho possível; na que ela abandonou, o primeiro passo é o resgate clínico, não o exercício.</p>
+
+  <p>Fica, desta seção, a inversão de ótica que dá título ao capítulo: a depressão não é apenas o problema — é também a <em>evidência</em> de que algo no sujeito continua funcionando, capaz de culpa, de luto e de reorganização. O módulo não pede que você romanticize o sofrimento; pede que você não o confunda com o fim do funcionamento.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> para Winnicott, o humor deprimido tem sentido e carrega o germe da recuperação: marca a culpa que segue à descoberta da própria destrutividade amando. O nevoeiro se dissipa por regiões — melhora irregular é melhora real.</div>
+</section>
+
+<!-- ===== §5 ===== -->
+<section>
+  <h2>5. A depressão por dentro: o testemunho de quem viveu</h2>
+
+  <p>A teoria diz <em>o que</em> acontece; raramente diz <em>como é</em>. Para a segunda pergunta, a melhor fonte não é metapsicológica: é o testemunho. Andrew Solomon — escritor e pesquisador que atravessou episódios depressivos graves e os transformou em objeto de investigação — reuniu, em <em>O demônio do meio-dia</em>, a própria experiência e centenas de outras em uma anatomia da depressão que cobre o vivido, os tratamentos, o suicídio e a esperança (SOLOMON, 2002).</p>
+
+  <p>Três contribuições do testemunho importam para este módulo — e nenhuma delas substitui a teoria; todas a conferem textura.</p>
+
+  <p>Primeira: <strong>a depressão reordena o tempo</strong>. O vivido depressivo não é “tristeza intensa”; é uma inversão da relação com o tempo — a manhã como ameaça (o dia inteiro à frente), a noite como alívio (o dia acabou), a sensação de que minutos se arrastam e anos não rendem. Quem nunca viveu isso tende a dar conselhos de calendário (“descanse um fim de semana”); o testemunho mostra por que conselho de calendário não alcança uma perturbação da própria experiência do tempo.</p>
+
+  <p>Segunda: <strong>a depressão contraria a vontade na primeira pessoa</strong>. O deprimido não “não quer” — quer querer. A vontade existe como memória e como expectativa alheia (“você devia querer”), mas perdeu acesso ao próprio motor. Essa é a descrição fenomenológica exata do que Freud descreveu em termos econômicos: a energia psíquica está toda recrutada no trabalho interno, e sobra pouco para os investimentos do mundo. “Por que você não simplesmente faz?” é, para essa estrutura, tão inútil quanto pedir a alguém com febre que apenas deixe de ter febre.</p>
+
+  <p>Terceira: <strong>o testemunho tem função clínica</strong>. Solomon registra quantas pessoas depressivas só foram buscar tratamento quando alguém — um amigo, um chefe, um médico — descreveu o que estava vendo sem exigir que fosse nomeado primeiro. Para quem estuda para atender, a lição é dupla: a descrição externa cuidadosa pode ser o primeiro fato objetivo num quadro em que toda a avaliação interna está distorcida; e o registro escrito de si (Parte II deste módulo) funciona como essa testemunha externa nos dias em que a avaliação interna falha.</p>
+
+  <div class="box care">
+    <span class="label">Cuidado e ética</span>
+    <p>Solomon escreve sobre suicídio com honestidade e extensão — e é justamente por isso que esta apostila o indica com parágrafo de aviso: se você está num momento de fragilidade aguda, trate este livro como leitura de segunda fase, junto com um profissional, e não como leitura solitária de madrugada. Material de estudo também pede manejo de dose.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> o testemunho de Solomon completa a teoria onde ela é muda: a depressão reordena o tempo e desconecta a vontade na primeira pessoa. Descrição externa cuidadosa e registro escrito funcionam como testemunha externa.</div>
+</section>
+
+<!-- ===== §6 ===== -->
+<section>
+  <h2>6. O corpo deprimido: sono, apetite, movimento</h2>
+
+  <p>A depressão não acontece “na cabeça” — acontece num corpo, e o corpo é muitas vezes o primeiro a registrar e o último a ser escutado. A clínica reconhece há décadas o conjunto de alterações corporais que acompanham o humor deprimido: sono (insônia de despertar precoce, como a de M. na abertura, ou hipersonia), apetite (perda ou aumento), lentificação psicomotora ou agitação, fadiga permanente, queixas dolorosas difusas e perda de energia para as ações mínimas (APA, 2023).</p>
+
+  <p>A psicanálise lê esse corpo de duas maneiras que não competem entre si.</p>
+
+  <p>A primeira é <strong>econômica</strong>: o corpo é o balanço final da contabilidade de energia. Se grande parte do investimento psíquico foi recrutado para o trabalho interno de processar perda e culpa, o resto do aparelho funciona em racionamento — e os sintomas corporais são o racionamento visível: pesado ao acordar, lento ao decidir, mudo ao desejar. A lentificação não é preguiça; é <em>orçamento</em>.</p>
+
+  <p>A segunda é <strong>semiótica</strong>: o corpo fala o que o discurso não admite. A queixa somática difusa (“dor nas costas, cansaço, estômago”) pode ser a porta de entrada da depressão em culturas e pessoas para quem “estou deprimido” é uma frase proibida ou vergonhosa. Pesquisas em psicanálise e psicossomática documentam esse caminho do afeto para o corpo — o afeto que não encontra representação em palavra procura descarga em órgão (VOLICH, 2022; WARTEL et al., 1993).</p>
+
+  <p>As ciências afetivas acrescentam a camada da <strong>interocepção</strong>: a percepção interna do estado do corpo — batimentos, tensão, respiração — é alterada na depressão e na ansiedade, e essa alteração alimenta o próprio estado (PAULUS; STEIN, 2010). O circuito fecha: o corpo registra o desânimo, a mente lê mal o registro, e a leitura ruim piora o desânimo. Daí um princípio prático dos exercícios deste módulo: <em>escrever o estado do corpo com números e horas, antes de interpretá-lo</em>. Dados brutos são mais estáveis que interpretação quando o humor oscila.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> o corpo é balanço (energia recrutada para o trabalho interno) e é fala (a queixa somática diz o que não pode ser dito). Interocepção alterada fecha o circuito — por isso os registros deste módulo começam pelo corpo medido, não pelo corpo interpretado.</div>
+</section>
+
+<!-- ===== §7 ===== -->
+<section>
+  <h2>7. Depressão e mal-estar contemporâneo</h2>
+
+  <p>Nenhuma apostila de depressão pode ignorar o fato social: o diagnóstico explodiu nas últimas décadas, e a palavra correu do consultório para todos os discursos. Elisabeth Roudinesco analisou esse fenômeno em <em>Por que a psicanálise?</em>, cuja primeira parte se chama precisamente <em>A sociedade depressiva</em>: uma época que, ao medicalizar o sofrimento e reduzir o sujeito a um cérebro a corrigir quimicamente, encena — nas palavras de sua análise — a “derrota do sujeito”, tratando qualquer conflito psíquico como disfunção a eliminar (ROUDINESCO, 2000).</p>
+
+  <p>A leitura psicanalítica da depressão contemporânea, porém, não é anti-psiquiatria. É uma distinção de níveis que convém registrar com precisão:</p>
+
+  <div class="box key">
+    <span class="label">Três níveis, três respostas</span>
+    <ul>
+      <li><strong>Nível biológico.</strong> Há depressões em que o componente biológico pesa — e nelas, medicação adequada prescrita por psiquiatra é cuidado legítimo e às vezes indispensável. Negar isso é dogmatismo; a psicanálise séria não pede para trocar antidepressivo por aforismo.</li>
+      <li><strong>Nível psíquico.</strong> Há sempre uma história singular na perda, na culpa e no modo de se relacionar com os próprios afetos — e essa dimensão não é alcançada pelo tratamento biológico, por mais necessário que ele seja. É o território próprio da psicanálise.</li>
+      <li><strong>Nível social.</strong> Há condições de vida que produzem sofrimento real — precariedade, solidão, violência, trabalho que consome. Chamar isso de “desequilíbrio químico” erra o alvo; chamá-lo só de “falta de resiliência” também. Sofrimento social merece nome próprio e resposta social.</li>
+    </ul>
+  </div>
+
+  <p>A dimensão numérica, ao menos, está bem documentada: as estimativas mais recentes da Organização Mundial da Saúde, apoiadas no Global Burden of Disease, indicam que cerca de 4% da população mundial vive com depressão — aproximadamente 322 milhões de pessoas, com prevalência entre adultos em torno de 5%, maior entre mulheres (OMS, 2025). Depressão figura entre as principais causas de incapacidade no mundo. O estudo do módulo, portanto, não se ocupa de um fenômeno raro ou exótico — ocupa-se de uma das experiências humanas mais comuns e mais mal compreendidas.</p>
+
+  <p>Para o estudo independente, a implicação prática desta seção é uma <strong>higiene de julgamento</strong>: nem medicalizar todo abatimento (a queda de humor é afeto normal, e a seção 8 dará os critérios), nem psicologizar demais um quadro clínico que às vezes precisa de tratamento médico urgente. O erro mais caro nas duas direções é o mesmo: deixar de ver a pessoa que sofre em favor de uma teoria.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> três níveis — biológico (medicação legítima quando indicada), psíquico (território próprio da psicanálise), social (sofrimento com endereço coletivo). Cerca de 4% da humanidade vive com depressão; a higiene de julgamento vale nas duas direções.</div>
+</section>
+
+<!-- ===== §8 ===== -->
+<section>
+  <h2>8. Normal e patológico: a fronteira descritiva</h2>
+
+  <p>Quando a queda de humor passa de “dia ruim” para episódio clínico? A resposta dos manuais — o DSM-5-TR é a referência de trabalho no Brasil — é descritiva: combina sintomas, duração, intensidade e impacto funcional (APA, 2023). Esta apostila segue a regra contratada de não reproduzir critérios diagnósticos integrais; o que ela oferece é a <strong>lógica</strong> da fronteira, em quatro perguntas didáticas.</p>
+
+  <table class="grid">
+    <tr><th>Dimensão</th><th>Faixa comum do sofrimento</th><th>Zona que exige avaliação profissional</th></tr>
+    <tr><td><strong>Duração</strong></td><td>Queda de humor com causa identificável (luto, frustração, esgotamento), oscilando e cedendo em dias ou semanas.</td><td>Sintomas presentes quase todos os dias, a maior parte do dia, por mais de duas semanas seguidas, sem causa clara — ou com causa que já passou e o estado ficou.</td></tr>
+    <tr><td><strong>Conteúdo</strong></td><td>Tristeza com objeto, oscilação entre momentos, capacidade preservada de se alegrar com algo.</td><td>Anedonia global (nada alegra, nem o que sempre alegrou), desesperança sobre o futuro, sentimento de inutilidade ou culpa excessiva.</td></tr>
+    <tr><td><strong>Corpo e função</strong></td><td>Cansaço proporcional ao esforço, sono e apetite oscilando com a vida.</td><td>Alterações persistentes de sono (despertar precoce ou hipersonia), apetite e peso; lentificação ou agitação perceptíveis; queda real de desempenho no trabalho, nos estudos ou nos cuidados básicos.</td></tr>
+    <tr><td><strong>Risco</strong></td><td>Pensamentos de morte como desejo de descanso, passageiros e sem plano.</td><td>Qualquer ideação de suicídio com plano, meio disponível, preparativos ou despedidas — emergência imediata, independentemente do restante do quadro.</td></tr>
+  </table>
+
+  <p>Três comentários sobre a tabela.</p>
+
+  <p>Primeiro: a coluna da direita não descreve “casos perdidos” — descreve <em>quadros que precisam de avaliação</em>, porque a depressão clínica tem tratamento eficaz e quanto antes, melhor. As diretrizes internacionais de tratamento (NICE, 2022) organizam o cuidado por gravidade, escalando da intervenção guiada e das terapias estruturadas, nos quadros leves, até as combinações de psicoterapia e medicação, nos moderados e graves — e todas elas incluem, em algum degrau, as terapias de base psicológica que esta formação estuda.</p>
+
+  <p>Segundo: instrumentos como o <strong>Inventário de Depressão de Beck (BDI-II)</strong> existem justamente para qualificar essa fronteira com medida padronizada — 21 itens que pontuam a gravidade dos sintomas declarados. Ele é instrumento de rastreio e acompanhamento, não de veredito: a aplicação e a interpretação pertencem a profissionais (BECK et al., 1996 — referência na lista final).</p>
+
+  <p>Terceiro, e é o lema desta seção: <strong>a fronteira é descritiva, o sofrimento não é</strong>. Não existe “depressão de verdade” versus “sofrimento que não vale nada”. Existe sofrimento, sempre real, e respostas diferentes para intensidades e riscos diferentes. Quem estuda psicanálise para atender precisa dominar as duas coisas: a tábua descritiva que protege (saber quando encaminhar) e a escuta que singulariza (saber o que cada perda pesa).</p>
+
+  <div class="summary"><strong>Em resumo:</strong> quatro dimensões desenham a fronteira — duração, conteúdo, corpo e função, risco. A zona da direita pede avaliação profissional, e risco suicida pede emergência. A fronteira é descritiva; o sofrimento, nunca.</div>
+</section>
+
+<!-- ==================== PARTE II ==================== -->
+<div class="part">
+  <div class="num">II</div>
+  <h2>Reconhecer em si</h2>
+  <p>Quatro instrumentos de auto-observação. Nenhum deles é teste nem diagnóstico: são lentes. Cada instrumento entrega um dado bruto que os exercícios da Parte III vão transformar em material de elaboração. Dedique a cada instrumento o tempo indicado; os dados que você registrar aqui são a matéria-prima de todo o restante do módulo.</p>
+  <p class="small">Instrumentos: A. Diário de humor e energia · B. Mapa de perdas e mudanças · C. Círculo do retraimento · D. Inventário da voz crítica</p>
+</div>
+
+<section>
+  <h2>Instrumento A — Diário de humor e energia (5 a 7 dias)</h2>
+
+  <p>Este é o registro central do módulo. A regra da seção 6 vale aqui em forma de lei: <em>primeiro o dado, depois a interpretação</em>. Você vai medir duas variáveis, duas vezes por dia, durante 5 a 7 dias — inclusive (e principalmente) nos dias maus.</p>
+
+  <table class="grid">
+    <tr><th>Data</th><th>Manhã — humor 0–10</th><th>Manhã — energia 0–10</th><th>Noite — humor 0–10</th><th>Noite — energia 0–10</th><th>Fato do dia (1 linha, sem análise)</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+
+  <ul>
+    <li><strong>Humor 0–10:</strong> 0 = pior que já sentiu; 10 = melhor que já sentiu. Use a primeira nota que vier — não reponderar.</li>
+    <li><strong>Energia 0–10:</strong> energia física e de iniciativa, não disposição moral. “Energia para levantar e fazer” — mesmo que o fazer tenha sido pouco.</li>
+    <li><strong>Manhã</strong> = nos primeiros 30 minutos depois de acordar. <strong>Noite</strong> = antes de dormir.</li>
+    <li><strong>Fato do dia:</strong> uma linha factual — “reunião às 10; almocei sozinho; liguei para o meu irmão”. Sem análise: a análise vem depois (exercício 3).</li>
+  </ul>
+
+  <p class="small">Se pular um dia, registre “pulou” na linha — a lacuna também é dado (ela costuma dizer algo sobre o dia). Não reconstruir de memória dias passados.</p>
+</section>
+
+<section>
+  <h2>Instrumento B — Mapa de perdas e mudanças (1 sessão + 1 releitura)</h2>
+
+  <p>A leitura de Freud (seção 2) pede que toda queda de humor ganhe um endereço de perda. Este instrumento monta o seu inventário. Regra de participação: <strong>perde aqui também o que não costuma ser chamado de perda</strong> — mudanças, transições, posições sociais, versões de si mesmo.</p>
+
+  <ul>
+    <li>Desenhe uma linha do tempo cobrindo os últimos 3 anos. Marque nela, com palavras-chave, cada perda, fim, mudança ou transição que você identificar: relações (términos, afastamentos, mortes), ocupações (emprego, função, projeto, curso), lugares (mudanças de cidade, de casa), estados do corpo (doença, dor nova, envelhecimento percebido) e imagens de si (“eu era alguém que…”, “eu me via como…”).</li>
+    <li>Ao lado de cada item, anote: <em>foi reconhecido como perda na época?</em> (houve choro, despedida, conversa?) ou <em>passou sem cerimônia</em>?</li>
+    <li>Releia o mapa uma vez, procurando: itens que se acumulam num mesmo período; perdas “sem cerimônia” — que ninguém (nem você) registrou como perda; e a vizinhança temporal entre alguma dessas marcações e o começo dos períodos de humor baixo do seu diário (Instrumento A).</li>
+  </ul>
+
+  <p class="small">Entrega do instrumento: o mapa em si + uma frase de conclusão: “As perdas que não tiveram cerimônia foram…”. Esta frase alimenta o exercício 6.</p>
+</section>
+
+<section>
+  <h2>Instrumento C — Círculo do retraimento</h2>
+
+  <p>A anedonia (seção 8) não é só sentimento: é comportamento. Este instrumento mapeia o que a queda de humor já levou embora — as atividades, pessoas e lugares que você abandonou ou reduziu. É o mapa do espaço que a depressão ocupa na sua vida concreta.</p>
+
+  <ul>
+    <li>Liste as atividades, pessoas e lugares que, antes da piora do humor (use o Instrumento B como referência temporal), faziam parte da sua rotina: os que davam prazer, os que davam sentido, os que eram só hábito bom.</li>
+    <li>Para cada item, marque uma das três colunas: <strong>abandonei</strong> · <strong>reduzi</strong> · <strong>manti</strong>.</li>
+    <li>Para os itens “reduzi”, anote o que restou (“antes 3x/semana, agora só quando insistem”).</li>
+    <li>Feche com a coluna que faltou: para cada item abandonado, anote <em>o que você sente quando lembra dele hoje</em> — nada, alívio, culpa, saudade, vergonha. (O item que produz “nada” merece destaque: a anedonia se revela no “nada”.)</li>
+  </ul>
+
+  <p class="small">Entrega do instrumento: a lista de três colunas + as notas de sensação. Ela alimenta os exercícios 8 e 13.</p>
+</section>
+
+<section>
+  <h2>Instrumento D — Inventário da voz crítica</h2>
+
+  <p>A leitura de Freud (seção 2) sustenta que as autocríticas são reproches deslocados: acusações dirigidas a um outro, instaladas no próprio eu. Este instrumento registra a voz crítica tal como ela fala — antes de qualquer teorização — para que os exercícios possam trabalhá-la.</p>
+
+  <ul>
+    <li>Nos próximos 5 a 7 dias (mesmo período do diário — Instrumento A), anote, <em>no ato</em>, cada frase de autocrítica que passar pela sua cabeça. Sem filtrar: “sou um inútil”, “só eu estrago tudo”, “ninguém aguenta você”.</li>
+    <li>Registre: a frase literal; a situação (o que aconteceu imediatamente antes); a intensidade (0–10).</li>
+    <li>Ao fim do período, leia a lista e responda por escrito: (a) alguma frase parece a fala de alguém — pai, mãe, professor, ex-parceiro? Escreva o nome ao lado; (b) as frases têm algum tipo preferido — ataque à competência, à aparência, à moralidade, ao direito de existir?</li>
+    <li>Por último: <em>como você falaria com um amigo que se acusasse assim?</em> Escreva a resposta em 3 linhas — é a sua régua de contraste (exercício 10).</li>
+  </ul>
+
+  <p class="small">Entrega do instrumento: a lista datada + as duas respostas escritas. Ela alimenta os exercícios 9, 10 e 12.</p>
+</section>
+
+<div class="box care">
+  <span class="label">Cuidado e ética — antes de avançar</span>
+  <p>Os quatro instrumentos pedem contato com material doloroso, e isso pode pesar. Regras de manejo: (1) nenhum instrumento é executado de madrugada, no pico do dia ruim; (2) se a intensidade de um registro passar de 8, pare e retome no dia seguinte; (3) se aparecer ideação de morte ou de se ferir, interrompa todo o trabalho e acione o apoio do quadro de cuidado da ficha inicial (CVV — 188; emergência; profissional de confiança). O estudo é aliado do tratamento — nunca o substituto dele.</p>
+</div>
+
+<!-- ==================== PARTE III ==================== -->
+<div class="part">
+  <div class="num">III</div>
+  <h2>Exercícios graduados</h2>
+  <p>Quatorze exercícios em três fases: <strong>imersão</strong> (1 a 5 — entrar em contato e nomear), <strong>articulação</strong> (6 a 10 — cruzar registros com os conceitos das seções 1 a 8) e <strong>integração</strong> (11 a 14 — transformar o que foi elaborado em movimento real). Cada exercício é autocontido: instruções completas na própria caixa, tempo estimado, o que esperar e o que fazer se travar.</p>
+  <p class="small">Fase 1: exercícios 1–5 · Fase 2: exercícios 6–10 · Fase 3: exercícios 11–14. Os exercícios dependem dos registros da Parte II (Instrumentos A–D).</p>
+</div>
+
+<section>
+  <h2>Fase 1 — Imersão</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 1 — Nomear o estado (sem diagnosticar)</span>
+    <p class="meta">Tempo: 20 min · Material: caderno · Requer: nada</p>
+    <ul>
+      <li>Escreva no topo da página: “Minha depressão, para mim, é…”. Complete em até dez linhas, sem se corrigir.</li>
+      <li>Abaixo: “O que ela levou primeiro foi…”. Dez linhas no máximo. (Interesse, sono, apetite, vontade, fé — o que veio primeiro?)</li>
+      <li>Terceira frase: “Se ela pudesse falar, diria…”. Se vier em branco, escreva o que <em>não</em> diria — o silêncio também informa.</li>
+      <li>Reler o que escreveu uma vez, em voz baixa, como se fosse de outra pessoa.</li>
+    </ul>
+    <p><em>O que esperar:</em> metáforas inesperadas (“é uma maré que baixa”, “é um casaco de chumbo”). Metáfora é informação: anote-a — ela é o material bruto do exercício 14.</p>
+    <p><em>Se travar:</em> comece pelo corpo — descreva a última manhã em que acordou sem vontade, hora por hora, sem interpretar nada.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 2 — O teste da autoestima</span>
+    <p class="meta">Tempo: 25 min · Material: caderno · Requer: seções 1 e 2</p>
+    <p>Freud separou luto de melancolia por um traço: no luto, a autoestima sobrevive. Aplique o teste ao seu estado:</p>
+    <ul>
+      <li>Escreva duas colunas. Coluna “o que ficou vazio”: tudo que você sente como perda, esvaziamento, falta.</li>
+      <li>Coluna “o que virou acusação”: tudo que você sente como culpa, falha, inutilidade, vergonha.</li>
+      <li>Leia as duas colunas e responda por escrito: o peso maior está do lado do vazio (mais perto do luto) ou do lado da acusação (mais perto do quadro que Freud descreveu na melancolia)?</li>
+      <li>Feche com uma frase: “Hoje, a minha queda de humor pesa mais em ___ do que em ___.”</li>
+    </ul>
+    <p><em>O que esperar:</em> respostas mistas — quase ninguém é 100% de um lado só. O objetivo não é se classificar; é perceber <em>onde</em> a energia do sofrimento está depositada. (Se a coluna da acusação estiver muito mais pesada, os exercícios 9 e 12 serão os mais importantes para você.)</p>
+    <p><em>Se travar:</em> pense na última coisa boa que aconteceu com alguém próximo. Você conseguiu alegrar-se de verdade? A resposta já posiciona você na tabela.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 3 — O diário lido (primeira análise)</span>
+    <p class="meta">Tempo: 30 min · Material: caderno + diário (Instrumento A) · Requer: 5 a 7 dias de diário</p>
+    <ul>
+      <li>Releia todas as linhas do diário de uma vez, sem corrigir nada.</li>
+      <li>Trace o gráfico mental das curvas: humor e energia sobem e descem juntos, ou dissociados? (Energia baixa com humor estável é um achado comum e importante — anote se for o seu caso.)</li>
+      <li>Há horário dominante na queda? (Manhã inicial? Fim da tarde? Antes de dormir?) Ele coincide com alguma rotina?</li>
+      <li>Compare a coluna “fato do dia” com as notas: os dias piores têm fatos ruins, ou os fatos são neutros e o humor caiu mesmo assim? (Queda sem fato correspondente é o dado que o exercício 6 vai usar.)</li>
+      <li>Escreva um parágrafo de 5 a 8 linhas intitulado “O padrão que o meu diário mostra”.</li>
+    </ul>
+    <p><em>O que esperar:</em> pelo menos um padrão temporal inédito para você — a depressão também tem relógio. Descobri-lo reduz a sensação de imprevisibilidade que alimenta o desânimo.</p>
+    <p><em>Se travar:</em> compare apenas os dois dias de menor nota e escreva uma única frase em comum.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 4 — O nevoeiro por regiões</span>
+    <p class="meta">Tempo: 20 min · Material: caderno · Requer: seção 4</p>
+    <p>Winnicott usa a imagem de um nevoeiro que cobre uma cidade e se dissipa por regiões, “onde há menos tensões”. Mapeie a sua cidade:</p>
+    <ul>
+      <li>Liste os territórios da sua vida: trabalho/estudo, relações de amizade, família, corpo, casa, lazer, vida interior/espiritual.</li>
+      <li>Para cada território, escreva: neblina total, neblina parcial ou céu limpo — e uma frase de evidência (“trabalho: parcial — rendo, mas sem prazer”; “casa: limpo — cozinho e durmo bem”).</li>
+      <li>Agora, o passo que dá valor ao exercício: para cada território com qualquer grau de céu, escreva <em>o que você investe lá que faz diferença</em>. Onde há investimento, há alavanca — Winnicott diria: onde o humor já se dissipou, é ali que a vida “se inicia outra vez”.</li>
+    </ul>
+    <p><em>O que esperar:</em> a depressão raramente cobre tudo; o exercício produz um mapa de alavancas reais, que os exercícios 11 e 13 vão usar.</p>
+    <p><em>Se travar:</em> comece pelos territórios onde você <em>tem obrigação</em> — eles quase sempre mostram funcionamento, e funcionamento é dado, não fraude.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 5 — O inventário dos “nadas”</span>
+    <p class="meta">Tempo: 20 min · Material: caderno + lista do Instrumento C · Requer: Instrumento C</p>
+    <ul>
+      <li>Abra a lista do círculo do retraimento e isole os itens que receberam a nota “nada” — os que hoje não produzem nem culpa, nem saudade.</li>
+      <li>Para cada um, escreva três linhas: o que essa atividade/pessoa/lugar dava a você antes; o que ocupou o lugar dele depois (se ocupou); o que você sente <em>ao imaginar retomá-lo</em>.</li>
+      <li>Feche com uma frase: “O lugar onde a anedonia trabalhou com mais força foi…”. Não há ação pedida ainda — esta é apenas a fotografia.</li>
+    </ul>
+    <p><em>O que esperar:</em> o “nada” costuma aparecer em itens cuja retomada depende de outras pessoas — o que já informa o padrão relacional da anedonia.</p>
+    <p><em>Se travar:</em> escolha um único item e escreva apenas sobre ele. Um é o suficiente para a sessão de hoje.</p>
+  </div>
+</section>
+
+<section>
+  <h2 style="page-break-before:always;">Fase 2 — Articulação</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 6 — Dar endereço à perda</span>
+    <p class="meta">Tempo: 40 min · Material: caderno + mapa (Instrumento B) · Requer: seção 2 + Instrumento B</p>
+    <ul>
+      <li>Retome a frase de conclusão do Instrumento B: “As perdas que não tiveram cerimônia foram…”.</li>
+      <li>Escolha a perda sem cerimônia mais próxima do início do seu período de humor baixo. Escreva sobre ela como se escreve uma notícia: o que se perdeu, quando, o que mais mudou em cascata a partir daí.</li>
+      <li>Abaixo, uma seção intitulada “O que não pôde ser chorado”: para essa perda, o que impediu o luto na época — falta de tempo, vergonha, medo de desabar, ninguém disponível para ouvir, a sensação de que “não era grave o bastante”?</li>
+      <li>Feche respondendo por escrito à pergunta-chave do módulo: <em>o que exatamente se perdeu quando o meu humor caiu — e quem (ou o quê) está sendo acusado?</em></li>
+    </ul>
+    <p><em>O que esperar:</em> o exercício produz, muitas vezes pela primeira vez, uma frase com endereço: “o meu desânimo começou quando…”. Guardar essa frase literal — ela é o eixo dos exercícios 7 e 11.</p>
+    <p><em>Se travar:</em> volte mais longe no tempo (5, 10 anos). Perdas antigas sem cerimônia costumam organizar as reações atuais.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 7 — A acusação traduzida</span>
+    <p class="meta">Tempo: 30 min · Material: caderno · Requer: seção 2 + frase do exercício 6</p>
+    <p>Freud sustenta que a autodepreciação melancólica é reproche deslocado. Este exercício treina a tradução — no papel, com segurança:</p>
+    <ul>
+      <li>Escolha as três frases mais intensas do seu inventário (Instrumento D).</li>
+      <li>Para cada uma, escreva a tradução especular: <em>se a acusação fosse dirigida à pessoa ou situação de que ela trata, como soaria?</em> (“sou um fracasso” → “você me deixou sem chance de conseguir”; “ninguém aguenta você” → “você nunca me sustentou”).</li>
+      <li>Em frente a cada tradução, escreva: essa acusação ao outro é <em>injusta</em>, <em>parcialmente justa</em> ou <em>justa</em>? Justifique em uma linha.</li>
+      <li>Feche com o registro do que muda quando a frase tem endereço externo — não para transformar o outro em culpado, mas para devolver a acusação ao tribunal em que ela pode ser <em>discutida</em>, e não apenas sofrida.</li>
+    </ul>
+    <p><em>O que esperar:</em> resistência (“isso é egocêntrico”, “não dá para culpar ninguém”). Resistência é dado: anote-a também — ela diz qual parte da acusação ainda não pode ser movida.</p>
+    <p><em>Se travar:</em> trabalhe a frase mais antiga da lista, não a mais intensa; a distância temporal dá espaço de manobra.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 8 — Culpa e reparação: a letra pequena</span>
+    <p class="meta">Tempo: 35 min · Material: caderno · Requer: seção 3 + Instrumento C</p>
+    <p>Klein separa a culpa que elabora (via reparação) da culpa que apenas circula. Teste a diferença no concreto:</p>
+    <ul>
+      <li>Escolha na lista do Instrumento C um item abandonado que carregue culpa (“deixei de ver”, “deixei de fazer”, “deixei de cuidar”).</li>
+      <li>Descreva a culpa em uma frase, sem adjetivos: o dano que você se atribui.</li>
+      <li>Agora o passo kleiniano: escreva <em>três gestos de reparação possíveis</em> para esse dano — concretos, pequenos, datáveis (“retomar o contato com J. por mensagem”; “voltar à natação uma vez nesta semana”; “agradecer o pedido de desculpas que nunca fiz”).</li>
+      <li>Escolha um dos três e marque a data. A reparação kleiniana não é sentimento que vem antes do ato — é ato que produz o sentimento depois.</li>
+    </ul>
+    <p><em>O que esperar:</em> os três gestos vão parecer pequenos demais para o tamanho da culpa. É essa desproporção que o exercício ensina a ler: a culpa melancólica cobra em escala cósmica, a reparação opera em escala cotidiana — e só a segunda produz efeito.</p>
+    <p><em>Se travar:</em> reduza o gesto até ficar quase ridículo de pequeno (“enviar um emoji”). Ridículo e executável vale mais que grandioso e pendente.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 9 — A defesa maníaca auditada</span>
+    <p class="meta">Tempo: 30 min · Material: caderno · Requer: seção 3</p>
+    <p>Nem toda depressão aparece como queda — às vezes ela é o que um movimento frenético evita. Audite a sua atividade:</p>
+    <ul>
+      <li>Descreva a sua semana típica em ocupações. Marque aquelas em que você <em>nunca para</em>: as que são impossíveis de interromper sem desconforto físico.</li>
+      <li>Para cada uma, responda: o que eu sinto se ficar 20 minutos em silêncio, sem tela, sem tarefa? (Se a resposta for desconhecida, o exercício é descobrir — reserve os 20 minutos, uma vez, e registre o que vier.)</li>
+      <li>Abaixo, escreva o que o movimento impede de sentir: “Enquanto eu faço, eu não sinto ___”. Frase literal, lacuna preenchida.</li>
+      <li>Feche sem se acusar: a defesa maníaca não é defeito de caráter — é um pacto que a psique fechou para continuar funcionando. Anote o que o pacto comprou (o que você conseguiu) e o que custou.</li>
+    </ul>
+    <p><em>O que esperar:</em> nos 20 minutos de silêncio, uma onda de impulso para levantar, checar o celular, “já voltar”. Esse impulso é o dado mais rico do exercício — descreva-o em vez de obedecê-lo.</p>
+    <p><em>Se travar:</em> faça a auditoria por memória (última semana de férias, último domingo livre) sem executar os 20 minutos; o registro da impossibilidade de parar já basta para hoje.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 10 — A régua de contraste</span>
+    <p class="meta">Tempo: 25 min · Material: caderno + inventário (Instrumento D) · Requer: Instrumento D completo</p>
+    <ul>
+      <li>Retome a resposta de 3 linhas que você escreveu no Instrumento D: como você falaria com um amigo que se acusasse assim.</li>
+      <li>Releia as suas dez frases de autocrítica mais intensas e, uma a uma, pergunte: esta frase obedece à minha régua — ou à regra que eu isentei o meu amigo de obedecer?</li>
+      <li>Reescreva, com suas palavras, as três frases mais injustas, usando a régua do amigo. Não adocedar: corrigir. “Sou um inútil” pode virar “eu falhei nessa entrega específica e acertei nas três anteriores”.</li>
+      <li>Feche com o registro da diferença de energia: qual lista consome mais — a original ou a revisada?</li>
+    </ul>
+    <p><em>O que esperar:</em> a versão revisada soa “falsa” nos primeiros dias. Falsidade aqui é estranheza de migração — a voz correta ainda não tem moradia. Releitura semanal (exercício 14) resolve a moradia.</p>
+    <p><em>Se travar:</em> escreva a versão revisada em terceira pessoa (“ele falhou na entrega; ele acertou nas anteriores”) — a distância desarma a resistência.</p>
+  </div>
+</section>
+
+<section>
+  <h2 style="page-break-before:always;">Fase 3 — Integração</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 11 — O testemunho externo de si</span>
+    <p class="meta">Tempo: 30 min · Material: caderno + todo o diário · Requer: exercício 6</p>
+    <p>A seção 5 mostrou que a descrição externa cuidadosa pode valer mais que a avaliação interna distorcida. Este exercício fabrica a sua própria testemunha:</p>
+    <ul>
+      <li>Escreva um retrato objetivo de você nos últimos 30 dias, como se descrevesse uma personagem: o que essa pessoa fez (trabalho, cuidados, atos concretos), quanto ela rendeu, o que ela sustentou. Fatos, horas, quantidades.</li>
+      <li>Em seguida, escreva o retrato que a voz crítica daria da mesma personagem (use o Instrumento D).</li>
+      <li>Coloque os dois retratos lado a lado e sublinhe, no segundo, cada afirmação que o primeiro desmente factualmente.</li>
+      <li>Feche com uma frase endereçada a você dos dias maus: “Quando o humor baixar, lê isto: ___”.</li>
+    </ul>
+    <p><em>O que esperar:</em> o primeiro retrato costuma ser desconfortavelmente generoso — é essa desconfortabilidade que marca a distorção da voz crítica. Guardar os dois textos juntos.</p>
+    <p><em>Se travar:</em> peça os fatos a alguém: “o que você me viu fazer neste último mês?” — e registre a resposta sem contestar.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 12 — A reunião das vozes (assento duplo)</span>
+    <p class="meta">Tempo: 40 min · Material: caderno · Requer: exercícios 7 e 10</p>
+    <p>Exercício de integração das duas colunas do exercício 2: a parte que acusa e a parte que se defende. Ambas são você — e nenhuma delas deveria governar sozinha.</p>
+    <ul>
+      <li>Escolha uma acusação central sua (a mais frequente do inventário D).</li>
+      <li>Monte um diálogo escrito em duas colunas: Voz A (a crítica) e Voz B (a parte de você que sustenta os fatos — alimentada pelo exercício 11). A Voz A acusa; a Voz B responde <em>com fatos datáveis</em>, nunca com elogio.</li>
+      <li>Faça a conversa durar pelo menos dez trocas. Não antecipar o desfecho: deixe a Voz A refutar, reforçar, mudar de ângulo — como ela faz de verdade.</li>
+      <li>Feche com um terceiro parágrafo, escrito de fora: o que um observador neutro diria das duas vozes — em quem ele reconheceria razão parcial, o que ficaria de fato em discussão.</li>
+    </ul>
+    <p><em>O que esperar:</em> a Voz A mudará de tática quando contestada com fatos — a acusação moral virá vestida de “preocupação com seu padrão”. É o movimento esperado: refutar também essa rodada, na mesma moeda.</p>
+    <p><em>Se travar:</em> troque as colunas por duas cartas separadas — primeiro a carta da Voz A, depois a resposta da Voz B, um dia depois.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 13 — Retomar por alavanca (protocolo de 2 semanas)</span>
+    <p class="meta">Tempo: 15 min para planejar + 2 semanas de execução · Material: caderno + mapa do Instrumento C · Requer: exercícios 4 e 8</p>
+    <p>Exercício de reparação comportamental, calibrado pela leitura winnicottiana (melhora irregular é melhora real):</p>
+    <ul>
+      <li>Do mapa do Instrumento C, escolha <em>um único</em> item abandonado que esteja num território com qualquer grau de céu limpo (exercício 4) — a alavanca funciona onde já há investimento.</li>
+      <li>Defina a versão mínima da retomada: tão pequena que o dia mais mau do seu diário permitiria executá-la (10 minutos, uma mensagem, um quarteirão a pé).</li>
+      <li>Agende-a em 3 dias da semana, por 2 semanas. Execute <em>na versão mínima</em> mesmo nos dias bons — o protocolo treina regularidade, não intensidade.</li>
+      <li>Registre após cada execução: humor antes (0–10), humor depois (0–10), energia antes, energia depois. Sem esperar relação de causa — só colher a série.</li>
+      <li>Ao fim das 2 semanas, releia a série e escreva: o que os números mostram, e o que a voz crítica diz que eles mostram. As duas leituras, lado a lado.</li>
+    </ul>
+    <p><em>O que esperar:</em> nos dias maus a execução será exatamente a versão mínima — e isso é sucesso do protocolo, não fracasso dele. Um dia pulado não encerra nada: retomada no próximo slot.</p>
+    <p><em>Se travar:</em> reduza a versão mínima à metade e reinicie a contagem. O parâmetro de reduzir é: <em>o que eu executaria hoje, no meu pior dia, em 5 minutos?</em></p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 14 — O mapa final do meu nevoeiro</span>
+    <p class="meta">Tempo: 50 min · Material: caderno + todos os registros do módulo · Requer: todos os anteriores</p>
+    <p>Exercício de fechamento. Ele transforma o percurso em uma página única, escrita para o seu eu futuro:</p>
+    <ul>
+      <li>Título: “O que a minha depressão era — e o que ela não era”. Duas listas de 5 a 7 itens cada, alimentadas por tudo que você registrou: a perda endereçada (exercício 6), as traduções (7), o testemunho externo (11), o padrão dos números (13).</li>
+      <li>Uma metáfora própria: retome a metáfora que você escreveu no exercício 1 e reescreva-a — o que mudou nela depois do percurso?</li>
+      <li>Um plano de manutenção em três itens: o que continuar registrando, qual regra usar nos dias maus (releia; não reescreva), e qual sinal aciona o pedido de ajuda profissional (use a tabela da seção 8 como modelo).</li>
+      <li>Por último, reescreva a resposta à pergunta-chave do módulo — <em>o que se perdeu quando o meu humor caiu, e quem estava sendo acusado?</em> — com o vocabulário que você não tinha na primeira página.</li>
+    </ul>
+    <p><em>O que esperar:</em> este é o documento de síntese do módulo. Ele será a base de releitura no próximo ciclo de estudo — e, se você acompanha ou atender alguém, o modelo de como um percurso escrito se transforma em material clínico.</p>
+    <p><em>Se travar:</em> comece pelas listas — o resto do exercício escreve-se sozinho quando as listas estão fechadas.</p>
+  </div>
+</section>
+
+<!-- ==================== PARTE IV ==================== -->
+<div class="part">
+  <div class="num">IV</div>
+  <h2>Aprofundar</h2>
+  <p>Leituras comentadas das fontes do módulo, na ordem em que renderão mais a quem termina o percurso. Todas as obras listadas existem na base de estudo deste curso ou em fonte acadêmica verificada; a indicação de capítulo dirige a leitura para o que interessa primeiro.</p>
+</div>
+
+<section>
+  <h2>Leituras comentadas</h2>
+
+  <p><strong>1. Freud — <em>Luto e melancolia</em> (1917 [1915]), Obras Completas, v. 12.</strong> Cerca de 20 páginas e o texto mais denso do módulo. Ler duas vezes: na primeira, o quadro descritivo (luto × melancolia, o trabalho do luto); na segunda, o mecanismo (identificação, a sombra do objeto, a satisfação sádica da autocrítica). Acompanhar com o artigo de Mendlowicz (2000), que mostra os destinos clínicos possíveis de uma mesma perda.</p>
+
+  <p><strong>2. Klein — <em>Amor, culpa e reparação</em> (1921–1945/2023).</strong> Não ler de uma vez: começar pelos textos em que Klein descreve a culpa e o impulso de reparação nos primeiros meses de vida e a transição da posição esquizo-paranoide para a depressiva. O que procurar: a distinção entre culpa que elabora e culpa que perseguiria — e por que a defesa maníaca, e não a culpa, é o obstáculo clínico central.</p>
+
+  <p><strong>3. Winnicott — “O valor da depressão” (1963), cap. 5 de <em>Tudo começa em casa</em> (1999).</strong> O texto mais acessível do módulo e o mais útil para a prática cotidiana: o humor com sentido, o nevoeiro que se dissipa por regiões, a depressão como conquista que carrega o germe da recuperação. Ler depois de ter feito os exercícios 4 e 13 — os conceitos serão reconhecidos, e não apenas apresentados.</p>
+
+  <p><strong>4. Solomon — <em>O demônio do meio-dia</em> (2002).</strong> Leitura longa, em capítulos independentes. Começar por “Depressão” e “Tratamentos”; deixar “Suicídio” para um momento estável, como a caixa de cuidado da seção 5 recomenda. O que procurar: como se descreve por dentro o que a teoria descreve por fora — tempo, vontade, vergonha, e o efeito da descrição externa no pedido de ajuda.</p>
+
+  <p><strong>5. Roudinesco — <em>Por que a psicanálise?</em> (2000), primeira parte: “A sociedade depressiva”.</strong> Para situar o fenômeno social: a medicalização do sofrimento, a crítica à redução do sujeito a disfunção, e o lugar que resta à escuta. Ler como contraponto necessário às seções 7 e 8 — e discutir consigo: onde, no seu próprio julgamento, a fronteira entre tratar e escutar se desloca?</p>
+
+  <p><strong>6. Leituras de apoio acadêmico (acesso livre):</strong> Pinheiro et al. (2010), para a distinção teórico-clínica entre depressão, luto e melancolia na psicanálise contemporânea; Mendlowicz (2000), para os destinos do luto com fragmento clínico. Ambos disponíveis na SciELO — endereços na lista de referências.</p>
+
+  <h2>Fontes de referência clínica e científica</h2>
+
+  <ul>
+    <li><strong>DSM-5-TR (APA, 2023):</strong> capítulo de transtornos depressivos — referência para os critérios integrais de episódio depressivo, que esta apostila descreve apenas em lógica didática (seção 8).</li>
+    <li><strong>BDI-II (BECK et al., 1996):</strong> instrumento padronizado de rastreio e acompanhamento de gravidade; mencionado na seção 8. Aplicação e interpretação são ato profissional.</li>
+    <li><strong>NICE NG222 (2022):</strong> diretriz britânica de tratamento da depressão em adultos — panorama atualizado do cuidado por gravidade, do acompanhamento guiado às terapias combinadas.</li>
+    <li><strong>OMS (2025):</strong> dados epidemiológicos atuais sobre prevalência e incapacidade associada à depressão.</li>
+    <li><strong>CVV — 188 / cvv.org.br:</strong> centro de valorização da vida, apoio emocional e prevenção do suicídio, 24 horas, gratuito e sigiloso. Endereçar qualquer pessoa em sofrimento intenso a ele é a primeira conduta de um ambiente clínico responsável.</li>
+  </ul>
+</section>
+
+<!-- ==================== SÍNTESE ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Síntese e revisão</div>
+  <h2>Síntese e revisão</h2>
+
+  <h2 style="font-size:12pt; margin-top:6mm;">O mapa do módulo</h2>
+  <div class="map">
+    <table>
+      <tr><td class="n">1</td><td><strong>Vocabulário.</strong> Tristeza (afeto) · luto (processo com endereço) · melancolia (luto fracassado, voltado ao eu) · depressão (nome guarda-chuva).</td></tr>
+      <tr><td class="n">2</td><td><strong>Freud.</strong> O investimento do objeto perdido recua para o eu: a sombra do objeto cai sobre ele; autocrítica = reproche deslocado; perda do objeto → perda do eu.</td></tr>
+      <tr><td class="n">3</td><td><strong>Klein.</strong> Posição depressiva: ambivalência → culpa → reparação. Defesa maníaca = evitar a culpa pelo preço de não elaborá-la.</td></tr>
+      <tr><td class="n">4</td><td><strong>Winnicott.</strong> O humor tem sentido; a depressão carrega o germe da recuperação; nevoeiro que se dissipa por regiões; melhora irregular é melhora real.</td></tr>
+      <tr><td class="n">5</td><td><strong>Solomon.</strong> Tempo reordenado, vontade desconectada na primeira pessoa; o testemunho externo como primeiro fato objetivo.</td></tr>
+      <tr><td class="n">6</td><td><strong>Corpo.</strong> Balanço econômico (racionamento) + fala somática + interocepção alterada. Primeiro o dado, depois a interpretação.</td></tr>
+      <tr><td class="n">7</td><td><strong>Mal-estar contemporâneo.</strong> Três níveis (biológico, psíquico, social), três respostas. ~4% da população mundial vive com depressão.</td></tr>
+      <tr><td class="n">8</td><td><strong>Fronteira.</strong> Duração, conteúdo, corpo e função, risco. Zona de avaliação ≠ caso perdido. Risco suicida = emergência.</td></tr>
+    </table>
+  </div>
+
+  <h2 style="font-size:12pt;">Dez perguntas de revisão</h2>
+  <p class="small">Responda por escrito, em 3 a 6 linhas cada. Depois, confira com as chaves de reflexão — elas não são gabarito fechado, são o modo de pensar que o módulo ensinou.</p>
+
+  <ol>
+    <li>Qual é o único traço que distingue o luto da melancolia na descrição de Freud — e por que ele importa clinicamente?</li>
+    <li>O que a frase “a sombra do objeto caiu sobre o eu” afirma sobre o destino do investimento do objeto perdido?</li>
+    <li>Por que as autocríticas do estado melancólico são lidas como reproches deslocados? Dê um exemplo de tradução.</li>
+    <li>O que é a posição depressiva em Klein, e por que ela é descrita como marco de desenvolvimento e não como doença?</li>
+    <li>O que é defesa maníaca? Por que a atividade frenética pode ser uma forma de evitar a elaboração da depressão?</li>
+    <li>Em que sentido Winnicott afirma que a depressão “traz dentro de si mesma o germe da recuperação”?</li>
+    <li>Por que a melhora da depressão costuma ser irregular, e por que isso não desmente a melhora?</li>
+    <li>Como o testemunho de Solomon explica por que “por que você não simplesmente faz?” não funciona como incentivo?</li>
+    <li>Quais são as quatro dimensões da fronteira entre sofrimento comum e episódio que exige avaliação profissional?</li>
+    <li>Quais são os três níveis de leitura da depressão contemporânea (seção 7) e a resposta adequada a cada um?</li>
+  </ol>
+
+  <h3>Chaves de reflexão</h3>
+  <ul>
+    <li><strong>Perguntas 1–3:</strong> pense sempre em termos de endereço e destino — onde a acusação mora, para quem ela foi escrita, o que acontece com a energia quando o objeto não pode ser acusado de frente.</li>
+    <li><strong>Perguntas 4–5:</strong> a culpa é capacidade (elaborar), a defesa é fuga (não sentir). O critério de saúde kleiniano não é ausência de culpa, é possibilidade de reparação.</li>
+    <li><strong>Perguntas 6–8:</strong> organização, não ruína; processo, não interruptor; fenomenologia do tempo e da vontade — a depressão muda as condições da ação, não a moralidade de quem não age.</li>
+    <li><strong>Perguntas 9–10:</strong> a tábua descritiva protege (duração, conteúdo, função, risco); a leitura em três níveis impede os dois erros — medicalizar tudo e psicologizar tudo.</li>
+  </ul>
+
+  <div class="box">
+    <span class="label">A pergunta que você levou da abertura</span>
+    <p><em>O que exatamente se perdeu quando o meu humor caiu — e quem está sendo acusado?</em></p>
+    <p>Se você respondeu essa pergunta por escrito em algum momento do percurso — no exercício 6, no 7 ou no 14 —, o módulo cumpriu o seu contrato. Se não respondeu, ela permanece válida: retome o exercício 6 quando o momento permitir.</p>
+  </div>
+</section>
+
+<!-- ==================== REFERÊNCIAS ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Referências</div>
+  <h2>Referências</h2>
+  <ul class="refs">
+    <li>AMERICAN PSYCHIATRIC ASSOCIATION. <em>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</em>. 5. ed., texto revisado. Porto Alegre: Artmed, 2023.</li>
+    <li>BECK, A. T.; STEER, R. A.; BROWN, G. K. <em>Manual do Inventário de Depressão de Beck — BDI-II</em>. San Antonio: Psychological Corporation, 1996. Tradução brasileira: Del Porto Editorial. (Mencionado; não reproduzido neste material.)</li>
+    <li>FREUD, S. Luto e melancolia (1917 [1915]). In: <em>Obras completas</em>, v. 12 (1914–1916). São Paulo: Companhia das Letras, 2010.</li>
+    <li>KLEIN, M. Amor, culpa e reparação e outros ensaios (1921–1945). Tradução André Cardoso. São Paulo: Ubu; Rio de Janeiro: Imago, 2023.</li>
+    <li>MENDLOWICZ, E. O luto e seus destinos. <em>Ágora: Estudos em Teoria Psicanalítica</em>, Rio de Janeiro, v. 3, n. 2, 2000. Disponível em: https://doi.org/10.1590/S1516-14982000000200005.</li>
+    <li>NATIONAL INSTITUTE FOR HEALTH AND CARE EXCELLENCE (NICE). <em>Depression in adults: treatment and management</em>. NICE guideline NG222. London: NICE, 2022. Disponível em: https://www.nice.org.uk/guidance/ng222.</li>
+    <li>ORGANIZAÇÃO MUNDIAL DA SAÚDE (OMS). <em>Depressive disorder (depression)</em>. Fact sheet. Genebra: OMS, 2025. Disponível em: https://www.who.int/news-room/fact-sheets/detail/depression.</li>
+    <li>PINHEIRO, T. et al. Distinção teórico-clínica entre depressão, luto e melancolia. <em>Psicologia Clínica</em>, Rio de Janeiro, v. 22, n. 2, 2010. Disponível em: https://www.scielo.br/j/pc/a/LzCz9LTgtDjNcdT9GXBqdyF/.</li>
+    <li>PAULUS, M. P.; STEIN, M. B. Interoception in anxiety and depression. <em>Brain Structure and Function</em>, v. 214, n. 5-6, p. 451–463, 2010.</li>
+    <li>ROUDINESCO, E. <em>Por que a psicanálise?</em> Rio de Janeiro: Zahar, 2000. Primeira parte: A sociedade depressiva.</li>
+    <li>SOLOMON, A. <em>O demônio do meio-dia: uma anatomia da depressão</em>. Rio de Janeiro: Rocco, 2002.</li>
+    <li>VOLICH, R. M. <em>Psicossomática: de Hipócrates à psicanálise</em>. 8. ed. revista e ampliada. São Paulo: Edgard Blücher, 2022.</li>
+    <li>WARTEL, R. et al. <em>Psicossomática e psicanálise</em>. Rio de Janeiro: Jorge Zahar, 1993.</li>
+    <li>WINNICOTT, D. W. O valor da depressão (1963). In: <em>Tudo começa em casa</em>. Tradução de Paulo Cesar Sandler. São Paulo: Martins Fontes, 1999. cap. 5.</li>
+  </ul>
+
+  <p class="small" style="margin-top:6mm;">Notas de método deste módulo: (1) as citações de Freud seguem a tradução da Companhia das Letras e de Winnicott, a Martins Fontes, verificadas nas edições em PDF da base de estudo; (2) o quadro da seção 8 é descrição didática simplificada — os critérios diagnósticos completos constam apenas do DSM-5-TR; (3) o caso de abertura é ficção ética composta de padrões clínicos, sem correspondência com pessoa real; (4) dados epidemiológicos citados na seção 7 provêm da ficha informativa da OMS e das estimativas do Global Burden of Disease; (5) referências verificadas uma a uma — nenhuma citação de memória.</p>
+</section>
+
+</body>
+</html>

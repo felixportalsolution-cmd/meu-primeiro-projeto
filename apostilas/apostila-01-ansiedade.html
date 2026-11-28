@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apostila de Exercícios Psicanalíticos para Ansiedade — Módulo 01 de 16</title>
+<style>
+  /* ============ DESIGN SYSTEM — SÉRIE SÓBRIO ============ */
+  @page cover{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+  }
+  @page normal{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+    @frame header_frame{ -pdf-frame-content:header_content; left:56pt; width:483pt; top:28pt; height:14pt; }
+    @frame footer_frame{ -pdf-frame-content:footer_content; left:56pt; width:483pt; top:806pt; height:18pt; }
+  }
+
+  body{ font-family:Georgia,"Times New Roman",serif; color:#1c1e21;
+        font-size:10.5pt; line-height:1.6; margin:0; }
+
+  /* ---- Tipografia ---- */
+  h1{ font-size:23pt; line-height:1.25; font-weight:normal; margin:0 0 2mm; color:#1c1e21; }
+  h2{ font-size:14.5pt; font-weight:normal; color:#2f5d62;
+      border-bottom:0.5pt solid #d8d5cf; padding-bottom:1.8mm; margin:10mm 0 4mm; }
+  h3{ font-size:11.5pt; font-weight:bold; margin:6mm 0 2mm; color:#1c1e21; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  ul{ margin:1mm 0 3mm 6mm; padding:0; }
+  li{ margin-bottom:1.4mm; }
+  em{ font-style:italic; }
+  .kicker{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; letter-spacing:0.18em;
+           text-transform:uppercase; color:#2f5d62; margin-bottom:2mm; }
+  .small{ font-size:9pt; color:#565b60; }
+
+  /* ---- Cabeçalho e rodapé correntes ---- */
+  #header_content{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+                   letter-spacing:0.14em; text-transform:uppercase; color:#8a8d90; text-align:right; }
+  #footer_content{ font-family:Georgia,serif; font-size:9pt; color:#565b60; text-align:center; }
+
+  /* ---- Capa e contracapa ---- */
+  .cover{ -pdf-page-break:always; padding:38mm 22mm 0; }
+  .cover .module{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.5pt;
+                  letter-spacing:0.22em; text-transform:uppercase; color:#565b60; }
+  .cover .rule{ border-top:1.6pt solid #1c1e21; width:44mm; margin:6mm 0 8mm; }
+  .cover h1{ font-size:30pt; line-height:1.22; }
+  .cover .series{ margin-top:40mm; font-size:9.5pt; color:#565b60; line-height:1.7; }
+  .ficha{ page-break-before:always; padding-top:6mm; }
+  .ficha table{ width:100%; border-collapse:collapse; font-size:9pt; color:#3a3d40; }
+  .ficha td{ padding:1.4mm 0; border-bottom:0.4pt solid #d8d5cf; vertical-align:top; }
+  .ficha td.k{ width:38mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.1em; text-transform:uppercase; color:#2f5d62; padding-right:4mm; }
+
+  /* ---- Abertura de parte ---- */
+  .part{ page-break-before:always; padding-top:26mm; }
+  .part .num{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:44pt; color:#d8d5cf; line-height:1; }
+  .part h2{ font-size:21pt; color:#1c1e21; border-bottom:none; margin:4mm 0 6mm; }
+  .part p{ max-width:150mm; }
+
+  /* ---- Caixas ---- */
+  .box{ border:0.5pt solid #d8d5cf; border-left:2.2pt solid #2f5d62;
+        background:#f2f6f6; padding:4mm 5mm 3mm; margin:4mm 0 5mm;
+        page-break-inside:avoid; }
+  .box .label{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.16em; text-transform:uppercase; color:#2f5d62;
+               display:block; margin-bottom:1.6mm; }
+  .box p{ margin-bottom:2mm; }
+  .box ul{ margin:1mm 0 2mm 5mm; }
+  .box li{ margin-bottom:1.4mm; }
+  .box.care{ border-left-color:#7a3b3b; background:#faf6f5; }
+  .box.care .label{ color:#7a3b3b; }
+  .box.exercise{ background:#fbfbf9; }
+  .box.exercise .label{ color:#1c1e21; }
+  .box.key{ border-left-color:#565b60; background:#f7f6f3; }
+  .box.key .label{ color:#565b60; }
+  .meta{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; color:#565b60; margin-bottom:2mm; }
+
+  /* ---- Registro de escrita guiado ---- */
+  .lines{ border-bottom:0.4pt solid #b9b5ad; height:7mm; margin-bottom:1.5mm; }
+
+  /* ---- Caso clínico ---- */
+  .vignette{ font-style:italic; color:#3a3d40; padding:1mm 6mm; margin:4mm 0;
+             border-left:0.5pt solid #b9b5ad; page-break-inside:avoid; }
+  .vignette p{ margin-bottom:2mm; }
+
+  /* ---- Resumo de seção ---- */
+  .summary{ margin:5mm 0 2mm; padding:2.5mm 0 0; border-top:0.4pt solid #d8d5cf;
+            font-size:9.5pt; color:#565b60; page-break-inside:avoid; }
+  .summary strong{ color:#1c1e21; font-weight:bold; }
+
+  /* ---- Mapa da apostila (índice) ---- */
+  .map table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm; }
+  .map td{ padding:1.6mm 2mm; border-bottom:0.4pt solid #e6e3dd; vertical-align:top; }
+  .map td.n{ width:9mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt;
+             color:#2f5d62; text-align:right; padding-right:3mm; }
+  .map td.pg{ width:16mm; text-align:right; color:#565b60; font-size:8.5pt; white-space:nowrap; }
+
+  /* ---- Tabelas de conteúdo (diário etc.) ---- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 4mm; }
+  table.grid th{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt; letter-spacing:0.08em;
+                 text-transform:uppercase; color:#2f5d62; text-align:left;
+                 border-bottom:0.8pt solid #2f5d62; padding:1.5mm 2mm; }
+  table.grid td{ border-bottom:0.4pt solid #d8d5cf; padding:2mm 2mm; color:#3a3d40; }
+
+  /* ---- Referências ---- */
+  .refs{ font-size:9pt; line-height:1.55; }
+  .refs li{ margin-bottom:2mm; }
+</style>
+</head>
+<body>
+
+<div id="header_content">Módulo 01 · Ansiedade</div>
+<div id="footer_content"><pdf:pagenumber></div>
+
+<!-- ==================== CAPA ==================== -->
+<section style="page-break-before:always;">
+  <div style="padding-top:38mm;">
+    <div class="module">Módulo 01 de 16</div>
+    <div class="rule"></div>
+    <h1>Apostila de Exercícios<br>Psicanalíticos<br>para Ansiedade</h1>
+    <div class="series">
+      Formação Psicanalítica para Estudo Independente<br>
+      Série Exercícios Clínicos Aplicados<br><br>
+      <span class="small">Material de estudo — não substitui tratamento clínico.</span>
+    </div>
+  </div>
+</section>
+
+<pdf:nexttemplate name="normal"/>
+<pdf:nextpage/>
+
+<!-- ==================== FICHA ==================== -->
+<section class="ficha">
+  <div class="kicker">Ficha do módulo</div>
+  <h2 style="margin-top:2mm;">Ansiedade: o módulo 01</h2>
+  <table>
+    <tr><td class="k">Tema</td><td>A ansiedade como funcionamento da mente — do sinal de angústia de Freud às ansiedades persecutória e depressiva de Klein, o medo do colapso de Winnicott e o corpo ansioso da neurociência afetiva.</td></tr>
+    <tr><td class="k">Para quem</td><td>Estudantes de psicanálise em formação, estudando sozinhos, sem tutor.</td></tr>
+    <tr><td class="k">O que você saberá fazer ao final</td><td>Distinguir medo, ansiedade e angústia; ler a ansiedade como sinal e não apenas como sintoma; reconhecer ansiedade persecutória e depressiva; aplicar 14 exercícios graduados de elaboração; orientar alguém ansioso com precisão e sem alarme.</td></tr>
+    <tr><td class="k">Tempo de estudo</td><td>8 a 12 sessões de 60 a 90 minutos. O módulo foi dimensionado para um mês de estudo em ritmo constante.</td></tr>
+    <tr><td class="k">Material necessário</td><td>Caderno exclusivo do curso (ou pasta digital), caneta e um horário fixo e tranquilo de estudo.</td></tr>
+    <tr><td class="k">Fontes do módulo</td><td>Freud (1916–1917/2014; 1933/2010; 1917/2010), Klein (2023), Winnicott (1963/1994), DSM-5-TR (APA, 2023), NICE (CG113), LeDoux (1996), Panksepp (1998), Paulus e Stein (2010), Andrade et al. (2012), Viana e Andrade (2012). Lista completa em Referências.</td></tr>
+  </table>
+
+  <div class="box care" style="margin-top:8mm;">
+    <span class="label">Cuidado e ética — leia primeiro</span>
+    <p>Este material é de estudo. Ele ensina a compreender e elaborar a ansiedade cotidiana e serve de base de formação para quem atende. Ele <strong>não substitui</strong> psicoterapia, psicanálise, psiquiatria ou atendimento de emergência.</p>
+    <p>Se a sua ansiedade — ou a de alguém que você acompanha — vier acompanhada de desespero persistente, ideação suicida, crises de pânico frequentes ou uso de álcool e remédios para dar conta do dia, procure um profissional de saúde imediatamente. No Brasil: <strong>CVV — 188</strong> (ligação gratuita, 24 horas, sigilosa) ou chat em cvv.org.br.</p>
+  </div>
+</section>
+
+<!-- ==================== COMO USAR ==================== -->
+<section style="page-break-before:always;">
+  <div class="kicker">Antes de começar</div>
+  <h2>Como usar esta apostila</h2>
+
+  <p>Você vai estudar sozinho. Tudo nesta apostila foi escrito para funcionar sem professor: cada conceito é definido antes de ser usado, cada exercício traz instruções completas, tempo estimado e o que esperar dele. Se você seguir a sequência, ao final terá feito um percurso completo — do conceito ao autoconhecimento aplicado.</p>
+
+  <h3>O contrato de aprendizagem</h3>
+  <p>Estudar sozinho exige um acordo simples entre você e o material. De um lado, a apostila se obriga a: definir cada termo na primeira vez que aparecer; nunca pedir um exercício que dependa de explicação dada em outro livro; e honestidade — distinguir o que é teoria consolidada, o que é hipótese e o que é analogia. De outro lado, você se obriga a: escrever. A psicanálise que este módulo ensina não se aprende só lendo; se aprende lendo <em>e registrando</em>. O caderno é metade do método.</p>
+
+  <h3>As quatro partes e o ciclo de estudo</h3>
+  <p>O módulo segue um ciclo que se repete: <strong>conceito › cena › exercício › registro › releitura</strong>.</p>
+  <div class="map">
+    <table>
+      <tr><td class="n">I</td><td><strong>Compreender a ansiedade.</strong> Teoria em oito seções curtas: do vocabulário correto à fronteira entre ansiedade normal e transtorno.</td><td class="pg">6 seções</td></tr>
+      <tr><td class="n">II</td><td><strong>Reconhecer em si.</strong> Quatro instrumentos de auto-observação: diário de ansiedade, mapa de gatilhos, mapa corporal e inventário de esquiva.</td><td class="pg">4 instrumentos</td></tr>
+      <tr><td class="n">III</td><td><strong>Exercícios graduados.</strong> 14 exercícios em três fases — imersão, articulação e integração — cada um com tempo, instruções e critério de sucesso.</td><td class="pg">14 exercícios</td></tr>
+      <tr><td class="n">IV</td><td><strong>Aprofundar.</strong> Leituras comentadas das fontes primárias e guia de continuidade de estudo.</td><td class="pg">leituras</td></tr>
+      <tr><td class="n">—</td><td><strong>Síntese e revisão.</strong> Mapa do módulo e 10 perguntas de verificação, com chaves de reflexão.</td><td class="pg">revisão</td></tr>
+    </table>
+  </div>
+
+  <h3>Como estudar (regra prática)</h3>
+  <ul>
+    <li><strong>Uma seção ou um exercício por sessão.</strong> Não adianta correr: o material rende mais em sessões curtas e frequentes do que em maratonas.</li>
+    <li><strong>Leia duas vezes.</strong> Na primeira, sem parar. Na segunda, com caneta, marcando o que você discorda ou não entendeu — discordar é parte do método.</li>
+    <li><strong>Releia suas anotações antes de avançar.</strong> O que você escreveu ontem é o material de hoje.</li>
+    <li><strong>Não pule a Parte II.</strong> Os exercícios da Parte III dependem dos registros que você fará lá.</li>
+  </ul>
+
+  <div class="box">
+    <span class="label">Uma nota sobre o vocabulário</span>
+    <p>Em português, <em>ansiedade</em> e <em>angústia</em> se misturam no dia a dia. Nestas páginas, <strong>ansiedade</strong> é o nome do tema do módulo (o fenômeno como um todo) e <strong>angústia</strong> é reservada para a tradução psicanalítica da experiência — <em>Angst</em> em Freud. Quando a distinção fizer diferença, ela será marcada no texto.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> sessões curtas, caneta na mão, sequência em ordem. Conceito, cena, exercício, registro, releitura.</div>
+</section>
+
+<!-- ==================== ABERTURA ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Abertura</div>
+  <h2>O aviso que chega antes do perigo</h2>
+
+  <div class="vignette">
+    <p>“É uma coisa antecipada. Eu passo o dia esperando alguma coisa ruim, mas não sei dizer o quê. Travo antes de responder um e-mail importante. Acordo às quatro da manhã com o coração acelerado e o corpo inteiro em prontidão — como se tivesse que dar um resposta imediata a uma pergunta que ninguém fez. Na véspera de férias, em vez de alívio, sinto um mal-estar que eu mesmo acho absurdo. Eu funciono. Trabalho, dou conta de tudo. Mas dá um trabalho enorme dar conta de tudo.”</p>
+    <p style="text-align:right;">— R., 29 anos.</p>
+  </div>
+
+  <p>O relato acima é uma <strong>ficção ética</strong>: uma cena composta a partir de padrões clínicos bem descritos, sem correspondência com uma pessoa real. Ele está aqui porque contém, em poucas linhas, quase todos os elementos que este módulo vai tratar: a antecipação sem objeto definido (“esperando alguma coisa ruim, mas não sei dizer o quê”), o corpo que dispara antes da mente (“o coração acelerado”, “prontidão”), a contradição aparente da férias (o bem que provoca mal-estar) e o custo invisível do funcionamento (“dá um trabalho enorme dar conta de tudo”).</p>
+
+  <p>Repare em um detalhe. R. <em>funciona</em>. Não há colapso, não há incapacidade visível. Há uma vida inteira sendo paga com um imposto extra, cobrado em moeda de tensão. Essa é a forma mais comum da ansiedade — e também a mais subestimada, porque chama pouco a atenção de fora.</p>
+
+  <p>Este módulo propõe uma inversão de ponto de vista que é o coração da leitura psicanalítica: <strong>a ansiedade não é, de início, um defeito do aparelho psíquico — é um aviso dele</strong>. Um aviso que usa o corpo como papel e que, quando não é decifrado, se repete cada vez mais alto. O problema clínico raramente é o aviso em si; quase sempre é o aviso que ninguém escuta, ou o aviso que passou a soar a toda hora, sem diferença entre perigo e não-perigo.</p>
+
+  <div class="box key">
+    <span class="label">Chave de leitura do módulo</span>
+    <p>Guarde esta pergunta para o percurso inteiro — você voltará a ela na síntese final:</p>
+    <p><em>O que exatamente a minha ansiedade está anunciando — e para quem?</em></p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> a ansiedade é um aviso que usa o corpo como papel. O módulo ensina a ler o aviso — não a abafá-lo, nem a segui-lo às cegas.</div>
+</section>
+
+<!-- ==================== PARTE I ==================== -->
+<div class="part">
+  <div class="num">I</div>
+  <h2>Compreender a ansiedade</h2>
+  <p>Seis seções curtas. Cada uma entrega um conceito, uma cena e um gancho para o estudo prático. Leia com caneta; ao fim de cada seção há um resumo de três a cinco linhas. A Parte I não pede exercícios de execução — pede compreensão. Ela é o mapa que as Partes II e III vão percorrer.</p>
+  <p class="small">Seções: 1. O vocabulário · 2. O sinal · 3. As três faces · 4. De que se teme · 5. Klein: duas ansiedades · 6. Winnicott: o colapso · 7. O corpo ansioso · 8. Normal e patológico</p>
+</div>
+
+<!-- ===== §1 ===== -->
+<section>
+  <h2>1. O vocabulário: medo, ansiedade, angústia</h2>
+
+  <p>Comece pela disciplina mínima de qualquer formação: usar as palavras com precisão. Três termos circulam nesse território — <strong>medo</strong>, <strong>ansiedade</strong> e <strong>angústia</strong> — e a diferença entre eles não é pedantaria. É a diferença entre um perigo presente e um perigo esperado.</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Medo</strong> é a resposta a um perigo <em>identificado e presente</em>: o cão solto, o freio do carro. <strong>Ansiedade</strong> é a mesma resposta, mas dirigida a um perigo <em>esperado, incerto ou interno</em>. <strong>Angústia</strong> (<em>Angst</em>) é o nome que a psicanálise dá ao estado afetivo de desprazer acompanhado de descarga corporal — coração, respiração, tensão — que marca essa espera.</p>
+  </div>
+
+  <p>Freud fez dessa distinção um critério clínico. Nas <em>Conferências introdutórias</em>, ele separa a <strong>angústia realista</strong> — reação proporcional a um perigo externo de fato — da <strong>angústia neurótica</strong>, que surge quando o perigo é interno, inconsciente, ou quando a reação é desproporcional ao que a situação oferece (FREUD, 1916–1917/2014).</p>
+
+  <p>O ponto delicado, e Freud foi explícito, é que essa fronteira não é tão firme quanto parece. A angústia realista tem algo de irracional — ninguém calcula perigos com precisão — e a neurótica guarda sempre um elo, por escondido que seja, com um perigo real de outrora. A diferença é de <em>relação</em> com o perigo, não de natureza.</p>
+
+  <div class="vignette">
+    <p>Dois caminhantes veem pegadas na mata. Para o inexperiente, as pegadas nada informam. Para o experiente, denunciam a proximidade de um animal feroz. O que assusta não é a pegada — é a leitura que o aparelho psíquico faz dela (FREUD, 1916–1917/2014).</p>
+  </div>
+
+  <p>Guarde a cena: ela volta na próxima seção, agora com nome técnico. Por ora, feche com o vocabulário em ordem: <em>medo</em> pergunta “o que é isso?”; <em>ansiedade</em> pergunta “o que pode vir a ser isso?”; <em>angústia</em> é o corpo respondendo antes que a pergunta tenha resposta.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> medo tem objeto presente; ansiedade, objeto esperado ou interno; angústia é a descarga que acompanha a espera. Freud separa angústia realista (perigo externo) e neurótica (perigo interno ou reação desproporcional) — mas a fronteira é de relação, não de natureza.</div>
+</section>
+
+<!-- ===== §2 ===== -->
+<section>
+  <h2>2. O sinal de angústia: o aviso que protege</h2>
+
+  <p>Freud voltou ao tema no fim da vida e revisou sua própria teoria — um bom sinal de trabalho sério: quem revisa está pensando. Nas <em>Novas conferências</em>, a 32ª conferência (“Angústia e instintos”, 1933) consolida a ideia mais útil deste módulo inteiro (FREUD, 1933/2010).</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Angústia automática</strong> é a descarga total: o psiquismo tomado pelo afeto, sem freio — como em um susto. <strong>Sinal de angústia</strong> é a versão mínima e controlada da mesma descarga: um pequeno aviso interno que o Eu emite diante de um perigo previsto, permitindo que ele se prepare — evitar, fugir, defender, buscar ajuda.</p>
+  </div>
+
+  <p>Leia de novo a cena das pegadas, agora com o conceito em mãos. O navegante experiente olha uma nuvem pequena e lê, nela, a aproximação de um furacão. A nuvem não é o furacão; é o sinal dele. O sinal de angústia funciona assim: uma pequena dose de desprazer que evita a grande. Quem não emite o sinal é pego pelo evento em cheio — é a angústia automática, a do susto, a do trauma.</p>
+
+  <p>Freud chega a formular o critério do outro lado: quanto mais a reação de angústia se reduz a um mero estágio inicial, a um sinal, tanto mais o restante do funcionamento psíquico permanece livre para agir sobre a situação (FREUD, 1916–1917/2014). Traduzindo: <strong>o ideal não é a ausência de ansiedade — é a ansiedade que fica pequena o bastante para avisar sem paralisar</strong>.</p>
+
+  <p>Esta é a inversão que sustenta o módulo. Ansiedade não é ruído a eliminar; é informação mal endereçada. O objetivo do trabalho psicanalítico não é silenciar o aviso, mas restituí-lo ao seu endereço: descobrir <em>de que</em> ele avisa. Quando isso acontece, a mesma energia que produzia tensão vira orientação.</p>
+
+  <div class="box key">
+    <span class="label">Consequência prática</span>
+    <p>Um pouco de ansiedade diante de uma prova, de uma cirurgia ou de uma decisão é <strong>sinal funcionando</strong>. Ansiedade que não cessa, que não se liga a nada específico e que toma o corpo inteiro é <strong>sinal desconectado</strong> — e é ela que as próximas seções vão rastrear até a origem.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> angústia automática é descarga total; sinal de angústia é a versão mínima que prepara o Eu. O objetivo do trabalho não é eliminar a ansiedade, mas devolver-lhe endereço: um sinal pequeno que avisa protege; um sinal tomado por inteiro, paralisa.</div>
+</section>
+
+<!-- ===== §3 ===== -->
+<section>
+  <h2>3. As três faces da angústia neurótica</h2>
+
+  <p>Freud descreveu a angústia neurótica em três formas de apresentação, na mesma 32ª conferência. Vale conhecê-las não para diagnosticar — diagnóstico é trabalho do clínico diante de um caso —, mas para reconhecer em si e nos relatos que você lerá, as três maneiras pelas quais o sinal desconectado costuma aparecer (FREUD, 1933/2010).</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Angústia flutuante</strong> é a angústia geral, não fixada a nenhum conteúdo, pronta para se ligar a qualquer possibilidade nova — é a “esperando alguma coisa ruim, sem saber o quê” do relato de R. <strong>Fobia</strong> é a mesma angústia firmemente presa a um objeto ou situação determinados. <strong>Angústia em crise</strong> é a irrupção súbita e intensa, com forte participação do corpo, sem perigo externo que a justifique.</p>
+  </div>
+
+  <p>Note a lógica interna das três formas: é sempre a <em>mesma</em> angústia, variando o endereço. Na flutuante, sem endereço — espalha. Na fobia, com endereço único e fixo — condensa. Em crise, sem endereço e em dose alta — explode. Compreender isso muda a pergunta clínica: em vez de “por que tenho medo de elevador?”, o analista pergunta “por que a minha angústia escolheu o elevador como endereço?”.</p>
+
+  <p>Essa pergunta sobre o <em>endereço</em> é uma das maiores contribuições da leitura psicanalítica ao tema. O conteúdo aparente da fobia — cão, altura, elevador, sangue — raramente é o conteúdo profundo. É a roupa que a angústia vestiu, muitas vezes por razões que a história de vida de cada um explica melhor do que qualquer catálogo de objetos temidos.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> a angústia neurótica aparece em três formas — flutuante (sem endereço), fóbica (endereço fixo) e em crise (endereço nenhum, dose alta). A mesma energia, três distribuições. A pergunta psicanalítica não é só “o que você teme?”, mas “por que a angústia escolheu esse endereço?”.</div>
+</section>
+
+<!-- ===== §4 ===== -->
+<section>
+  <h2>4. De que se teme: as situações de perigo e o desamparo</h2>
+
+  <p>Se a angústia tem endereços variados, qual é o endereço último? A que perigo, no fundo, todos esses sinais se referem? Freud respondeu com uma lista de <strong>situações de perigo</strong>, ordenadas pelo desenvolvimento humano — e essa lista é, provavelmente, o conteúdo mais aplicável desta seção.</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Situações de perigo</strong> são os padrões de ameaça que marcam cada época do desenvolvimento psíquico. Cada etapa da vida tem seu perigo característico; as anteriores permanecem ativas nas camadas mais antigas da mente. No núcleo de todas está a <strong>situação de desamparo</strong> (<em>Hilflosigkeit</em>): a experiência do bebê que não pode, por si, suprir nenhuma de suas necessidades — fome, frio, dor — e depende inteiramente de um outro.</p>
+  </div>
+
+  <p>A ordem freudiana, da mais arcaica à mais madura, pode ser resumida assim:</p>
+  <ul>
+    <li><strong>Desamparo psíquico</strong> — o perigo do início da vida: a excitação interna sem contenção externa (fome, dor, choro sem resposta).</li>
+    <li><strong>Perda do objeto</strong> — o temor de ficar sem a figura de quem depende; a mãe que sai de vista.</li>
+    <li><strong>Perda do amor do objeto</strong> — a pessoa está ali, mas o amor pode se retirar; o medo da rejeição.</li>
+    <li><strong>Castração</strong> — na formulação freudiana, o medo ligado às ameaças pulsionais e às interdições que recaem sobre elas.</li>
+    <li><strong>Culpa do Super-eu</strong> — o perigo que a consciência moral representa: ser condenado por dentro.</li>
+  </ul>
+
+  <p>Freud era claro: cada época do desenvolvimento tem o seu determinante de angústia, isto é, a sua situação de perigo adequada; e o perigo do desamparo psíquico corresponde ao estágio de imaturidade inicial do Eu (FREUD, 1933/2010). A consequência teórica é enorme: <strong>a mente adulta continua contendo um bebê que uma vez se desamparou</strong>, e as situações de perigo antigas não são abandonadas — acumulam-se. Por isso um adulto competente pode tremer diante de uma crítica: sobre a situação presente (perigo realista, pequeno) foi sobreposto o perigo antigo da perda do amor do objeto (desamparo, enorme).</p>
+
+  <p>E há a camada fundante: para Freud, a vivência do nascimento — a primeira grande congestão de excitação sem descarga possível — é o protótipo de toda situação de angústia (FREUD, 1933/2010). Discutida até hoje, a hipótese tem valor mesmo para quem não a aceita literalmente: ela afirma que a ansiedade tem <em>uma forma original</em>, um primeiro template de “excesso de excitação sem saída”, que as situações posteriores reativam.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> no núcleo da ansiedade está o desamparo — a experiência de depender inteiramente de um outro. As situações de perigo se acumulam pelo desenvolvimento (desamparo, perda do objeto, perda do amor, castração, culpa). A mente adulta contém todas elas; as antigas não expiram.</div>
+</section>
+
+<!-- ===== §5 ===== -->
+<section>
+  <h2>5. Klein: as duas grandes ansiedades</h2>
+
+  <p>Melanie Klein observou bebês e crianças pequenas e desencontrou algo que Freud, centrado nas fases posteriores do desenvolvimento, não havia posto em primeira linha: a vida psíquica começa cedo demais para conhecer mundo sem angústia. Para Klein, o psiquismo nasce em meio a duas grandes famílias de ansiedade, que se alternam e se mesclam pela vida afora (KLEIN, 2023).</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Ansiedade persecutória</strong> é o medo de ser atacado, invadido ou aniquilado de fora para dentro — a ameaça vem de um <em>perseguidor interno</em>. <strong>Ansiedade depressiva</strong> aparece quando a criança começa a reconhecer o objeto amado como pessoa inteira, boa e má ao mesmo tempo: o medo muda de forma — passa a ser o temor de ter <em>danificado</em>, pela própria agressividade, aquilo que mais se ama.</p>
+  </div>
+
+  <p>Em termos de experiência: a ansiedade persecutória pergunta <em>“o que aquilo vai fazer comigo?”</em>; a depressiva pergunta <em>“o que eu fiz com aquilo que amo?”</em>. A primeira gera defesa, fuga, ataque; a segunda gera culpa — e, no melhor dos casos, <strong>reparação</strong>: o desejo de restaurar o objeto danificado. Klein insistiu que a culpa depressiva não é patológica em si; é o motor moral do cuidado. O problema começa quando a culpa é intolerável e vira desespero, ou quando a reparação é impossível.</p>
+
+  <p>No caso clínico da pequena Rita, Klein descreveu uma relação com a mãe dominada por duas grandes fontes de ansiedade: o medo persecutório — a mãe representada como figura aterrorizante e retaliadora — e, ao mesmo tempo, o amor por ela como objeto bom e indispensável (KLEIN, 2023, p. 562). O quadro é desconfortável e reconhecível: a mesma pessoa interna é ao mesmo tempo a ameaça e o porto. Muita ansiedade adulta em vínculos íntimos — medo de abandonar, medo de ser abandonado, ciúme, necessidade de controle — pode ser lida nesse entrelaço entre temer e amar a mesma figura interna.</p>
+
+  <p>Para o estudo deste módulo, guarde o gancho prático: quando a ansiedade vem acompanhada de um <em>perseguidor interno</em> (a voz que acusa, o juiz que não cessa), o eixo kleiniano da persecutoriedade ilumina; quando vem acompanhada de <em>culpa e temor de dano</em> (mede de ter magoado, de perder por ter sido ruim), o eixo depressivo ilumina. As duas famílias pedem trabalhos distintos — e os exercícios 6 e 7 da Parte III abordam cada uma.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> Klein distingue ansiedade persecutória (medo do ataque interno — “o que vão fazer comigo?”) e ansiedade depressiva (temor de danificar o que se ama — “o que eu fiz?”). A culpa depressiva, quando elaborável, move a reparação; quando intolerável, engessa. Medo e amor pela mesma figura interna é a marca do emaranhado.</div>
+</section>
+
+<!-- ===== §6 ===== -->
+<section>
+  <h2>6. Winnicott: o medo do colapso</h2>
+
+  <p>Winnicott, pediatra convertido em analista, escreveu em 1963 um texto curto e perturbador sobre um medo que aparece em pacientes que, vistos de fora, “colapsaram” por nada: o <em>medo do colapso</em>. Sua tese é uma das mais citadas da clínica da ansiedade (WINNICOTT, 1963/1994).</p>
+
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>O medo do colapso é o medo de um acontecimento passado que ainda não foi experienciado.</strong> O colapso temido já ocorreu — em geral em uma idade em que a criança não tinha recursos psíquicos para registrá-lo como experiência própria. Ele ficou em depósito, não assimilado, e a vida inteira é gasta esperando que ele aconteça — ou evitando a situação que o reativaria.</p>
+  </div>
+
+  <p>A formulação parece um paradoxo de propósito: como temer algo passado? A resposta de Winnicott é que “passado” aqui significa <em>ocorrido mas não vivido</em>. A experiência aconteceu — uma perda, um abandono, uma dor sem resposta — mas não pôde ser sentida como experiência, porque não havia quem a comportasse. Winnicott chama esse alguém de <strong>ambiente facilitador</strong>: a mãe (e depois o analista, e depois qualquer vínculo suficientemente bom) que <strong>contém</strong> — sustenta, segura, dá continência — o que o bebê não pode conter sozinho.</p>
+
+  <p>Daí decorre a ideia clínica mais operante desta seção: a angústia do adulto que “teme desmoronar” pode ser a busca, repetida e disfarçada, da <strong>continência que faltou</strong>. Não é um pedido de solução — é um pedido de companhia para descer até onde o colapso aconteceu e, enfim, <em>experienciá-lo</em>, agora com apoio. Por isso a simples tranquilização (“vai ficar tudo bem”) raramente toca essa ansiedade: ela não é um erro de cálculo sobre o futuro, é uma memória esperando condições para acontecer.</p>
+
+  <div class="box key">
+    <span class="label">Eco kleiniano</span>
+    <p>Note a conversa entre as teorias: Klein descreve <em>de que</em> a angústia é feita (perseguição e culpa); Winnicott descreve <em>o que</em> a angústia pede (um ambiente que contenha). Freud, como você viu na seção 4, descreve <em>quando</em> ela se forma (nas situações de perigo, desde o desamparo). As três se encaixam sem se excluir.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> para Winnicott, o medo do colapso é medo de um acontecimento passado que ainda não foi experienciado — uma dor ocorrida sem quem a contivesse. A angústia que “espera o pior” pode ser, no fundo, o pedido da continência que faltou. Tranquilizar não toca; conter, sim.</div>
+</section>
+
+<!-- ===== §7 ===== -->
+<section>
+  <h2>7. O corpo ansioso: o que a neurociência afetiva mostra</h2>
+
+  <p>A leitura psicanalítica ganha em precisão quando conversa com a neurociência — e a ansiedade é o melhor ponto de encontro. Aqui não há concorrência entre as disciplinas: a neurociência descreve <em>o circuito</em>; a psicanálise, <em>o sentido</em>. Juntas, elas explicam por que a ansiedade chega pelo corpo antes de chegar pela palavra.</p>
+
+  <p>Joseph LeDoux mapeou, em estudos de condicionamento do medo, duas vias pelas quais um estímulo ameaçador chega à amígdala — o núcleo do sistema de defesa no cérebro (LEDOUX, 1996):</p>
+
+  <div class="box">
+    <span class="label">Conceito — as duas vias</span>
+    <p><strong>Via curta (tálamo › amígdala)</strong>: rápida, grosseira, sem passagem pelo córtex. Reage ao contorno do perigo em milissegundos — “era uma cobra? era um mangue?”. <strong>Via longa (córtex › amígdala)</strong>: mais lenta, mas detalhada; permite reavaliar, contextualizar, distinguir cobra de mangue.</p>
+  </div>
+
+  <p>A consequência é direta para a experiência ansiosa: <strong>o corpo dispara pela via curta antes que a via longa tenha tempo de analisar</strong>. Coração acelerado, ombros duros, respiração curta — e só depois a pergunta “por que estou assim?”. Isso explica algo que todo ansioso sabe na pele: não se “pensa rápido o bastante” para impedir o corpo de reagir. A regulação vem depois — e é treinável (como no exercício 13).</p>
+
+  <p>Jaak Panksepp, fundador da neurociência afetiva, mapeou nos mamíferos sistemas emocionais básicos de longa evolução e identificou entre eles o <strong>sistema FEAR</strong> — o circuito das fontes do medo e da ansiedade no cérebro, com nós no núcleo amigdaloide e em estruturas do tronco e do hipotálamo, que organiza as respostas de defesa: congelar, fugir, atacar (PANKSEPP, 1998, cap. 11). Dois pontos merecem destaque. Primeiro: <em>medo e ansiedade compartilham circuito</em> — o que os diferencia não é a máquina, mas a presença ou ausência do objeto. Segundo: o sistema responde não apenas a estímulos externos, mas a <em>sinais aprendidos</em> que os antecedem — aí está a ponte com a psicanálise: os “sinais” que LeDoux e Panksepp descrevem fisicamente são os mesmos avisos antecipatórios que Freud chamou de sinal de angústia.</p>
+
+  <p>Por fim, o corpo <em>sentido</em> de dentro. Martin Paulus e Murray Stein revisaram o papel da <strong>interocepção</strong> — a percepção dos sinais internos do corpo (batimentos, respiração, vísceras) — na ansiedade: em pessoas ansiosas, o sinal corporal chega amplificado e ruidoso, e a interpretação dele se torna ameaçadora; o mesmo batimento acelerado que um leitor lê como excitação, o ansioso lê como perigo (PAULUS; STEIN, 2010). A insula, córtex que integra esses sinais, é o palco dessa leitura.</p>
+
+  <p>Junte as três peças e você tem a neurobiologia da cena de abertura: um sinal externo ou interno é detectado pela via curta (LeDoux); o sistema FEAR organiza a defesa antes da análise (Panksepp); o corpo em prontidão devolve ao cérebro sinais amplificados, que são lidos como nova ameaça (Paulus; Stein) — e o circuito se realimenta. Chame esse laço de <strong>espiral corporal da ansiedade</strong>: ela se sustenta por si mesma até que algo a interrompa — palavra, vínculo, respiração, ou trabalho psíquico.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> a via curta dispara o corpo antes da análise cortical (LeDoux); o sistema FEAR organiza defesa contra perigos reais e sinais aprendidos (Panksepp); sinais corporais amplificados e ruidosos são lidos como ameaça (Paulus; Stein). A ansiedade tem corpo próprio e se realimenta — por isso o trabalho com ela passa pelo corpo, não só pela ideia.</div>
+</section>
+
+<!-- ===== §8 ===== -->
+<section>
+  <h2>8. Ansiedade normal e patológica: a fronteira descritiva</h2>
+
+  <p>Até aqui você estudou a ansiedade como funcionamento. Resta a pergunta prática: <em>quando ela deixa de ser sinal e vira transtorno?</em> Esta seção entrega o quadro descritivo — com uma ressalva de método que não é formalidade: a psicanálise e os manuais diagnósticos fazem perguntas diferentes. O manual descreve <em>o que</em> se vê; a psicanálise pergunta <em>o que aquilo quer dizer</em> para essa pessoa. O clínico formado neste módulo precisa das duas gramáticas.</p>
+
+  <p>O quadro a seguir resume, de forma descritiva e simplificada, os transtornos de ansiedade tal como o DSM-5-TR os agrupa (AMERICAN PSYCHIATRIC ASSOCIATION, 2023). Não são critérios integrais — reproduzi-los seria infrutípara e indevido; são a silhueta de cada quadro.</p>
+
+  <table class="grid">
+    <tr><th style="width:34mm;">Quadro</th><th>Silhueta descritiva</th></tr>
+    <tr><td><strong>Ansiedade generalizada</strong><br><span class="small">TAG (F41.1)</span></td><td>Preocupação excessiva, difícil de controlar, na maior parte dos dias, por meses — acompanhada de sintomas como inquietação, fadiga, dificuldade de concentração, irritabilidade, tensão muscular e distúrbio do sono (APA, 2023, p. 222).</td></tr>
+    <tr><td><strong>Transtorno de pânico</strong></td><td>Crises recorrentes e inesperadas de medo intenso, com pico em minutos e forte sintomatologia corporal (palpitações, falta de ar, tontura), acompanhadas de preocupação persistente com novas crises ou mudança de conduta para evitá-las (APA, 2023, p. 214).</td></tr>
+    <tr><td><strong>Agorafobia</strong></td><td>Medo ou evitação marcada de situações de onde a fuga seria difícil ou a ajuda indisponível — transporte, espaços abertos, multidões, sair sozinho (APA, 2023, p. 218).</td></tr>
+    <tr><td><strong>Fobias específicas e social</strong></td><td>Medo marcado e proporcionalmente desmedido de objeto ou situação determinados (animais, alturas, sangue) ou de situações de exposição ao escrutínio alheio; a evitação passa a organizar a vida.</td></tr>
+  </table>
+
+  <p class="small">Fonte descritiva: DSM-5-TR (APA, 2023) — capítulo de Transtornos de Ansiedade. Silhueta para estudo; diagnóstico é tarefa clínica.</p>
+
+  <p>Três marcadores práticos separam a ansiedade cotidiana do quadro clínico — e valem mais do que qualquer lista: <strong>(1) persistência</strong> — o sintoma se mantém por meses, não por dias; <strong>(2) descontrole</strong> — a pessoa não consegue interromper a preocupação mesmo querendo; <strong>(3) custo funcional</strong> — evitações, insônia, queda de desempenho, contraturas de vida. Ansiedade que respeita esses três critérios merece avaliação profissional — e a avaliação é um ato de cuidado, não de derrota.</p>
+
+  <p>Se o tamanho do problema ainda estiver em dúvida, os números ajudam a sair da culpabilização: na maior pesquisa epidemiológica psiquiátrica já realizada no Brasil, o Estudo São Paulo Megacity (5.037 adultos), os transtornos de ansiedade formaram a classe diagnóstica mais frequente, com prevalência ao longo da vida da ordem de um quarto a um terço da população adulta (ANDRADE et al., 2012; VIANA; ANDRADE, 2012). Ansiedade não é fraqueza de caráter — é a condição mais comum da vida psíquica contemporânea, e o aviso que ela carrega é tão legível quanto qualquer outro.</p>
+
+  <div class="box">
+    <span class="label">Referência de manejo</span>
+    <p>Para o manejo dos quadros instalados, a diretriz clínica britânica NICE (CG113) organiza o cuidado em <strong>níveis (stepped care)</strong>: psicoeducação e monitoramento no degrau inicial; intervenções psicológicas estruturadas no degrau seguinte; e tratamentos de alta intensidade para os casos persistentes (NICE, 2011, atualizada 2020). A lógica — começar pelo menos invasivo eficaz, escalar se não houver resposta — é um bom padrão mental também para quem estuda sozinho: primeiro nomear e observar (Parte II), depois elaborar (Parte III), procurar ajuda quando os marcadores da seção 8 estiverem presentes.</p>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> o manual descreve; a psicanálise interpreta. Três marcadores práticos distinguem sinal de transtorno: persistência, descontrole e custo funcional. Ansiedade é a classe diagnóstica mais frequente na população adulta brasileira — e tem manejo diretrizado, do menos ao mais intensivo.</div>
+</section>
+
+<!-- ==================== PARTE II ==================== -->
+<div class="part">
+  <div class="num">II</div>
+  <h2>Reconhecer em si</h2>
+  <p>Quatro instrumentos de auto-observação. Eles não são testes e não têm nota: são instrumentos de <em>coleta</em>. O material que você reunir aqui será a matéria-prima dos exercícios da Parte III. Faça-os com caderno aberto, sem apressar a escrita e sem editorar o que sai — em auto-observação, o que é bruto é o que informa.</p>
+  <p class="small">Instrumentos: A. Diário de ansiedade · B. Mapa de gatilhos · C. Mapa corporal · D. Inventário de esquiva</p>
+</div>
+
+<section>
+  <h2>Instrumento A — Diário de ansiedade (5 a 7 dias)</h2>
+
+  <p>O diário é o instrumento fundador de toda a série. Preencha uma linha por episódio, no máximo até duas horas depois de ele ocorrer — depois disso a memória edita. Faça durante cinco a sete dias consecutivos, incluindo dias bons: o contraste entre eles é dado clínico.</p>
+
+  <table class="grid">
+    <tr><th style="width:22mm;">Data/hora</th><th style="width:34mm;">Onde estava / o que fazia</th><th>Intensidade 0–10</th><th style="width:44mm;">Sensações no corpo</th><th style="width:44mm;">Pensamento da hora (“e se…”)</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+
+  <p><em>Observações de manejo:</em> a coluna “pensamento da hora” pede a frase mental tal como soa — “e se eu perder o emprego”, “e se for uma doença”. Não corrigir, não raciocinar: coletar. A intensidade é dada em número inteiro, do zero (ausente) ao dez (a pior que você já viveu). Não compare os dias entre si durante a coleta; compare ao final, no exercício 3.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> cinco a sete dias, uma linha por episódio, até duas horas depois. Coleta, não análise.</div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento B — Mapa de gatilhos</h2>
+
+  <p>Com o diário cheio, extraia dele os <strong>gatilhos</strong>: situações, pessoas, horários, sensações ou temas que precederam os episódios de maior intensidade. Um gatilho pode ser externo (reunião, conta a pagar, silêncio do celular de alguém) ou interno (coração acelerado, lembrança, cansaço).</p>
+
+  <p>Liste de 5 a 10 gatilhos e, ao lado de cada um, anote a <em>categoria do aviso</em> que ele parece carregar, usando o menu da seção 4: desamparo (não vou dar conta), perda do objeto (vou ficar sozinho), perda do amor (vou ser rejeitado), ameaça ao desempenho (vou falhar), condenação interna (vou ser punido / fiz errado). Não force a classificação: se não couber em nenhuma categoria, escreva “aviso sem nome ainda” — isso também é resultado.</p>
+
+  <div class="box">
+    <span class="label">Registro</span>
+    <p>Meus três gatilhos mais frequentes e a categoria do aviso de cada um:</p>
+    <div class="lines"></div><div class="lines"></div><div class="lines"></div>
+  </div>
+
+  <div class="summary"><strong>Em resumo:</strong> gatilhos são precedentes, não causas. A categoria do aviso é hipótese de trabalho, jamais veredito.</div>
+</section>
+
+<section>
+  <h2>Instrumento C — Mapa corporal</h2>
+
+  <p>A ansiedade chega pelo corpo antes da palavra — você já viu por que na seção 7. Este instrumento constrói o seu <em>mapa pessoal</em> de onde ela se instala. Em um dia comum, e depois em um dia com episódio de ansiedade registrada no diário, percorra com atenção, de cima a baixo, estas cinco regiões e registre o estado de cada uma:</p>
+  <ul>
+    <li><strong>Cabeça e face</strong> — aperto de mandíbula, franzir, pressão, zumbido.</li>
+    <li><strong>Peito e respiração</strong> — opressão, curto, aceleração, aperto esternal.</li>
+    <li><strong>Coração e abdômen</strong> — palpitação, “borboletas”, nó, náusea, calor subindo.</li>
+    <li><strong>Ombros, nuca e costas</strong> — tensão, rigidez, dor de fim de dia.</li>
+    <li><strong>Mãos, pernas e pele</strong> — frieza, formigamento, tremor, inquietação, suor.</li>
+  </ul>
+
+  <p>No final da semana, escreva a sua <strong>assinatura corporal</strong>: as duas ou três regiões que acusam primeiro e de forma mais constante. Essa assinatura será o ponto de partida do exercício 5 (escuta do corpo) e do 13 (respiração e interocepção) — e, no longo prazo, o seu detector precoce: a maioria das pessoas descobre que a ansiedade anuncia-se pelo corpo uns bons minutos antes da mente perceber.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> cinco regiões, duas semanas de observação, uma assinatura corporal pessoal. O corpo fala antes — aprenda o seu idioma de alerta.</div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento D — Inventário de esquiva</h2>
+
+  <p>A esquiva é o principal aliado da ansiedade — e o menos notado. Ao evitar o que desperta o sinal, você alivia por horas e fortalece o aviso por semanas: o cérebro registra “evitou, nada aconteceu, logo evitar funciona”. Este inventário torna visível esse circuito. Durante a mesma semana do diário, registre:</p>
+  <table class="grid">
+    <tr><th style="width:48mm;">O que evitei ou adiei</th><th>Como a esquiva me aliviou na hora</th><th>O que a esquiva me custou</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+
+  <p><em>Observações de manejo:</em> esquiva não é só “não ir” — é também o micro-adiamento (deixar o e-mail para depois), o atalho (pedir que outro fale por você), o anestésico (rolar o celular na hora de dormir para não pensar). Inclua tudo. A coluna “custou” raramente aparece de imediato; escreva mesmo o que parecer pequeno.</p>
+
+  <div class="summary"><strong>Em resumo:</strong> o que se evita alivia na hora e cobra depois. Nomear o circuito esquiva › alívio › reforço do aviso é metade do caminho para interrompê-lo.</div>
+</section>
+
+<!-- ==================== PARTE III ==================== -->
+<div class="part">
+  <div class="num">III</div>
+  <h2>Exercícios graduados</h2>
+  <p>Quatorze exercícios, em três fases. <strong>Fase 1 — Imersão (1 a 5):</strong> aproximação e nomeação; não exigem confronto. <strong>Fase 2 — Articulação (6 a 10):</strong> conexão dos episódios com as teorias estudadas. <strong>Fase 3 — Integração (11 a 14):</strong> consolidação, corpo e síntese pessoal. Cada exercício é autocontido: instrua-se pela própria página e use seu caderno.</p>
+  <p class="small">Convenções: <em>Tempo</em> é a duração estimada da sessão de escrita. “O que esperar” descreve a experiência normal — inclusive o desconforto normal. “Se travar” oferece uma saída de emergência que mantém o exercício de pé.</p>
+
+  <div class="box care">
+    <span class="label">Antes dos exercícios — quando procurar ajuda</span>
+    <p>Estes exercícios trabalham com material emocional real. Pausar é permitido; sofrer um pouco ao escrever é esperado; sentir-se tomado por pânico, desespero ou desejo de sumir de vez não é. Se isso ocorrer, interrompa o exercício, acione alguém de confiança e, se necessário, o CVV — <strong>188</strong> (24 h, gratuito). Exercício nenhum vale mais do que você.</p>
+  </div>
+</div>
+
+<section>
+  <h3>Fase 1 — Imersão</h3>
+
+  <div class="box exercise">
+    <span class="label">Exercício 1 — Nomear a ansiedade</span>
+    <p class="meta">Tempo: 20 min · Material: caderno · Requer: nada</p>
+    <ul>
+      <li>Escreva no topo da página: “Minha ansiedade, para mim, é…”. Complete a frase em até dez linhas, sem se corrigir.</li>
+      <li>Abaixo, escreva: “Quando ela chega, meu corpo…”. De novo, dez linhas no máximo.</li>
+      <li>Terceira frase: “O que ela mais parece temer é…”. Se vier em branco, escreva o que <em>não</em> é — o intervalo também informa.</li>
+      <li>Reler o que escreveu uma vez, em voz baixa, como se fosse de outra pessoa.</li>
+    </ul>
+    <p><em>O que esperar:</em> metáforas inesperadas (“é um alarme que ninguém desarma”, “é um cachorro late pra dentro”). Metáfora é informação: anote-a — ela é o material bruto do exercício 14.</p>
+    <p><em>Se travar:</em> comece pelo corpo, não pela palavra — descreva a última vez em que sentiu o coração acelerado sem motivo.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 2 — O sinal de angústia: a minha nuvem</span>
+    <p class="meta">Tempo: 25 min · Material: caderno · Requer: seções 2 e 3</p>
+    <p>Freud usou a pegada na mata e a nuvenzinha que anuncia o furacão. Construa a sua versão da cena:</p>
+    <ul>
+      <li>Escolha um episódio do seu diário (Instrumento A) de intensidade entre 4 e 7.</li>
+      <li>Descreva o episódio como se fosse a nuvem: o que exatamente apareceu primeiro — uma mensagem, um e-mail, um som, uma sensação?</li>
+      <li>Abaixo, duas colunas. Coluna “furacão”: o pior que a sua mente projetou daquele sinal. Coluna “clima real”: o que de fato aconteceu nas 48 horas seguintes.</li>
+      <li>Feche com uma frase: “Meu sinal avisou de um furacão; o clima real foi…”. Escreva a frase literalmente, com as lacunas preenchidas.</li>
+    </ul>
+    <p><em>O que esperar:</em> a coluna “furacão” costuma ser mais vívida que a “clima real” — e a comparação é desconfortável por isso mesmo. Não é um exercício de “você estava errado”: é um mapa da diferença entre sinal e evento.</p>
+    <p><em>Se travar:</em> escolha um episódio antigo, de anos atrás; a distância temporal relaxa a escrita.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 3 — O diário lido (primeira análise)</span>
+    <p class="meta">Tempo: 30 min · Material: caderno + diário (Instrumento A) · Requer: 5 a 7 dias de diário</p>
+    <ul>
+      <li>Releia todas as linhas do diário de uma vez. Não corrigir nada.</li>
+      <li>Conte os episódios por horário: manhã, tarde, noite, madrugada. Há horário dominante? Ele coincide com alguma rotina (chegada do trabalho, jantar, deitar)?</li>
+      <li>Marque os três episódios de maior intensidade. O que eles têm em comum? (Pessoas? Temas? Estado do corpo? Momento do dia?)</li>
+      <li>Escreva um parágrafo de 5 a 8 linhas intitulado “O padrão que o meu diário mostra”.</li>
+    </ul>
+    <p><em>O que esperar:</em> padrões de horário são mais frequentes do que padrões de conteúdo — a ansiedade costuma ter relógio. Descobri-lo já reduz a sensação de imprevisibilidade.</p>
+    <p><em>Se travar:</em> compare apenas os dois episódios mais fortes e escreva uma única frase em comum.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 4 — Cenário catastrófico × cenário realista</span>
+    <p class="meta">Tempo: 30 min · Material: caderno · Requer: nada</p>
+    <ul>
+      <li>Escolha uma preocupação que se repete há mais de um mês.</li>
+      <li>Escreva-a como frase completa: “Estou preocupado com… porque…”.</li>
+      <li>Coluna 1 — cenário catastrófico: o pior possível, descrito até o fim, sem censura. Deixe-o ridículo se for ridículo.</li>
+      <li>Coluna 2 — cenário realista: o que de fato aconteceria, passo a passo, se a preocupação se confirmasse — incluindo o que você faria em resposta.</li>
+      <li>Terceira linha, única: “Se o cenário catastrófico chegar, o que eu faria primeiro?” — escreva uma ação concreta.</li>
+    </ul>
+    <p><em>O que esperar:</em> a terceira linha é a mais difícil e a mais valiosa. A ansiedade adora cenários sem plano de resposta; dar um primeiro passo concreto devolve ao Eu o lugar de agente que o aviso havia tomado.</p>
+    <p><em>Se travar:</em> escreva o cenário catastrófico em terceira pessoa (“uma pessoa preocupada com…”) — o deslocamento destrava.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 5 — Escuta do corpo: a assinatura</span>
+    <p class="meta">Tempo: 20 min · Material: caderno · Requer: Instrumento C</p>
+    <ul>
+      <li>Sente-se. Sem controlar a respiração, percorra as cinco regiões do seu mapa corporal, 30 segundos em cada.</li>
+      <li>Descreva por escrito cada região com um adjetivo e um verbo: “mandíbula — presa, mastigando algo invisível”.</li>
+      <li>Escreva a sua assinatura corporal completa (2 a 3 regiões) e a pergunta que ela costuma formular: “que pergunta o meu corpo faz quando acelera?”.</li>
+      <li>Termine com a resposta corpórea: 3 respirações longas, expiração mais demorada que a inspiração, e releia o mapa. O que mudou nas regiões?</li>
+    </ul>
+    <p><em>O que esperar:</em> mudanças pequenas e reais (ombros que descem um centímetro). A comparação antes/depois é o dado — não é relaxamento como meta, é observação como método.</p>
+    <p><em>Se travar:</em> faça de olhos fechados e descreva apenas a região do peito.</p>
+  </div>
+</section>
+
+<section>
+  <h3 style="page-break-before:always;">Fase 2 — Articulação</h3>
+
+  <div class="box exercise">
+    <span class="label">Exercício 6 — Quem persegue?</span>
+    <p class="meta">Tempo: 35 min · Material: caderno · Requer: seção 5 (Klein)</p>
+    <ul>
+      <li>Escolha um episódio de ansiedade em que predominou o tom de <em>ameaça</em>: “algo me vai pegar, me expor, me destruir”.</li>
+      <li>Descreva o perseguidor: quem (ou o quê) ataca — uma pessoa real? uma voz? um grupo? uma exigência? Escreva o retrato em 5 linhas.</li>
+      <li>Onde você aprendeu esse tom de aviso? Primeira lembrança em que “ser visto” era perigoso (ser chamado atenção, ridicularizado, descoberto).</li>
+      <li>Feche: “O meu perseguidor de hoje fala com a voz de…”. Escreva a frase e pare nela — sem precisar resolver.</li>
+    </ul>
+    <p><em>O que esperar:</em> o perseguidor adulto costuma ter idade: muita vezes ele fala com vocabulário antigo (“incompetente”, “vão descobrir”). Reconhecer a idade da voz é o ganho desta sessão — não é silenciá-la.</p>
+    <p><em>Se travar:</em> descreva apenas o tom de voz do perseguidor, sem conteúdo.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 7 — O medo de perder</span>
+    <p class="meta">Tempo: 35 min · Material: caderno · Requer: seção 5 (Klein)</p>
+    <ul>
+      <li>Escolha um episódio de ansiedade em que predominou o tom de <em>perda</em>: “vou perder, vou magoar, vai acabar, sou culpado”.</li>
+      <li>Descreva a cena temida em 5 linhas, sem suavizar.</li>
+      <li>Klein diz: nessa família de ansiedade, o medo é de ter danificado o objeto amado. Escreva: “O que este medo teme ter feito a quem?”.</li>
+      <li>Inventário de reparação: três ações concretas de cuidado que você já fez pelo objeto/persona temido nos últimos meses. Listá-las é o exercício — a culpa sem inventário vira engenho de martírio.</li>
+    </ul>
+    <p><em>O que esperar:</em> o inventário costuma aliviar mais do que se espera — a culpa depressiva melhora com <em>evidência de reparação</em>, não com argumento de inocência.</p>
+    <p><em>Se travar:</em> escreva a cena temida apenas na forma de três substantivos (ex.: “o olhar dela, o telefone, a mesa de domingo”).</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 8 — O que a ansiedade protege</span>
+    <p class="meta">Tempo: 30 min · Material: caderno · Requer: seção 2</p>
+    <p>Inversão deliberada: em vez de perguntar como se livrar, pergunte o que ela defende.</p>
+    <ul>
+      <li>Escolha uma ansiedade antiga, de anos, que ainda o visita.</li>
+      <li>Escreva: “Se eu não tivesse essa ansiedade, eu faria…”. Liste três ações bloqueadas por ela.</li>
+      <li>Agora inverta: “Se eu fizer essas três coisas, o que ela deixa de fazer por mim?” — qual risco a ansiedade <em>gestiona</em>? (vergonha? exposição? esperança que pode falhar?)</li>
+      <li>Feche: “Minha ansiedade cobra caro por proteger…”. Escreva a frase completa.</li>
+    </ul>
+    <p><em>O que esperar:</em> muita ansiedade tem função de vigia de algo mais velho — um desejo arriscado, um vínculo ameaçado, uma expectativa proibida. Nomear o que protege não elimina a proteção; tira dela o monopólio da decisão.</p>
+    <p><em>Se travar:</em> responda apenas à primeira frase (“Se eu não tivesse essa ansiedade, eu faria…”).</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 9 — O sonho ansioso</span>
+    <p class="meta">Tempo: 25 min + uma noite · Material: caderno à cabeceira · Requer: seção 2 e 4</p>
+    <ul>
+      <li>Por três noites, deixe papel e caneta à cabeceira. Ao acordar, registre qualquer sonho com ansiedade — a primeira versão, sem polir, com o clima em vez do enredo.</li>
+      <li>Para cada sonho, anote o <em>resto do dia anterior</em>: assunto pendente, conversa adiada, sensação de prazo.</li>
+      <li>Procure a ponte: o que do dia apareceu no sonho, e em qual lugar? Escreva uma frase de ligação por sonho.</li>
+    </ul>
+    <p><em>O que esperar:</em> sonhos ansiosos frequentemente reciclam o material do dia em cena de perseguição, atraso ou desnudamento. A frase de ligação, não o símbolo, é o achado.</p>
+    <p><em>Se travar:</em> sem sonho registrado, registre o <em>estado</em> de acordar: com que frase interna o dia começou?</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 10 — Antecipação e repetição</span>
+    <p class="meta">Tempo: 35 min · Material: caderno · Requer: seção 4</p>
+    <ul>
+      <li>Liste três situações da sua vida adulta em que a ansiedade é sempre igual — mesmo cenário, mesmo tom, mesmo corpo.</li>
+      <li>Para cada uma, pergunte: “que situação de perigo antiga tem essa mesma assinatura?” (desamparo, perda do objeto, perda do amor, exposição, condenação).</li>
+      <li>Escreva uma correspondência por linha: “A espera do resultado do exame tem o mesmo tom de…”.</li>
+      <li>Fecho: “O que o meu adulto sabe que o meu início de vida não pôde saber?” — três linhas.</li>
+    </ul>
+    <p><em>O que esperar:</em> correspondências parciais são suficientes. O objetivo não é uma teoria definitiva do seu passado; é mostrar ao Eu adulto que o aviso repete um template antigo — e que templates podem ser atualizados.</p>
+    <p><em>Se travar:</em> trabalhe apenas a primeira situação da lista, até o fim.</p>
+  </div>
+</section>
+
+<section>
+  <h3 style="page-break-before:always;">Fase 3 — Integração</h3>
+
+  <div class="box exercise">
+    <span class="label">Exercício 11 — O medo do colapso, escrito</span>
+    <p class="meta">Tempo: 40 min · Material: caderno · Requer: seção 6 · <strong>Nível avançado</strong></p>
+    <ul>
+      <li>Complete por escrito: “O pior que eu temo que aconteça comigo é…” — sem escolher a resposta socialmente aceitável.</li>
+      <li>Winnicott diz: o medo do colapso é de algo <em>passado que ainda não foi experienciado</em>. Escreva: “Se isso já aconteceu de alguma forma, quando foi?” — idade, época, contexto, mesmo que imprecisos.</li>
+      <li>Escreva o que teria ajudado naquela época (uma pessoa? uma palavra? um tempo?) e o que corresponde a isso hoje, concretamente, na sua vida atual.</li>
+      <li>Guarde estas linhas — elas são material para um eventual processo terapêutico, não um substituto dele.</li>
+    </ul>
+    <p><em>O que esperar:</em> este é o exercício mais denso do módulo. Imagens antigas podem vir com força; é sinal de material bom, e a regra da caixa de cuidado (pausar, acionar apoio) vale integralmente.</p>
+    <p><em>Se travar:</em> escreva apenas a primeira frase e feche o caderno. Volte em outro dia — o travamento aqui é dado, não fracasso.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 12 — Continência: construir o ambiente</span>
+    <p class="meta">Tempo: 30 min de projeto + 7 dias de execução · Material: caderno · Requer: seção 6</p>
+    <ul>
+      <li>Winnicott: a continência é o ambiente que sustenta o que não se pode conter sozinho. Projete a sua: escolha <strong>três sustentações semanais</strong> concretas (um horário fixo de descanso sem tela; um encontro ou ligação com alguém que “segura” você; uma atividade física de baixa exigência em horário marcado).</li>
+      <li>Escreva as três na forma de compromisso, com dia e hora, como uma prescrição que você mesmo assina.</li>
+      <li>Execute por 7 dias e registre ao final: o que mudou no nível de ansiedade (0–10) e no corpo?</li>
+    </ul>
+    <p><em>O que esperar:</em> o efeito é lento e cumulativo — é estrutura, não sedativo. O registro do dia 7 é o dado; não interrompa antes.</p>
+    <p><em>Se travar:</em> reduza a uma única sustentação — mas execute-a com horário marcado.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 13 — Respiração e interocepção: a espiral interrompida</span>
+    <p class="meta">Tempo: 15 min × 5 dias · Material: nenhum · Requer: seção 7</p>
+    <ul>
+      <li>Sente-se com a coluna apoiada. Respire 4 segundos inspirando e 6 expirando, por 3 minutos. Não perseguir sensação — contar é o método.</li>
+      <li>Após 3 minutos, escaneie a assinatura corporal (exercício 5) e dê uma nota 0–10 à intensidade.</li>
+      <li>Repita ao longo de 5 dias, uma vez por dia — sempre anotando antes/depois. No quinto dia, escreva: “O que muda quando a expiração é mais longa que a inspiração?” em 3 linhas.</li>
+    </ul>
+    <p><em>O que esperar:</em> reduções modestas (1 a 3 pontos) e crescentes com a repetição. O mecanismo: a expiração longa desacelera o ritmo cardíaco pelo nervo vago — a única “válvula manual” direta do circuito que você estudou na seção 7.</p>
+    <p><em>Se travar:</em> reduza para 90 segundos. A constância vence a duração.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 14 — Carta à ansiedade (integração final)</span>
+    <p class="meta">Tempo: 45 min · Material: caderno · Requer: exercícios 1 a 13 e leitura de suas anotações</p>
+    <ul>
+      <li>Releia tudo o que você registrou no módulo — diário, mapas, exercícios, frases-chave.</li>
+      <li>Escreva uma carta endereçada à sua ansiedade, com três parágrafos obrigatórios: (1) o que ela é e como chegava; (2) o que ela anunciava de verdade — o endereço que você descobriu; (3) os termos do novo contrato: o que você aceita ouvir dela, e o que não aceita mais que ela decida.</li>
+      <li>Feche com uma frase final que possa ser relida em crise. Exemplo: “Você pode avisar; quem decide agora sou eu.”</li>
+    </ul>
+    <p><em>O que esperar:</em> esta carta é o mapa pessoal do módulo. Muitos estudantes relatam que a terceira parte — o contrato — é a que muda a relação de fato: a ansiedade deixa de ser comando e passa a ser interlocutora.</p>
+    <p><em>Se travar:</em> comece pela terceira parte — os termos do contrato são a espinha dorsal da carta.</p>
+  </div>
+</section>
+
+<!-- ==================== PARTE IV ==================== -->
+<div class="part">
+  <div class="num">IV</div>
+  <h2>Aprofundar</h2>
+  <p>Como continuar sozinho: leituras comentadas das fontes primárias do módulo e um caminho de estudo pelas fontes de referência clínica e científica. Nenhum destaque aqui é resumo suficiente — cada indicação aponta para a obra real, e o comentário diz <em>por que</em> ler e <em>o que</em> esperar dela.</p>
+</div>
+
+<section>
+  <h2>Leituras comentadas</h2>
+
+  <p><strong>FREUD — Conferência 25, “A angústia” (1916–1917).</strong> A melhor porta de entrada: escrita para leigos, revisa o tema com exemplos do dia a dia. Ler em duas passadas; na segunda, sublinhar a passagem do sinal (a pegada, a nuvem) e a separação entre angústia realista e neurótica. Edição brasileira: Companhia das Letras, v. 13.</p>
+
+  <p><strong>FREUD — Conferência 32, “Angústia e instintos” (1933).</strong> O revisionamento da teoria: sinal de angústia, situações de perigo por época da vida e o núcleo do desamparo. Ler depois da 25ª; a diferença entre as duas conferências é uma aula de como uma teoria amadurece. Companhia das Letras, v. 18.</p>
+
+  <p><strong>KLEIN — “Amor, culpa e reparação” e textos de 1921–1945.</strong> Para aprofundar as duas ansiedades: o capítulo-título é denso mas recompensador; os textos sobre o bebê mostram a origem arcaica de medos que a vida adulta reencena. Não começar por aqui — começar por Freud e voltar.</p>
+
+  <p><strong>WINNICOTT — “O medo do colapso” (1963), em Explorações psicanalíticas.</strong> Texto curto, quase aforístico, de leitura em uma sentada e releitura obrigatória. Par ideal: ler junto com a seção 6 deste módulo e discutir por escrito a diferença entre “acontecer” e “experienciar”.</p>
+
+  <p><strong>LEDOUX — O cérebro emocional (1996).</strong> Divulgação científica de altíssima qualidade pelo próprio pesquisador. Capítulos sobre as duas vias do medo dão a base neurobiológica da seção 7. Para quem prefere ouvir antes de ler: há conferências do autor disponíveis em vídeo nos canais oficiais do Emotional Brain Institute (NYU).</p>
+
+  <p><strong>PANKSEPP — Affective neuroscience (1998).</strong> Leitura técnica; indicada para quem já dominou o resto do módulo. O capítulo 11 (“The sources of fear and anxiety in the brain”) é o alvo específico — ler com dicionário de termos anatômicos à mão.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fontes de referência clínica e científica</h2>
+
+  <p>Para manter o estudo atualizado e ancorado em evidência, três endereços de confiança — todos gratuitos:</p>
+  <ul>
+    <li><strong>NICE — Clinical guideline CG113</strong> (Generalised anxiety disorder and panic disorder in adults: management): diretriz completa do manejo em degraus, com escalas recomendadas e níveis de evidência — nice.org.uk/guidance/cg113.</li>
+    <li><strong>DSM-5-TR</strong> (APA, 2023): o capítulo de Transtornos de Ansiedade, para consulta descritiva. Nas bibliotecas universitárias brasileiras, costuma estar disponível para consulta local.</li>
+    <li><strong>SciELO Brasil e PubMed</strong>: para acompanhar a produção científica — buscar “transtorno de ansiedade” com o ano corrente e filtrar por revisões.</li>
+  </ul>
+
+  <p><em>Caminho sugerido de continuidade:</em> (1) completar as duas conferências de Freud; (2) ler “O medo do colapso” com o exercício 11 ao lado; (3) explorar a CG113 do NICE em uma sessão; (4) só então avançar para a neurociência técnica. Em seguida, o Módulo 02 — Depressão — retoma o fio pela outra ponta: o que acontece quando o aviso da perda é absorvido pelo próprio eu.</p>
+</section>
+
+<!-- ==================== SÍNTESE ==================== -->
+<div class="part">
+  <div class="num">—</div>
+  <h2>Síntese e revisão</h2>
+  <p>O mapa do módulo em um parágrafo, e dez perguntas para verificar o que ficou. As perguntas não têm nota — têm <em>chaves de reflexão</em>, para você conferir a direção, não a palavra exata.</p>
+</div>
+
+<section>
+  <h2>O mapa do módulo</h2>
+
+  <p>A ansiedade é um aviso. Nasce de situações de perigo antigas — no núcleo, o desamparo de depender de um outro — e usa o corpo como papel. Enquanto fica pequena, é sinal: prepara o Eu sem paralisá-lo (Freud). Quando se desconecta do perigo real, aparece em três formas — flutuante, fixa (fobia) ou em crise — e o trabalho passa a ser rastrear o endereço (Freud; 32ª conferência). Duas famílias de sentido atravessam esse rastreamento: o medo do perseguidor interno e o temor de ter danificado o que se ama (Klein). Sob muitas dessas angústias está uma dor antiga ocorrida sem continência, esperando condições para ser finalmente vivida (Winnicott). O corpo participa em todas as camadas: via curta mais veloz que a análise, sistema de defesa pronto para sinais aprendidos, sinais internos lidos como ameaça (LeDoux; Panksepp; Paulus; Stein). Quando persistência, descontrole e custo funcional se reúnem, o quadro é clínico e pede cuidado — do menos ao mais intensivo, com diretriz (DSM-5-TR; NICE). E em todos os casos, do cotidiano ao clínico, o trabalho é o mesmo em escala diferente: <strong>devolver ao aviso o seu endereço, para que quem decide volte a ser o Eu</strong>.</p>
+</section>
+
+<section>
+  <h2>Dez perguntas de revisão</h2>
+
+  <ol>
+    <li>Qual é a diferença entre medo, ansiedade e angústia — e por que ela importa clinicamente?</li>
+    <li>O que distingue a angústia realista da neurótica? Por que a fronteira não é absoluta?</li>
+    <li>Defina angústia automática e sinal de angústia. Qual das duas é o alvo do trabalho analítico?</li>
+    <li>Quais são as três formas de apresentação da angústia neurótica? O que as diferencia?</li>
+    <li>Enumere as situações de perigo de Freud e explique por que o desamparo é o núcleo.</li>
+    <li>O que caracteriza a ansiedade persecutória e a ansiedade depressiva em Klein? Que perguntas cada uma faz?</li>
+    <li>O que significa dizer que o medo do colapso é “de um acontecimento passado que ainda não foi experienciado”?</li>
+    <li>Descreva a espiral corporal da ansiedade com as três peças da neurociência (vias, sistema FEAR, interocepção).</li>
+    <li>Quais são os três marcadores práticos da ansiedade clínica?</li>
+    <li>O que significa “devolver ao aviso o seu endereço” — e qual exercício do módulo representou melhor isso para você?</li>
+  </ol>
+
+  <div class="box key">
+    <span class="label">Chaves de reflexão</span>
+    <p>1–2: objeto presente × objeto esperado/interno; desproporção e elo com perigo antigo. 3: descarga total × aviso mínimo; o alvo é o sinal desconectado, não o sinal. 4: flutuante (sem endereço), fobia (endereço fixo), crise (dose alta, sem endereço). 5: desamparo › perda do objeto › perda do amor › ameaça pulsional › culpa; todas se acumulam. 6: “o que vão fazer comigo?” × “o que eu fiz?”; persecutoria move defesa, depressiva move culpa e reparação. 7: ocorrido mas não vivido; falta de continência na época. 8: via curta dispara antes da análise; FEAR responde a sinais aprendidos; sinal corporal ruidoso é lido como ameaça e realimenta o circuito. 9: persistência, descontrole, custo funcional. 10: resposta pessoal — o critério é a precisão do seu exemplo, não a extensão.</p>
+  </div>
+</section>
+
+<!-- ==================== REFERÊNCIAS ==================== -->
+<pdf:nextpage/>
+<section>
+  <h2>Referências</h2>
+  <ul class="refs">
+    <li>AMERICAN PSYCHIATRIC ASSOCIATION. <em>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</em>. 5. ed., texto revisado. Porto Alegre: Artmed, 2023.</li>
+    <li>ANDRADE, L. H. et al. Mental disorders in megacities: findings from the São Paulo megacity mental health survey, Brazil. <em>PLoS ONE</em>, v. 7, n. 2, e31879, 2012. Disponível em: https://doi.org/10.1371/journal.pone.0031879.</li>
+    <li>FREUD, S. Conferências introdutórias à psicanálise (1916–1917). In: <em>Obras completas</em>, v. 13. São Paulo: Companhia das Letras, 2014. Conferência 25: A angústia.</li>
+    <li>FREUD, S. Luto e melancolia (1917 [1915]). In: <em>Obras completas</em>, v. 12 (1914–1916). São Paulo: Companhia das Letras, 2010.</li>
+    <li>FREUD, S. Novas conferências introdutórias à psicanálise (1933). In: <em>Obras completas</em>, v. 18. São Paulo: Companhia das Letras, 2010. Conferência 32: Angústia e instintos.</li>
+    <li>KLEIN, M. Amor, culpa e reparação e outros ensaios (1921–1945). In: <em>Obras completas de Melanie Klein</em>. São Paulo: Ubu; Rio de Janeiro: Imago, 2023.</li>
+    <li>LEDOUX, J. <em>The emotional brain: the mysterious underpinnings of emotional life</em>. New York: Simon &amp; Schuster, 1996.</li>
+    <li>NATIONAL INSTITUTE FOR HEALTH AND CARE EXCELLENCE (NICE). <em>Generalised anxiety disorder and panic disorder in adults: management</em>. Clinical guideline CG113. London: NICE, 2011. Atualizada em 2020. Disponível em: https://www.nice.org.uk/guidance/cg113.</li>
+    <li>PANKSEPP, J. <em>Affective neuroscience: the foundations of human and animal emotions</em>. New York: Oxford University Press, 1998.</li>
+    <li>PAULUS, M. P.; STEIN, M. B. Interoception in anxiety and depression. <em>Brain Structure and Function</em>, v. 214, n. 5-6, p. 451–463, 2010.</li>
+    <li>VIANA, M. C.; ANDRADE, L. H. Lifetime prevalence, age and gender distribution and age-of-onset of psychiatric disorders in the São Paulo Metropolitan Area, Brazil: results from the São Paulo Megacity Mental Health Survey. <em>Revista Brasileira de Psiquiatria</em>, v. 34, n. 3, p. 249–260, 2012.</li>
+    <li>WINNICOTT, D. W. O medo do colapso (1963). In: <em>Explorações psicanalíticas</em>. Porto Alegre: Artes Médicas, 1994.</li>
+  </ul>
+
+  <p class="small" style="margin-top:6mm;">Notas de método deste módulo: (1) as citações de Freud seguem a tradução da Companhia das Letras, verificadas na edição em PDF da base de estudo; (2) o quadro da seção 8 é descrição didática simplificada — os critérios diagnósticos completos constam apenas do DSM-5-TR; (3) o caso de abertura é ficção ética composta de padrões clínicos, sem correspondência com pessoa real; (4) referências verificadas uma a uma — nenhuma citação de memória.</p>
+</section>
+
+</body>
+</html>

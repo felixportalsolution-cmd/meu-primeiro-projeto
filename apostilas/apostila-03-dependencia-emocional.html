@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apostila de Exercícios Psicanalíticos para Dependência Emocional — Módulo 03 de 16</title>
+<style>
+  /* ============ DESIGN SYSTEM — SÉRIE SÓBRIO ============ */
+  @page cover{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+  }
+  @page normal{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+    @frame header_frame{ -pdf-frame-content:header_content; left:56pt; width:483pt; top:28pt; height:14pt; }
+    @frame footer_frame{ -pdf-frame-content:footer_content; left:56pt; width:483pt; top:806pt; height:18pt; }
+  }
+
+  body{ font-family:Georgia,"Times New Roman",serif; color:#1c1e21;
+        font-size:10.5pt; line-height:1.6; margin:0; }
+
+  /* ---- Tipografia ---- */
+  h1{ font-size:23pt; line-height:1.25; font-weight:normal; margin:0 0 2mm; color:#1c1e21; }
+  h2{ font-size:14.5pt; font-weight:normal; color:#6b4a55;
+      border-bottom:0.5pt solid #d8d5cf; padding-bottom:1.8mm; margin:10mm 0 4mm; }
+  h3{ font-size:11.5pt; font-weight:bold; margin:6mm 0 2mm; color:#1c1e21; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  ul{ margin:1mm 0 3mm 6mm; padding:0; }
+  li{ margin-bottom:1.4mm; }
+  em{ font-style:italic; }
+  .kicker{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; letter-spacing:0.18em;
+           text-transform:uppercase; color:#6b4a55; margin-bottom:2mm; }
+  .small{ font-size:9pt; color:#565b60; }
+
+  /* ---- Cabeçalho e rodapé correntes ---- */
+  #header_content{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+                   letter-spacing:0.14em; text-transform:uppercase; color:#8a8d90; text-align:right; }
+  #footer_content{ font-family:Georgia,serif; font-size:9pt; color:#565b60; text-align:center; }
+
+  /* ---- Capa e contracapa ---- */
+  .cover{ -pdf-page-break:always; padding:38mm 22mm 0; }
+  .cover .module{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.5pt;
+                  letter-spacing:0.22em; text-transform:uppercase; color:#565b60; }
+  .cover .rule{ border-top:1.6pt solid #1c1e21; width:44mm; margin:6mm 0 8mm; }
+  .cover h1{ font-size:30pt; line-height:1.22; }
+  .cover .series{ margin-top:40mm; font-size:9.5pt; color:#565b60; line-height:1.7; }
+  .ficha{ page-break-before:always; padding-top:6mm; }
+  .ficha table{ width:100%; border-collapse:collapse; font-size:9pt; color:#3a3d40; }
+  .ficha td{ padding:1.4mm 0; border-bottom:0.4pt solid #d8d5cf; vertical-align:top; }
+  .ficha td.k{ width:38mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.1em; text-transform:uppercase; color:#6b4a55; padding-right:4mm; }
+
+  /* ---- Abertura de parte ---- */
+  .part{ page-break-before:always; padding-top:26mm; }
+  .part .num{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:44pt; color:#d8d5cf; line-height:1; }
+  .part h2{ font-size:21pt; color:#1c1e21; border-bottom:none; margin:4mm 0 6mm; }
+  .part p{ max-width:150mm; }
+
+  /* ---- Caixas ---- */
+  .box{ border:0.5pt solid #d8d5cf; border-left:2.2pt solid #6b4a55;
+        background:#f5f2f5; padding:4mm 5mm 3mm; margin:4mm 0 5mm;
+        page-break-inside:avoid; }
+  .box .label{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.16em; text-transform:uppercase; color:#6b4a55;
+               display:block; margin-bottom:1.6mm; }
+  .box p{ margin-bottom:2mm; }
+  .box ul{ margin:1mm 0 2mm 5mm; }
+  .box li{ margin-bottom:1.4mm; }
+  .box.care{ border-left-color:#7a3b3b; background:#faf6f5; }
+  .box.care .label{ color:#7a3b3b; }
+  .box.exercise{ background:#fbfbf9; }
+  .box.exercise .label{ color:#1c1e21; }
+  .box.key{ border-left-color:#565b60; background:#f7f6f3; }
+  .box.key .label{ color:#565b60; }
+  .meta{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; color:#565b60; margin-bottom:2mm; }
+
+  /* ---- Registro de escrita guiado ---- */
+  .lines{ border-bottom:0.4pt solid #b9b5ad; height:7mm; margin-bottom:1.5mm; }
+
+  /* ---- Caso clínico ---- */
+  .vignette{ font-style:italic; color:#3a3d40; padding:1mm 6mm; margin:4mm 0;
+             border-left:0.5pt solid #b9b5ad; page-break-inside:avoid; }
+  .vignette p{ margin-bottom:2mm; }
+
+  /* ---- Resumo de seção ---- */
+  .summary{ margin:5mm 0 2mm; padding:2.5mm 0 0; border-top:0.4pt solid #d8d5cf;
+            font-size:9.5pt; color:#565b60; page-break-inside:avoid; }
+  .summary strong{ color:#1c1e21; font-weight:bold; }
+
+  /* ---- Mapa da apostila (índice) ---- */
+  .map table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm; }
+  .map td{ padding:1.6mm 2mm; border-bottom:0.4pt solid #e6e3dd; vertical-align:top; }
+  .map td.n{ width:9mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt;
+             color:#6b4a55; text-align:right; padding-right:3mm; }
+  .map td.pg{ width:16mm; text-align:right; color:#565b60; font-size:8.5pt; white-space:nowrap; }
+
+  /* ---- Tabelas de conteúdo (diário etc.) ---- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 4mm; }
+  table.grid th{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt; letter-spacing:0.08em;
+                 text-transform:uppercase; color:#6b4a55; text-align:left;
+                 border-bottom:0.8pt solid #6b4a55; padding:1.5mm 2mm; }
+  table.grid td{ border-bottom:0.4pt solid #d8d5cf; padding:2mm 2mm; color:#3a3d40; }
+
+  /* ---- Referências ---- */
+  .refs{ font-size:9pt; line-height:1.55; }
+  .refs li{ margin-bottom:2mm; }
+</style>
+</head>
+<body>
+
+<div id="header_content">Módulo 03 · Dependência Emocional</div>
+<div id="footer_content"><pdf:pagenumber></div>
+
+<!-- ==================== CAPA ==================== -->
+<section style="page-break-before:always;">
+  <div style="padding-top:38mm;">
+    <div class="module">Módulo 03 de 16</div>
+    <div class="rule"></div>
+    <h1>Apostila de Exercícios<br>Psicanalíticos<br>para Dependência Emocional</h1>
+    <div class="series">
+      Formação Psicanalítica para Estudo Independente<br>
+      Série Exercícios Clínicos Aplicados<br><br>
+      <span class="small">Material de estudo — não substitui tratamento clínico.</span>
+    </div>
+  </div>
+</section>
+
+<pdf:nexttemplate name="normal"/>
+<pdf:nextpage/>
+
+<!-- ==================== FICHA ==================== -->
+<section class="ficha">
+  <div class="kicker">Ficha do módulo</div>
+  <h2 style="margin-top:2mm;">Dependência emocional: o módulo 03</h2>
+  <table>
+    <tr><td class="k">Tema</td><td>A dependência emocional como destino de um dado universal — todos começamos a vida dependentes. Winnicott descreve a dependência absoluta e relativa do bebê e o rumo à independência; Freud (1921, via Laplanche e Pontalis) mostra o amor que coloca o outro no lugar do ideal do eu; Schor descreve o abandono afetivo como matriz; Klein mostra o medo de perder o objeto bom interno; e a pesquisa contemporânea (Psicologia USP, Psico-USF) descreve o ciclo que trava adultos em vínculos que ferem.</td></tr>
+    <tr><td class="k">Para quem</td><td>Estudantes de psicanálise em formação, estudando sozinhos, sem tutor.</td></tr>
+    <tr><td class="k">O que você saberá fazer ao final</td><td>Distinguir vínculo, apego e dependência emocional; identificar quais funções psíquicas você delegou ao outro (decidir, regular, suportar); ler a submissão e a idealização como defesas contra a perda; aplicar 14 exercícios graduados de recuperação de função; reconhecer os sinais que exigem encaminhamento profissional imediato.</td></tr>
+    <tr><td class="k">Tempo de estudo</td><td>8 a 12 sessões de 60 a 90 minutos. Módulo dimensionado para um mês de estudo em ritmo constante.</td></tr>
+    <tr><td class="k">Material necessário</td><td>Caderno exclusivo do curso (ou pasta digital), caneta e um horário fixo e tranquilo de estudo.</td></tr>
+    <tr><td class="k">Fontes do módulo</td><td>Winnicott (via Dias, 2021), Freud (1921, via Laplanche e Pontalis, 2007), Schor (2017), Klein (1921–1945/2023), McWilliams (2014), Bowlby (1969/2002), Bution e Wechsler (2016), Santos e Camargo (2024), Lemos e Londoño (2006), DSM-5-TR (APA, 2023). Lista completa em Referências.</td></tr>
+  </table>
+
+  <div class="box care" style="margin-top:8mm;">
+    <span class="label">Cuidado e ética — leia primeiro</span>
+    <p>Este material é de estudo. Ele ensina a compreender e elaborar padrões de dependência emocional do cotidiano e serve de base de formação para quem atende. Ele <strong>não substitui</strong> psicoterapia, psicanálise, psiquiatria ou atendimento de emergência.</p>
+    <p>Dependência emocional intensa não se enfrenta só com exercício de escrita. Se houver, na sua vida ou na de quem você acompanha: relação com violência física, ameaça, humilhação sistemática ou controle que isola (no Brasil, <strong>Ligue 180</strong> — Central de Atendimento à Mulher, gratuita, 24 horas), sofrimento persistente com ideação de morte ou de suicídio (<strong>CVV — 188</strong>, ligação gratuita, 24 horas, sigilosa, ou chat em cvv.org.br), ou incapacidade crescente de trabalhar e cuidar de si — procure um profissional de saúde.</p>
+  </div>
+</section>
+
+<!-- ==================== COMO USAR ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Antes de começar</div>
+  <h2>Como usar esta apostila</h2>
+
+  <p>Você vai estudar sozinho, e este módulo foi escrito para isso: cada conceito é definido antes de ser usado, cada exercício traz instruções completas na própria página. O método tem quatro partes — conceito, cena, exercício, registro — e um ciclo que se repete: compreender, reconhecer em si, executar, reler.</p>
+
+  <h3>O caderno é metade do método</h3>
+  <p>Nenhuma parte desta apostila funciona sem escrita. Não é diário íntimo: é registro de observação, com data, frase literal e releitura. O que não é escrito não pode ser relido; o que não é relido não produz comparação; sem comparação, o padrão de dependência permanece invisível — porque ele se instala justamente onde não olhamos.</p>
+
+  <h3>As quatro partes e o ciclo de estudo</h3>
+  <div class="box">
+    <span class="label">O ciclo</span>
+    <p class="map"><strong>Parte I — Compreender</strong> (oito seções de teoria aplicada) → <strong>Parte II — Reconhecer em si</strong> (quatro instrumentos de auto-observação) → <strong>Parte III — Exercícios</strong> (catorze, em três fases de dificuldade crescente) → <strong>Parte IV — Aprofundar</strong> (leituras comentadas). Ao fim, Síntese e revisão com dez perguntas.</p>
+  </div>
+
+  <h3>Como estudar (regra prática)</h3>
+  <ul>
+    <li><strong>Uma seção ou um exercício por sessão.</strong> Não adianta correr: o material trabalha por associação, e associação precisa de tempo.</li>
+    <li><strong>Leia duas vezes.</strong> Na primeira, sem parar. Na segunda, com caneta, anotando o que incomodou — o incômodo é dado, não ruído.</li>
+    <li><strong>Não pule a Parte II.</strong> Os exercícios da Parte III dependem dos registros dos instrumentos A–D.</li>
+    <li><strong>Escreva nos dias bons, releia nos dias maus.</strong> Nos dias de vínculo tranquilo, colete material; nos dias de pânico de separação, releia o que escreveu — é aí que a comparação se torna prova.</li>
+    <li><strong>Releia suas anotações antes de avançar.</strong> O que você escreveu na semana 1 é a linha de base contra a qual a semana 4 será medida.</li>
+  </ul>
+
+  <p class="summary"><strong>Em resumo:</strong> sessões curtas, caneta na mão, sequência em ordem, releitura obrigatória. Você se obriga a: escrever. A psicanálise que este módulo ensina não fica em hipótese e analogia: ela é verificada no seu próprio registro.</p>
+</section>
+
+<!-- ==================== ABERTURA ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Abertura</div>
+  <h2>O celular que nunca desliga</h2>
+  <div class="vignette">
+    <p>L. tem 34 anos, trabalha bem, tem amigos, vida organizada. Há oito meses está em um relacionamento afetuoso e estável. De fora, nada pareça errado. O problema tem um horário: começa quando o parceiro demora a responder uma mensagem.</p>
+    <p>Demora de quarenta minutos. L. checa o celular dezenove vezes. Primeiro vem uma picada na boca do estômago, depois um roteiro: <em>algo aconteceu; ele se cansou de mim; eu falei demais naquele jantar; vou perder tudo.</em> L. escreve de novo, apaga, escreve. Quando o "oi" finalmente chega, a tensão dissolve em três segundos — e vem, em seguida, a vergonha de ter passado por aquilo. L. não entende: tem trinta e quatro anos, uma carreira sólida, julgamento próprio. Por que uma mensagem sem resposta desorganiza tudo?</p>
+    <p>Nas sessões de estudo deste módulo — que aqui fazemos por escrito, sem terapeuta —, L. começa a fazer um inventário. Descobre que delega ao parceiro funções inteiras: é ele quem diz se o dia valeu, quem decide o que L. quer, quem sustenta a autoestima nos dias ruins. Sozinha num sábado à noite, L. sente algo parecido com desespero — não solidão, desespero. E descobre, mais fundo, uma frase que sempre esteve lá: <em>se eu ficar sozinha, é porque falhei em ser amável o bastante.</em></p>
+  </div>
+  <p>O relato acima é uma <strong>ficção ética</strong>: uma cena composta a partir de padrões clínicos e cotidianos recorrentes, sem correspondência com uma pessoa real. Ele está aqui porque contém, em miniatura, o que este módulo vai tratar: a diferença entre <em>vínculo</em> (que todos precisamos) e <em>dependência emocional</em> (que usa o vínculo como suporte exclusivo de funções que a pessoa não consegue mais exercer sozinha); a angústia de separação que dispara com um atraso de resposta; a submissão e a idealização como moedas com que se paga a permanência; e a pergunta-chave que o módulo inteiro vai trabalhar:</p>
+  <p class="key"><em>"O que exatamente eu não consigo fazer sozinho — e quem eu me torno na presença e na ausência do outro?"</em></p>
+  <p class="summary"><strong>Em resumo:</strong> dependência emocional não é amar demais — é terceirizar no outro funções psíquicas que deveriam ser próprias, e pagar a manutenção do vínculo com submissão, vigilância e autoabandono. O problema não é o amor; é a conta que ele cobra.</p>
+</section>
+
+<!-- ==================== PARTE I ==================== -->
+<div class="part">
+  <div class="num">I</div>
+  <h2>Compreender a dependência emocional</h2>
+  <p>Oito seções curtas. Cada uma entrega um conceito, uma cena e um gancho para o estudo prático. Leia com caneta; ao fim de cada seção há um resumo de três a cinco linhas. A Parte I não pede exercícios de execução — pede compreensão. Ela é o mapa que as Partes II e III vão percorrer.</p>
+  <p class="small">Seções: 1. O vocabulário · 2. Winnicott: a dependência é o começo · 3. O outro no lugar do ideal do eu · 4. Schor: o abandono como matriz · 5. Klein: o medo de perder o objeto bom · 6. O ciclo da dependência · 7. Corpo e cotidiano · 8. A fronteira descritiva</p>
+</div>
+
+<section>
+  <h2>1. O vocabulário: vínculo, apego e dependência</h2>
+  <p>Comece pela disciplina mínima de qualquer formação: usar as palavras com precisão. Três termos convivem confundidos no senso comum — <em>vínculo</em>, <em>apego</em> e <em>dependência emocional</em> — e a diferença entre eles é o primeiro conteúdo técnico deste módulo.</p>
+  <p><strong>Vínculo</strong> é a ligação afetiva entre pessoas; é dado universal da vida humana e não tem nada de patológico. <strong>Apego</strong> é o nome técnico (Bowlby) para o sistema de comportamentos que busca proximidade com uma figura protetora — a criança chora, gruda, segue; o adulto procura, liga, ansia. Bowlby demonstrou que o comportamento de apego é <em>primário</em>: não é dependência de comida disfarçada, é uma necessidade tão básica quanto a alimentação (BOWLBY, 1969/2002).</p>
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Dependência emocional</strong> não é um vínculo forte. É um modo de organizar o próprio psiquismo no qual o outro passa a exercer funções que a pessoa não consegue exercer sozinha — regular o valor de si, decidir, suportar a solidão, garantir a esperança. O vínculo vira infraestrutura: quando o outro se afasta, desabam coisas que deveriam estar no chão próprio.</p>
+  </div>
+  <p>Repare no detalhe decisivo: a dependência não se define pela intensidade do amor, e sim pela <em>função</em> que o outro exerce e pela <em>conduta</em> que sua ausência produz. Duas pessoas podem amar com a mesma intensidade; uma delas continua funcionando quando a outra viaja, e a outra entra em desorganização. O módulo trata da segunda.</p>
+  <p class="summary"><strong>Em resumo:</strong> vínculo é universal; apego é o sistema primário de busca de proteção (Bowlby); dependência emocional é a delegação, em um único canal, de funções psíquicas que deveriam ser próprias. O critério não é o quanto se ama — é o que acontece quando o outro não está lá.</p>
+</section>
+
+<section>
+  <h2>2. Winnicott: a dependência é o começo — o problema é o destino</h2>
+  <p>Aqui há um alívio necessário: dependência não é vergonha. Todos os seres humanos começam a vida em dependência <em>absoluta</em> — e Winnicott, pediatra convertido em analista, fez disso um capítulo central da teoria do amadurecimento. A dependência não é uma falha do design humano; é a condição de partida.</p>
+  <p>O autor que sistematizou essa teoria, Elsa Oliveira Dias, organiza o caminho em três tempos. Na <strong>dependência absoluta</em>, o bebê não sabe sequer que é cuidado: o ambiente precisa se adaptar a ele sem que ele perceba o serviço. Na <strong>dependência relativa</em>, a criança já sabe do ambiente e começa a operar com ele — desilusão progressiva, objetos transicionais, o estágio do "EU SOU", o concernimento. Depois, o crescimento caminha <em>"rumo à independência"</em> — e Dias registra a precisão de Winnicott: mesmo a independência do adulto <strong>"é sempre relativa"</strong>; na velhice, algo da dependência absoluta ou relativa retorna (DIAS, 2021, p. 91).</p>
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>A independência é sempre relativa.</strong> Ninguém se torna autossuficiente no sentido de não precisar de ninguém. A meta do amadurecimento não é precisar de menos gente — é que a necessidade deixe de estar concentrada em um único canal e deixe de cobrar funções que o psiquismo deveria ter incorporado.</p>
+  </div>
+  <p>Do ponto de vista clínico, este é o gancho mais operante da seção: o que congelou na dependência emocional adulta não é o vínculo — é um <em>estágio</em> do amadurecimento que não completou seu trabalho. Uma das conquistas centrais desse estágio é a mais contra-intuitiva de todas: a <strong>capacidade de estar só</strong>. Winnicott mostrou que essa capacidade se estabelece "após a experiência da cena primária" e tem, "na base, necessariamente, 'a experiência de ter ficado só, quando ainda lactente ou criança pequena, na presença da mãe'" (1958g/1983, p. 32, citado em DIAS, 2021, p. 237). Traduzindo: ficar bem sozinho é um ganho <em>relacional</em>. Quem não teve o suficiente de estar só <em>acompanhado</em>, não constrói a versão adulta — e passa a precisar de presença permanente para sustentar a própria continuidade.</p>
+  <p class="summary"><strong>Em resumo:</strong> dependência é a condição de partida de todos; o amadurecimento a transforma em dependência relativa e depois em independência sempre relativa (DIAS, 2021, p. 91). A dependência emocional adulta é um estágio congelado — e sua medida mais sensível é a capacidade de estar só, conquista relacional, não heroísmo.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>3. O outro no lugar do ideal do eu: o que o dependente entrega</h2>
+  <p>Freud deu a esse quadro uma fórmula precisa. Em <em>Psicologia de grupo e análise do ego</em> (1921), ao explicar a fascinação amorosa e a dependência do hipnotizado e do seguidor, descreveu o mecanismo: <em>"uma pessoa estranha é colocada pelo sujeito no lugar do seu ideal do eu"</em> (FREUD, 1921; formulação registrada em LAPLANCHE; PONTALIS, 2007).</p>
+  <p>Antes de usar a fórmula, entenda o termo. O <strong>ideal do eu</strong> é a instância interna que sustenta o valor de si: ela responde, silenciosamente, perguntas como "estou sendo a pessoa que devo ser?", "o que faço vale?". É ela que devolve dignidade nos dias ruins e critério nas decisões. Quando o dependente emocional coloca o parceiro <em>no lugar</em> dessa instância, o resultado é exato e mensurável: o parceiro passa a responder, no lugar dela, as perguntas do valor de si.</p>
+  <div class="box">
+    <span class="label">Conceito — a função terceirizada</span>
+    <p>Amor saudável: o outro <em>reconhece</em> o meu valor, que eu também sustento. Dependência: o outro <em>produz</em> o meu valor, que eu sozinho não produzo. Na primeira, a ausência dói; na segunda, a ausência desorganiza a identidade.</p>
+  </div>
+  <p>A fórmula freudiana explica, de uma vez, três fenômenos cotidianos da dependência. A <strong>fascinação</strong>: o outro é idealizado porque ocupa o lugar do ideal — não se trata de que ele seja de fato extraordinário, e sim de que ele está sentado no trono. A <strong>submissão</strong>: se o outro é meu ideal, contradizê-lo é contradizer o juiz interno; discordar vira arriscar ser desvalidado por inteiro. A <strong>dependência de líderes, gurus e doutrinas</strong>: o mesmo mecanismo em escala pública. McWilliams dá o gancho clínico: <em>"em geral, quanto mais dependente uma pessoa é (ou assim se sente), maior a tendência a idealizar"</em> (McWILLIAMS, 2014, p. 131).</p>
+  <p class="summary"><strong>Em resumo:</strong> no amor que coloca o outro no lugar do ideal do eu (Freud, 1921), o parceiro passa a responder as perguntas do valor de si. Daí vêm a idealização, a submissão e o desespero diante do afastamento — e a regra clínica de McWilliams: quanto mais dependência, mais idealização (2014, p. 131).</p>
+</section>
+
+<section>
+  <h2>4. Schor: o abandono como matriz da dependência</h2>
+  <p>Por que alguns adultos congelam nessa posição? A psicanálise contemporânea brasileira aponta uma matriz recorrente: a experiência precoce do abandono. Daniel Schor estudou as "repercussões subjetivas das situações de abandono afetivo radical ou precoce" — crianças que tiveram de <strong>"se virar"</strong> "por não terem podido contar senão consigo próprias para sobreviver à catástrofe emocional" (SCHOR, 2017).</p>
+  <p>Leia a frase duas vezes, porque ela inverte o senso comum. O depen- dente emocional adulto não é alguém que nunca aprendeu a se virar sozinho — é alguém que aprendeu <em>cedo demais</em>, com o instrumento errado: um psiquismo imaturo obrigado a ser a própria contenção. O que ele construiu então não foi autonomia, mas uma sobrevivência rígida que mais tarde recua diante de qualquer vínculo que importe — e, no vínculo, volta a pedir ao outro tudo o que sobreviver exigiu.</p>
+  <p>Schor descreve três efeitos principais dessa experiência traumática, úteis como lentes de leitura dos seus próprios registros. O <strong>des-historicizante</strong>: a experiência não pode ser guardada como história — não vira memória com endereço; vira destino. O <strong>autoalienante</strong>: a pessoa se descola do próprio aparato perceptivo, na busca de "uma realidade menos terrível". E o <strong>autointoxicante</strong>: a identidade fecha-se "dentro de um conceito integralmente negativo", atribuindo a si o mal que veio do ambiente — o que Schor, com Roussillon, registra como o "mau destino", o <strong>"Eu ruim"</strong> (SCHOR, 2017).</p>
+  <div class="box key">
+    <span class="label">A frase que organiza o módulo</span>
+    <p><em>"Eu ruim"</em> é a conversão do abandono em culpa: em vez de "fui abandonada", "sou o tipo de pessoa que é abandonada". A dependência emocional adulta herda a aritmética: se o problema é o meu ser, então o remédio só pode vir de fora — de alguém que queira ter esse ser por perto. Daí a vigilância, a submissão, o pânico diante de qualquer sinal de desinteresse.</p>
+  </div>
+  <p class="summary"><strong>Em resumo:</strong> o dependente aprendeu a se virar cedo demais, sem contenção — Schor chama de abandono afetivo radical ou precoce (2017). O trauma des-historiciza (vira destino), autoaliena (afasta de si) e autointoxica (instala o "Eu ruim"). A dependência adulta é a herança: se o problema é o meu ser, só um outro que o queira pode ser o remédio.</p>
+</section>
+
+<section>
+  <h2>5. Klein: o medo de perder o objeto bom interno</h2>
+  <p>Existe um motivo pelo qual a ausência do outro dói <em>tanto</em> — mais do que a situação objetiva justificaria. Klein oferece a resposta: o que está em risco na ausência não é apenas o outro real, é o <strong>objeto bom internalizado</strong> — a versão interna, depositada no psiquismo, da pessoa amada.</p>
+  <p>No artigo de 1940 sobre o luto, Klein descreve o mecanismo: <em>"o medo de perder o objeto 'bom' internalizado se torna a fonte perpétua da ansiedade de que a mãe verdadeira morra. No entanto, toda experiência que aponta para a perda do objeto amado real estimula o medo de também perder aquele que foi internalizado"</em> (KLEIN, 2023). Os dois medos se retroalimentam: a perda real ameaça o objeto interno; a fragilidade do objeto interno amplia o terror diante de qualquer perda real.</p>
+  <p>Aplique à dependência emocional: quem não pôde consolidar um objeto bom interno sólido vive o parceiro como o único depósito disponível da bondade interna. Cada mensagem sem resposta não é apenas "ele demorou" — é a ameaça de colapso de uma estrutura interna que nunca terminou de ser construída. É por isso que um atraso de quarenta minutos desorganiza um adulto competente: a escala do desproporcionado não é a da relação atual; é a da arquitetura interna.</p>
+  <p>Há também a face reparativa, que este módulo trabalha como recurso: para Klein, a ansiedade de perder o objeto amado desperta <strong>culpa e impulso de reparação</strong> — o desejo de restaurar o que se teme ter danificado. A reparação é o motor moral do cuidado; o problema começa quando ela se torna manobra: reparar para não perder, pedir perdão por existir, oferecer anulação de si em troca de permanência. O exercício 8 trabalha exatamente essa distinção.</p>
+  <p class="summary"><strong>Em resumo:</strong> na dependência emocional, o que a ausência ameaça é o objeto bom interno (Klein, 1940/2023): perda real e fragilidade interna se retroalimentam. O pânico desproporcional tem arquitetura interna, não só a relação atual, como causa. E o mesmo medo desperta culpa e reparação — motor do cuidado quando autêntico, manobra de anulação quando defensiva.</p>
+</section>
+
+<section>
+  <h2>6. O ciclo da dependência em cinco tempos</h2>
+  <p>Os elementos vistos até aqui (fusão Winnicott, ideal terceirizado Freud, abandono Schor, objeto interno Klein) não se organizam como uma lista — organizam-se como um <strong>ciclo</strong>, que a pesquisa contemporânea descreve com boa consistência. A revisão sistemática de Bution e Wechsler sobre dependência emocional identificou os marcadores recorrentes na literatura (BUTION; WECHSLER, 2016); Santos e Camargo, em artigo da <em>Psicologia USP</em>, descrevem os fatores e as consequências do ciclo nos vínculos conjugais (SANTOS; CAMARGO, 2024). Reunidos, os cinco tempos são:</p>
+  <div class="box">
+    <span class="label">Os cinco tempos</span>
+    <ul>
+      <li><strong>1. Idealização.</strong> O parceiro é investido como portador de tudo o que falta — a fórmula freudiana em operação: ele ocupa o lugar do ideal do eu, e portanto não pode ser visto com defeitos. Quanto mais dependência, mais idealização (McWILLIAMS, 2014, p. 131).</li>
+      <li><strong>2. Fusão.</strong> Os limites entre eu e outro se afrouxam: os planos, as preferências, o humor passam a ser compartilhados por obrigação, não por escolha. É a tentativa adulta de reproduzir a dependência absoluta do início da vida (DIAS, 2021, p. 91).</li>
+      <li><strong>3. Angústia de separação.</strong> Cada afastamento — mesmo trivial — ativa o medo de perder o objeto bom interno (KLEIN, 2023) e reedita a catástrofe de ficar sem contenção (SCHOR, 2017). A resposta não é proporcional ao evento; é proporcional à arquitetura interna.</li>
+      <li><strong>4. Submissão e vigilância.</strong> Para afastar o risco de perda, o dependente antecipa desejos, cancela discordâncias e monitora sinais de desinteresse. A submissão é um seguro contratado contra o abandono — pago com a própria voz.</li>
+      <li><strong>5. Autoabandono e reproches.</strong> Cada concessão engrossa o inventário do "Eu ruim": <em>se preciso me anular para ser amada, é porque o meu ser não basta</em>. E como o idealizado não suporta defeitos, o dependente esconde o próprio esgotamento — o que recarrega o tempo 1: o outro continua parecendo perfeito, e o ciclo recomeça.</li>
+    </ul>
+  </div>
+  <p>Note a armadilha estrutural: o ciclo <em>funciona</em> no curto prazo — a submissão de fato reduz a angústia, a idealização de fato sustenta a esperança. É por isso que ele se consolida. Nenhum dependente emocional "não vê" o preço que paga; ele paga porque a alternativa, no seu mapa interno, é a catástrofe.</p>
+  <p class="summary"><strong>Em resumo:</strong> idealização → fusão → angústia de separação → submissão e vigilância → autoabandono e reproches. O ciclo se sustenta porque alivia no curto prazo; a pesquisa sistemática confirma esses marcadores (BUTION; WECHSLER, 2016; SANTOS; CAMARGO, 2024). Todo exercício deste módulo ataca um ou mais tempos desse ciclo.</p>
+</section>
+
+<section>
+  <h2>7. O corpo e o cotidiano: quatro dimensões observáveis</h2>
+  <p>A dependência emocional não é um sentimento abstrato — ela deixa assinaturas verificáveis no corpo e na rotina. O Cuestionario de Dependencia Emocional (CDE), de Lemos e Londoño, instrumento de referência na área, mapeia fatores dos quais quatro são diretamente observáveis no dia a dia (LEMOS; LONDOÑO, 2006):</p>
+  <div class="box">
+    <span class="label">As quatro dimensões</span>
+    <ul>
+      <li><strong>Ansiedade de separação.</strong> Reações físicas concretas diante da ausência ou da demora: aperto no peito, checagem compulsiva do celular, incapacidade de concentrar-se em outra tarefa até haver resposta. O corpo reage à separação como a um perigo real.</li>
+      <li><strong>Expressão afetiva limitada.</strong> Paradoxalmente, quem mais precisa do outro costuma ser quem menos expressa o que sente <em>de verdade</em>: expressa o que o outro quer ouvir. A afetividade autêntica fica em estoque — por medo de sobrecarregar, aborrecer, afastar.</li>
+      <li><strong>Modificação de planos.</strong> As próprias agendas, projetos e rotinas são sistematicamente reorganizados em função da disponibilidade do outro. O critério de uma decisão deixa de ser "o que é bom para a minha vida" e passa a ser "o que preserva o vínculo".</li>
+      <li><strong>Medo da solidão.</strong> O vazio antecipado do "e se eu ficar sozinha" organiza mais decisões do que qualquer projeto positivo. Permanece-se em vínculos que ferem porque o vazio imaginado parece pior do que a dor atual.</li>
+    </ul>
+  </div>
+  <p>McWilliams acrescenta a assinatura temporal: no dependente, o bem-estar existe <em>dentro</em> do vínculo, e a ausência dispara o que Masterson descreveu como "depressão do abandono" — os pacientes dependentes "se sentiam seguros" no relacionamento e, sozinhos, "sofriam de um desespero terrível, que Masterson chamou de 'depressão do abandono'" (McWILLIAMS, 2014, p. 113). A oscilação entre esses dois estados é um dado diagnóstico de primeira ordem: anote, ao longo da Parte II, <em>como você está dentro</em> e <em>como está fora</em> do vínculo.</p>
+  <p class="summary"><strong>Em resumo:</strong> quatro assinaturas observáveis (LEMOS; LONDOÑO, 2006): ansiedade de separação, expressão afetiva limitada, modificação de planos, medo da solidão. E a oscilação temporal de Masterson via McWilliams (2014, p. 113): segurança no vínculo, desespero fora dele. São essas assinaturas que os instrumentos da Parte II vão capturar.</p>
+</section>
+
+<section>
+  <h2>8. Fronteira descritiva: amor, apego, dependência, dependência patológica</h2>
+  <p>Um alerta de honestidade clínica antes dos exercícios: dependência emocional <strong>não é diagnóstico</strong>. Não há um código para ela no DSM-5-TR (APA, 2023); o manual reconhece quadros relacionados — a dependência de substâncias, os transtornos da personalidade, a ansiedade de separação — mas o quadro descritivo que este módulo estuda é uma <em>configuração de vínculo</em>, descrita pela literatura psicanalítica e pela pesquisa empírica, não uma categoria nosográfica. Esta fronteira é o que permite usar o material sem transformar o parceiro ou a si mesmo em "caso".</p>
+  <table class="grid">
+    <tr><th style="width:34mm;">Dimensão</th><th>Vínculo saudável</th><th>Dependência emocional</th></tr>
+    <tr><td><strong>Amar</strong></td><td>Gosto de você <em>e</em> continuei sendo eu.</td><td>Preciso de você para saber quem eu sou.</td></tr>
+    <tr><td><strong>Ausência</strong></td><td>Dói; eu sinto falta e sigo funcionando.</td><td>Desorganiza; a vida para até o retorno.</td></tr>
+    <tr><td><strong>Divergência</strong></td><td>Discordamos e ambos seguimos inteiros.</td><td>Discordar ameaça o vínculo — e o meu valor.</td></tr>
+    <tr><td><strong>Decisões</strong></td><td>Consulto quem amo; decido com critério próprio.</td><td>Decido para não perder; a opinião do outro é o critério.</td></tr>
+    <tr><td><strong>Imagem de si</strong></td><td>Sustentada por dentro, alimentada pelo vínculo.</td><td>Terceirizada: o outro responde "eu valho?"</td></tr>
+    <tr><td><strong>Sozinho</strong></td><td>Solidão é desconfortável, mas habitável.</td><td>Solidão é catástrofe; depressão do abandono.</td></tr>
+  </table>
+  <p>Use a tabela como régua descritiva, não como veredito. Poucas pessoas estão inteiramente numa coluna; o que importa é a <em>tendência dominante</em> e, sobretudo, o custo: se a coluna da direita descreve dor recorrente, o trabalho desta apostila se aplica. E se descrever dor severa com risco — violência, ideação de morte, colapso funcional —, a regra é a da ficha inicial: profissional de saúde, agora (Ligue 180; CVV 188).</p>
+  <p class="summary"><strong>Em resumo:</strong> dependência emocional é configuração de vínculo, não diagnóstico do DSM-5-TR (APA, 2023). A régua de seis dimensões separa amar de precisar, dor de desorganização, decisão própria de decisão defensiva. O critério de acionamento não é a classificação — é o custo.</p>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE II ==================== -->
+<section class="part">
+  <div class="num">II</div>
+  <h2>Reconhecer em si</h2>
+  <p>Os quatro instrumentos desta parte convertem teoria em dados pessoais. Eles não pedem interpretação — pedem <em>registro</em>. Faça-os antes da Parte III: os exercícios vão usar o que aqui você anotar. Como nos módulos anteriores, escreva no caderno, com data, e não corrija o que escrever enquanto registra.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento A — Diário da ausência</h2>
+  <p>Durante <strong>7 dias</strong>, registre cada episódio em que a ausência (ou a demora de resposta) do outro desorganizou você. Uma linha por episódio. Não interprete — apenas anote. Se nada acontecer em um dia, escreva literalmente "nada registrei": o dado negativo também é dado.</p>
+  <div class="meta">Tempo: 3 a 5 minutos por registro · Material: caderno ou a tabela abaixo copiada · Requer: nenhum preparo</div>
+  <table class="grid">
+    <tr><th style="width:16mm;">Dia</th><th style="width:34mm;">Que ausência (evento)</th><th>O que senti no corpo</th><th>O que fiz em seguida</th><th style="width:14mm;">Intensidade 0–10</th></tr>
+    <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>7</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>A maioria dos registrantes nota, entre o 3º e o 5º dia, que os episódios têm um <em>gatilho</em> mais estreito do que imaginavam: não é "ausência" em geral — é um tipo específico de ausência (demora de resposta em canal específico, tom de voz, fim de semana). Esse estreitamento é o primeiro ganho: ele transforma um destino difuso em um fenômeno com endereço.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Comece pelo corpo. O pensamento costuma dizer "não foi nada" — o corpo registra mesmo assim. Anote apenas a sensação física e a intensidade; o resto virá depois.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Instrumento B — Mapa das funções delegadas</h2>
+  <p>A teoria do módulo diz que o dependente delega ao outro funções que o psiquismo deveria ter incorporado (DIAS, 2021; LAPLANCHE; PONTALIS, 2007). Este mapa identifica <em>quais</em>. Para cada função abaixo, responda: de 0 a 10, quanto dessa função hoje depende de uma pessoa específica? Depois, nomeie a pessoa (pode ser "mãe", "parceiro", "melhor amiga" — ou mais de uma).</p>
+  <div class="meta">Tempo: 20 a 30 minutos · Material: caderno · Requer: Instrumento A preenchido (ajuda, não é pré-requisito)</div>
+  <table class="grid">
+    <tr><th style="width:30mm;">Função</th><th>Pergunta de teste</th><th>Nota 0–10 e nome de quem exerce por mim</th></tr>
+    <tr><td><strong>Decidir</strong></td><td>Quando tenho uma decisão importante, quanto dela só avança depois de ouvir X?</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Regular</strong></td><td>Quando fico angustiada, quanto do meu retorno ao equilíbrio depende de X me acalmar?</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Sustentar</strong></td><td>Quanto do meu sentimento de valer depende de X me confirmar?</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Esperar</strong></td><td>Quanto do meu dia se reorganiza em função da disponibilidade de X?</td><td>&nbsp;</td></tr>
+  </table>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>É comum uma função sair muito acima das outras. Essa função é a <strong>alavanca</strong> do seu ciclo — o exercício 13 trabalha a partir dela. Notas altas em todas as quatro não significam caso grave: significam concentração do investimento em um vínculo específico — o dado relevante é a concentração, não a soma.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Pense no último mês e procure um episódio concreto de cada função (a decisão que esperou, o dia que virou em função do humor de X). Notas atribuídas a episódios concretos são mais honestas que notas atribuídas a autoimagem.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento C — Termômetro de distância</h2>
+  <p>Este instrumento mede a oscilação descrita na seção 7 — segurança dentro do vínculo, desespero fora dele (McWILLIAMS, 2014, p. 113). Durante <strong>7 dias</strong>, ao acordar e antes de dormir, dê uma nota de 0 a 10 ao seu bem-estar <em>naquele momento</em> — e marque se o outro estava <em>presente</em>, <em>distante</em> (trabalho, viagem, sem resposta) ou <em>em conflito</em> com você.</p>
+  <div class="meta">Tempo: 1 minuto, duas vezes ao dia · Material: caderno ou tabela abaixo · Requer: nenhum preparo</div>
+  <table class="grid">
+    <tr><th style="width:16mm;">Dia</th><th>Manhã: nota + situação (P / D / C)</th><th>Noite: nota + situação (P / D / C)</th></tr>
+    <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>7</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <p class="small">P = presente · D = distante · C = em conflito. Ao final da semana, calcule a média das notas com o outro presente e a média das notas com o outro distante. A <strong>diferença</strong> entre as duas médias é o dado do instrumento.</p>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>Se a diferença for pequena (2 pontos ou menos), seu bem-estar tem bases internas razoáveis — e o material deste módulo serve como refinamento. Se for grande (4 pontos ou mais), você está diante da depressão do abandono em operação: os exercícios da Fase 2, em especial o 10, dirigem-se diretamente a essa diferença.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Esqueceu de anotar em algum dia? Não recupere de memória — deixe em branco e siga. Dado recuperado de memória mede o que você <em>acha</em> que sentiu, e isso é exatamente o que o instrumento quer evitar.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Instrumento D — Inventário das trocas</h2>
+  <p>Todo vínculo tem trocas; o dependente emocional, porém, paga tarifas assimétricas sem percebê-las como pagamento. Este inventário lista, para o vínculo que mais ocupa o seu ciclo: <strong>(1) o que eu recebo</strong> desse vínculo; <strong>(2) o que eu pago</strong> (planos modificados, opiniões caladas, tarefas absorvidas, amizades afrouxadas); <strong>(3) o que temo perder</strong> se disser não uma vez. Escreva no mínimo cinco itens por coluna — e escreva os itens concretos, das últimas semanas, não os abstratos.</p>
+  <div class="meta">Tempo: 30 a 40 minutos · Material: caderno · Requer: nenhum preparo (melhor após os instrumentos A–C)</div>
+  <table class="grid">
+    <tr><th>O que eu recebo</th><th>O que eu pago</th><th>O que temo perder se disser "não"</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <p>Relacionado à matriz de Schor (2017): olhe a terceira coluna com a lente do "Eu ruim". Se o que você teme perder ao dizer "não" é a <em>permanência</em> — e não algo específico que o vínculo dá —, a terceira coluna está descrevendo a catástrofe original reeditada, não a relação atual.</p>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>Quase sempre a segunda coluna contém itens que o registrante nunca tinha classificado como custo ("encontro as amigas dele, não as minhas"). Nomear um custo como custo já o modifica: a partir da nomeação, ele exige justificativa para continuar.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Comece pela coluna do meio. Pergunte: o que eu deixei de fazer nas últimas duas semanas por causa desse vínculo? Cada resposta é um item — e costuma vir fácil.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE III ==================== -->
+<section class="part">
+  <div class="num">III</div>
+  <h2>Exercícios</h2>
+  <p>Catorze exercícios em três fases de dificuldade crescente. A Fase 1 nomeia e organiza o que os instrumentos capturaram; a Fase 2 articula teoria e registro — é onde a mudança começa; a Fase 3 testa a mudança na vida real. Não pule fases: a graduação é parte do método. Faça um exercício por sessão de estudo, no máximo dois.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 1 — Nomear</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 1 · Nomear o dependente em você</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Partes I e II lidas</div>
+    <p><strong>Tarefa.</strong> Em uma página, escreva a sua própria definição de dependência emocional — não a da apostila. Use pelo menos três dados concretos dos seus instrumentos (um episódio do Diário da ausência, uma função do Mapa, uma linha do Termômetro). Termine com uma frase que comece por "Nos meus registros, dependência emocional é...".</p>
+    <p><strong>O que esperar.</strong> A primeira definição tende a sair genérica ("é precisar demais da pessoa"). Reforce a exigência: sem dado concreto, não vale. A segunda versão — reescreva se preciso — é a que vale, porque é a única que você poderia defender apontando o caderno.</p>
+    <p><strong>Se travar.</strong> Copie a frase da abertura ("o que exatamente eu não consigo fazer sozinho?") e responda com três orações curtas, cada uma com um exemplo do caderno.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 2 · O termômetro lido</span>
+    <div class="meta">Tempo: 25 min · Material: caderno · Requer: Instrumento C completo</div>
+    <p><strong>Tarefa.</strong> Calcule as duas médias do Termômetro (com o outro presente / distante) e escreva a diferença. Depois responda por escrito: (a) qual situação apareceu mais vezes — P, D ou C?; (b) a maior queda de nota: o que aconteceu nas 24 horas anteriores?; (c) a diferença que você encontrou confirma ou corrige a imagem que você tinha de si?</p>
+    <p><strong>O que esperar.</strong> O item (c) é o mais valioso e o mais desconfortável: quase sempre o número corrige a autoimagem — para mais ou para menos. Anote a frase literal do seu espanto. Ela será matéria-prima do exercício 12.</p>
+    <p><strong>Se travar.</strong> Se a diferença deu pequena e você se sentiu frustrado, releia a seção 8: pequena diferença é resultado, não fracasso. Registre mesmo assim — e o que você esperava encontrar também é dado.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 3 · Dicionário do "não posso"</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Instrumento A</div>
+    <p><strong>Tarefa.</strong> Construa um dicionário pessoal de situações em que você não consegue agir sozinho. Três colunas de palavras: <em>não consigo dizer não</em> (liste situações concretas), <em>não consigo ficar</em> (lugares/rotinas que você não sustenta sem companhia), <em>não consigo decidir</em> (decisões que travam sem consulta). Mínimo de cinco verbetes por coluna, cada um com uma cena de verdade, com data.</p>
+    <p><strong>O que esperar.</strong> As três colunas raramente têm o mesmo tamanho — a menor revela a área do seu psiquismo mais bem sustentada, e a maior, a função-alavanca do exercício 13. O dicionário transforma "eu sou dependente" (identidade) em "eu não consigo X, Y, Z" (funções) — e funções podem ser retomadas uma a uma.</p>
+    <p><strong>Se travar.</strong> Percorra um dia comum de ontem, hora por hora, e pergunte a cada hora: "aqui, eu decidi ou consultei?". Cada consulta obrigatória é um verbete.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 4 · Mapa comentado</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Instrumento B</div>
+    <p><strong>Tarefa.</strong> Releia o Mapa das funções delegadas e comente por escrito cada uma das quatro funções (decidir, regular, sustentar, esperar): onde essa função foi aprendida? Quem a exercia na sua infância quando ela deveria ter sido incorporada? O que acontecia quando essa pessoa faltava?</p>
+    <p><strong>O que esperar.</strong> Aqui a teoria de Schor ganha endereço biográfico (SCHOR, 2017): o comentário costuma trazer à tona a cena em que "se virar sozinho" foi instalado cedo demais — ou, ao contrário, em que nunca foi exigido. Não force uma resposta única; o objetivo é abrir a história, não fechá-la em veredito.</p>
+    <p><strong>Se travar.</strong> Responda apenas pela função de nota mais alta, e apenas a terceira pergunta ("o que acontecia quando faltava?"). Uma cena escrita já abre o mapa.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 5 · Inventário do "Eu ruim"</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: registros das duas semanas</div>
+    <p><strong>Tarefa.</strong> Reúna as frases de autoacusação dos seus registros — as que culpam o próprio ser, não um comportamento ("sou o tipo de pessoa que...", "eu estrago tudo", "por isso ninguém fica"). Liste-as literalmente. Ao lado de cada uma, escreva a tradução em termos de fato: "reclamei do atraso", "não consegui dizer não à visita". Schor descreve esse movimento como a passagem do "mau destino" ao "Eu ruim" — o abandono convertido em culpa de ser (SCHOR, 2017).</p>
+    <p><strong>O que esperar.</strong> A tradução muda a escala da acusação: de "meu ser é o problema" (sem saída) para "meu comportamento num dia" (trabalhável). Não force você a acreditar na versão nova; basta registrá-la ao lado da antiga. O contraste opera sozinho nas releituras.</p>
+    <p><strong>Se travar.</strong> Pegue a autoacusação mais frequente e pergunte: o que exatamente <em>eu fiz</em>, em tempo de verbo, no episódio que a gerou? Se a resposta é um verbo, a acusação era de fato; se é um ser, é o "Eu ruim" — anote essa distinção.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 2 — Articular</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 6 · O ideal do eu emprestado</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: seção 3 lida</div>
+    <p><strong>Tarefa.</strong> Liste as perguntas do valor de si que hoje só têm resposta quando X responde ("sou boa o suficiente?", "o que faço vale?"). Ao lado de cada uma, escreva: (a) como X responde — gesto, tom, mensagem, presença; (b) quando foi a última vez que você respondeu essa pergunta sem consultar ninguém; (c) o que aconteceu na sua história para a resposta interna ter sido desligada.</p>
+    <p><strong>O que esperar.</strong> A lista costuma ser curta — três a cinco perguntas — e surpreendentemente antiga: muitas são perguntas da adolescência ou de um casamento anterior, respondidas hoje por um interlocutor que nem existia na época. A fórmula freudiana deixa de ser conceito e vira arqueologia (LAPLANCHE; PONTALIS, 2007).</p>
+    <p><strong>Se travar.</strong> Comece pela pergunta que mais dói quando X demora a responder. A demora dói justamente onde a pergunta ficou sem resposta interna.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 7 · A acusação traduzida</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Exercício 5</div>
+    <p><strong>Tarefa.</strong> Pegue os três episódios mais intensos do Diário da ausência e escreva, para cada um, a acusação completa em duas versões: a versão dirigida ao outro ("você me abandonou, você não se importa") e a versão dirigida a si ("Eu ruim: se precisasse menos, não sofria"). Depois escreva a terceira versão — a versão de fato: o que aconteceu, o que você sentiu, o que você fez, e a distância entre o evento e a catástrofe imaginada.</p>
+    <p><strong>O que esperar.</strong> A teoria de Klein prevê que os dois primeiros versos alternam (a perda do objeto real e do objeto interno se retroalimentam — KLEIN, 2023). O exercício não pede para eliminar a acusação: pede para colocá-la <em>por escrito, em terceira versão</em>, ao lado das outras duas. O leitor que compara as três versões na releitura já não é mais o mesmo que só vivia a primeira.</p>
+    <p><strong>Se travar.</strong> Escreva primeiro a versão de fato — ela é a mais fácil, porque não exige estilo, apenas cronologia.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 8 · Culpa e reparação: letra pequena</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: seção 5 lida</div>
+    <p><strong>Tarefa.</strong> Liste seus gestos recentes de reparação no vínculo (pedidos de desculpa, presentes, concessões, cessões de plano, explicações excessivas). Para cada um, classifique: <em>reparação autêntica</em> — eu reconheço um dano real que causei e quero restaurar; ou <em>manobra de anulação</em> — eu me anulo para garantir que o objeto não vá embora (KLEIN, 2023). Escreva o critério que usou na classificação.</p>
+    <p><strong>O que esperar.</strong> O critério é o resultado mais importante do que a classificação. O critério honesto costuma ser: "autêntica quando eu assumo um dano específico; manobra quando peço perdão <em>por existir</em>". Quem formula esse critério uma vez passa a ouvir a diferença na própria voz, em tempo real.</p>
+    <p><strong>Se travar.</strong> Teste contrafactual: se o outro não fosse importante para mim, eu pediria desculpas por isso? Se a resposta é não, a reparação era manobra.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 9 · Submissão auditada</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Instrumento D</div>
+    <p><strong>Tarefa.</strong> Pegue três concessões da coluna "o que eu pago" e audite cada uma: o que essa concessão <em>comprou</em> de fato? (paz momentânea, evitar discussão, imagem de "compreensiva"). O seguro valeu o prêmio? Escreva o balanço: preço pago / cobertura obtida / quanto tempo a paz durou.</p>
+    <p><strong>O que esperar.</strong> O balanço expõe o motor do ciclo (seção 6): a submissão funciona no curto prazo — e é justamente o sucesso momentâneo que a consolida. Não tente concluir "nunca mais me submeto": registre o balanço. A decisão de mudar de política vem da Fase 3, com dados, não de um juramento.</p>
+    <p><strong>Se travar.</strong> Escolha a concessão mais recente e mais pequena — o balanço de uma concessão trivial é mais honesto que o de um sacrifício grandioso.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 10 · Ensaio da presença</span>
+    <div class="meta">Tempo: 15 min por dia, 5 dias · Material: cronômetro · Requer: Instrumento C concluído</div>
+    <p><strong>Tarefa.</strong> Protocolo da capacidade de estar só (DIAS, 2021, p. 237): por 5 dias, reserve 15 minutos sozinho, em silêncio, sem celular, sem música, sem tarefa — só você e o caderno ao lado (pode escrever, não precisa). Antes, dê nota 0–10 à sua angústia antecipada; depois, à angústia real sentida. Registre as duas notas e uma frase sobre o que apareceu.</p>
+    <p><strong>O que esperar.</strong> A angústia antecipada quase sempre supera a sentida — às vezes em vários pontos. Na base dessa diferença se reconstrói o que Winnicott descreveu: estar só <em>na presença de outro internalizado</em> é experiência conquistada, não traço de caráter. Não force prazer ou transcendência; o objetivo é medir a distância entre o medo e o fato.</p>
+    <p><strong>Se travar.</strong> Comece com 5 minutos. O protocolo é graduável — o que não pode faltar é o registro das duas notas, porque sem ele o exercício vira mera exposição, não ensaio.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 3 — Integrar</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 11 · Testemunho externo</span>
+    <div class="meta">Tempo: 40 min · Material: caderno · Requer: todos os exercícios da Fase 1</div>
+    <p><strong>Tarefa.</strong> Escreva, em segunda pessoa, um testemunho de si para si: o que você observou, nestas semanas de registro, sobre o seu modo de amar e de precisar? Escreva como quem depõe — com fatos, datas, frases literais do caderno — e não como quem aconselha. Mínimo de uma página. Guarde: este texto será relido no fim do módulo.</p>
+    <p><strong>O que esperar.</strong> O testemunho produz o efeito que a literatura clínica descreve no acompanhamento terapêutico: uma instância observadora separada do turbilhão (o lugar que, na clínica, o analista ocupa). Você não precisa acreditar no que escrever; precisa escrever com fidelidade aos registros. O resto o processo faz.</p>
+    <p><strong>Se travar.</strong> Comece pela frase: "O que eu vi, nos registros destas semanas, foi...". Depois continue com datas. O tom depoente se instala pela matéria-prima.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 12 · Reunião das vozes</span>
+    <div class="meta">Tempo: 40 min · Material: caderno · Requer: Exercícios 5, 7 e 11</div>
+    <p><strong>Tarefa.</strong> Reúna as três vozes que seus registros revelaram: <em>a dependente</em> (a que implora, vigia, anula), <em>a acusadora</em> (a que diz "Eu ruim"), e <em>a testemunha</em> (a que depõe com fatos — exercício 11). Escreva um diálogo de uma página entre as três sobre o episódio mais difícil do seu Diário da ausência. Regras: cada voz fala na sua língua (a dependente implora, a acusadora acusa, a testemunha data); a testemunha não convence as outras — apenas testemunha.</p>
+    <p><strong>O que esperar.</strong> O objetivo não é silenciar a dependente nem vencer a acusadora — é instalar a testemunha como terceiro canal. Na releitura, você notará que o diálogo muda de tom entre a primeira escrita e a segunda: a testemunha ganha espaço sozinha.</p>
+    <p><strong>Se travar.</strong> Dê a cada voz no máximo três falas. A brevidade obriga cada voz ao essencial — e impede o monólogo disfarçado de diálogo.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 13 · Retomar funções por alavanca</span>
+    <div class="meta">Tempo: protocolo de 2 semanas · Material: caderno · Requer: Instrumento B e Exercício 3</div>
+    <p><strong>Tarefa.</strong> Identifique sua função-alavanca (a de nota mais alta no Instrumento B). Por duas semanas, pratique a retomada <em>graduada</em> dessa função: três vezes por semana, execute sozinho um ato pequeno que antes exigia consulta ou presença — decidir um programa, regular-se com uma caminhada em vez de uma ligação, sustentar uma opinião em voz alta. Registre cada ato: o que fez, nota de angústia antecipada, nota de angústia real, quanto tempo o efeito durou.</p>
+    <p><strong>O que esperar.</strong> A lógica é a mesma do exercício 10 em escala funcional: cada ato retomado atualiza o registro interno de que a função existe em você. Não acelere — atos pequenos e registrados valem mais que gestos heroicos sem registro. A dependência não se desfaz por decisão; se desfaz por retrabalho de função (DIAS, 2021).</p>
+    <p><strong>Se travar.</strong> Se faltar coragem para o ato, registre a tentativa travada com as duas notas: o dado do que trava — e em que hora, com quem — também é mapa.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 14 · Mapa final</span>
+    <div class="meta">Tempo: 45 min · Material: caderno completo · Requer: tudo o que veio antes</div>
+    <p><strong>Tarefa.</strong> Releia o caderno inteiro do módulo e escreva o mapa final: (a) os cinco tempos do ciclo (seção 6) desenhados com <em>os seus</em> exemplos em cada tempo; (b) o que mudou e o que não mudou — com dados (notas, episódios, frases literais); (c) a resposta atual à pergunta da abertura: <em>"O que exatamente eu não consigo fazer sozinho — e quem eu me torno na presença e na ausência do outro?"</em>; (d) o próximo passo concreto — uma função, um protocolo, uma fronteira.</p>
+    <p><strong>O que esperar.</strong> Compare este mapa com o exercício 1: a distância entre as duas definições é a medida real do módulo. Se a distância for pequena, releia os registros em uma semana — a consolidação às vezes acontece depois da página, não nela.</p>
+    <p><strong>Se travar.</strong> Responda apenas (c). Uma resposta honesta à pergunta da abertura, ancorada em dados, já é o mapa.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE IV ==================== -->
+<section class="part">
+  <div class="num">IV</div>
+  <h2>Aprofundar</h2>
+  <p>Leituras comentadas para quem quiser ir além deste módulo. Nenhuma é obrigatória; todas são verificáveis. Prefira, na ordem: as duas leituras de entrada, depois as teóricas.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Leituras comentadas</h2>
+  <ul class="refs">
+    <li><strong>DIAS, E. O. <em>A teoria do amadurecimento de D. W. Winnicott</em>.</strong> A porta de entrada mais clara para a teoria da dependência como estágio. Comece pelo capítulo sobre dependência absoluta e relativa; releia a seção sobre a capacidade de estar só com o exercício 10 feito — o texto muda de natureza quando você tem dados próprios.</li>
+    <li><strong>SANTOS, T. de O.; CAMARGO, M. R. Dependência emocional em relacionamentos conjugais (2024).</strong> Artigo de acesso aberto (SciELO) que atualiza o quadro: fatores, consequências e a discussão sobre gênero. Leia para ver que o fenômeno que você registrou em 7 dias tem literatura científica por trás.</li>
+    <li><strong>SCHOR, D. <em>Heranças invisíveis do abandono afetivo</em> (2017).</strong> A matriz histórica da dependência. Densa; leia em sessões curtas. Os capítulos sobre as dimensões des-historicizante, autoalienante e autointoxicante iluminam o exercício 4.</li>
+    <li><strong>KLEIN, M. <em>Amor, culpa e reparação e outros trabalhos</em> (2023).</strong> Para a dinâmica do objeto interno e da reparação. O artigo de 1940 sobre o luto sustenta as seções 5 e 8 deste módulo; o ensaio que dá título ao volume amplia a discussão da culpa.</li>
+    <li><strong>McWILLIAMS, N. <em>Diagnóstico psicanalítico</em> (2014).</strong> O capítulo sobre personalidade dependente é a melhor síntese clínica em português acessível: idealização, "depressão do abandono", manejo. Leia depois de terminar a Parte III — cada parágrafo vai reconhecer seus registros.</li>
+    <li><strong>BOWLBY, J. <em>Apego</em> (1969/2002).</strong> Para quem quiser a base evolutiva do vínculo e da angústia de separação. O volume 1 (Apego e perda) explica por que a ausência do outro é processada pelo cérebro como perigo e não como saudade.</li>
+    <li><strong>LAPLANCHE, J.; PONTALIS, J.-B. <em>Vocabulário da psicanálise</em> (2007).</strong> Verbete "Ideal do ego ou ideal do eu": a genealogia freudiana da fórmula usada na seção 3, com as referências exatas dos textos de Freud. Use como instrumento de trabalho, não como leitura corrida.</li>
+    <li><strong>BUTION, J.; WECHSLER, S. M. Dependência emocional: uma revisão sistemática da literatura (2016).</strong> Mapa da produção científica até 2016: definições em disputa, instrumentos de medida, lacunas. Bom para contextualizar por que o campo ainda discute o próprio conceito.</li>
+  </ul>
+
+  <h3>Fontes clínicas e de proteção</h3>
+  <div class="box">
+    <span class="label">Se o vínculo fere</span>
+    <p>Violência física, ameaça, humilhação sistemática ou controle que isola: <strong>Ligue 180</strong> (Central de Atendimento à Mulher — gratuita, 24 h). Sofrimento persistente, ideação de morte ou de suicídio: <strong>CVV — 188</strong> (ligação gratuita, 24 h, sigilo) ou chat em cvv.org.br. Incapacidade crescente de trabalhar e cuidar de si: procure psicólogo(a) ou médico(a). Estudar sobre um padrão não substitui tratar dele.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== SÍNTESE ==================== -->
+<section>
+  <div class="kicker">Síntese e revisão</div>
+  <h2>O que este módulo ensinou</h2>
+
+  <h3>O mapa do módulo</h3>
+  <div class="box">
+    <ul>
+      <li><strong>1.</strong> Dependência é a condição de partida de todo ser humano; o amadurecimento a transforma em dependência relativa e independência sempre relativa (DIAS, 2021, p. 91).</li>
+      <li><strong>2.</strong> A dependência emocional adulta é um estágio congelado, não um defeito de caráter — e sua medida mais sensível é a capacidade de estar só (DIAS, 2021, p. 237).</li>
+      <li><strong>3.</strong> No amor dependente, o outro é colocado no lugar do ideal do eu — por isso a idealização e a submissão (FREUD, 1921, via LAPLANCHE; PONTALIS, 2007).</li>
+      <li><strong>4.</strong> A matriz histórica costuma ser o abandono afetivo precoce: quem se virou cedo demais volta a pedir ao vínculo o que sobreviver exigiu (SCHOR, 2017).</li>
+      <li><strong>5.</strong> O "Eu ruim" converte abandono em culpa de ser — daí a aritmética de que só um outro pode ser o remédio (SCHOR, 2017).</li>
+      <li><strong>6.</strong> A ausência dói além do evento porque ameaça o objeto bom interno, não apenas o objeto real (KLEIN, 2023).</li>
+      <li><strong>7.</strong> O ciclo de cinco tempos: idealização → fusão → angústia de separação → submissão e vigilância → autoabandono (BUTION; WECHSLER, 2016; SANTOS; CAMARGO, 2024).</li>
+      <li><strong>8.</strong> O corpo registra: ansiedade de separação, expressão afetiva limitada, modificação de planos, medo da solidão (LEMOS; LONDOÑO, 2006) — e a oscilação de Masterson entre segurança no vínculo e desespero fora dele (McWILLIAMS, 2014, p. 113).</li>
+    </ul>
+  </div>
+
+  <h3>Dez perguntas de revisão</h3>
+  <p class="small">Responda por escrito, sem consultar o texto. Depois confira as chaves. Se errar duas ou mais, releia a seção indicada na chave — não a resposta.</p>
+  <ol>
+    <li>Qual é a diferença entre dependência (condição universal) e dependência emocional (padrão problemático)?</li>
+    <li>Por que a capacidade de estar só é descrita como conquista <em>relacional</em>?</li>
+    <li>Explique, com suas palavras, a fórmula "o outro no lugar do ideal do eu".</li>
+    <li>Quais são os três efeitos do abandono descritos por Schor?</li>
+    <li>O que é o "Eu ruim" e por que ele sustenta a dependência?</li>
+    <li>Por que um atraso de quarenta minutos pode desorganizar um adulto competente?</li>
+    <li>Liste os cinco tempos do ciclo da dependência, em ordem.</li>
+    <li>Quais são as quatro dimensões corporais observáveis do CDE?</li>
+    <li>O que é a "depressão do abandono" de Masterson?</li>
+    <li>Por que dependência emocional não é um diagnóstico do DSM-5-TR — e o que isso muda no estudo?</li>
+  </ol>
+
+  <h3>Chaves de verificação</h3>
+  <ol class="small refs">
+    <li>Dependência é o estágio de partida, transformável pelo amadurecimento; dependência emocional é o congelamento desse estágio, com funções psíquicas delegadas a um único vínculo. (Seções 1–2)</li>
+    <li>Porque se constrói a partir da experiência de estar só na presença de outro internalizado — ganho relacional internalizado, não heroísmo individual. (Seção 2)</li>
+    <li>O parceiro passa a responder, no lugar da instância interna, as perguntas do valor de si; daí a idealização (ele ocupa o trono) e a submissão (contradizê-lo é arriscar ser desvalidado). (Seção 3)</li>
+    <li>Des-historicizante (vira destino), autoalienante (afasta de si) e autointoxicante (fecha a identidade num conceito negativo). (Seção 4)</li>
+    <li>A conversão do abandono em culpa do ser: se o problema é o meu ser, o remédio só pode vir de fora — de quem queira ter esse ser por perto. (Seção 4)</li>
+    <li>Porque o que está em risco é o objeto bom interno ainda frágil: a escala do desproporcionado é a da arquitetura interna, não a da relação atual. (Seção 5)</li>
+    <li>Idealização → fusão → angústia de separação → submissão e vigilância → autoabandono e reproches. (Seção 6)</li>
+    <li>Ansiedade de separação; expressão afetiva limitada; modificação de planos; medo da solidão. (Seção 7)</li>
+    <li>O desespero terrível do dependente quando está sozinho — segurança dentro do vínculo, colapso fora dele. (Seção 7)</li>
+    <li>Porque é uma configuração de vínculo descrita pela literatura clínica e empírica, não uma categoria nosográfica; isso permite estudá-la com honestidade, sem transformar ninguém em "caso". (Seção 8)</li>
+  </ol>
+
+  <div class="box key">
+    <span class="label">A pergunta da abertura, relida</span>
+    <p><em>"O que exatamente eu não consigo fazer sozinho — e quem eu me torno na presença e na ausência do outro?"</em> Depois de 14 exercícios, a pergunta mudou de natureza: o que era destino é agora um inventário de funções — algumas retomadas, outras em protocolo. A pergunta continua válida; a resposta, a partir de agora, é mantida em dia pelo caderno.</p>
+  </div>
+</section>
+
+<!-- ==================== REFERÊNCIAS ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Referências</div>
+  <h2>Fontes de referência</h2>
+  <ul class="refs">
+    <li>AMERICAN PSYCHIATRIC ASSOCIATION. <em>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</em>. Tradução Maria Izabel Azevedo et al. Porto Alegre: Artmed, 2023.</li>
+    <li>BOWLBY, J. <em>Apego: a natureza do vínculo</em>. Tradução Álvaro Cabral. 3. ed. São Paulo: Martins Fontes, 2002. (Apego e perda, v. 1). Original de 1969.</li>
+    <li>BUTION, J.; WECHSLER, S. M. Dependência emocional: uma revisão sistemática da literatura. <em>Estudos Interdisciplinares em Psicologia</em>, Londrina, v. 6, n. 1, p. 77-101, 2016.</li>
+    <li>DIAS, E. O. <em>A teoria do amadurecimento de D. W. Winnicott</em>. 4. ed. Rio de Janeiro: DWW Editorial, 2021.</li>
+    <li>KLEIN, M. <em>Amor, culpa e reparação e outros trabalhos (1921-1945)</em>. Tradução André Cardoso; coordenação Elias M. da Rocha Barros. Rio de Janeiro: Ubu; Imago, 2023.</li>
+    <li>LAPLANCHE, J.; PONTALIS, J.-B. <em>Vocabulário da psicanálise</em>. São Paulo: Martins Fontes, 2007.</li>
+    <li>LEMOS, M. H.; LONDOÑO, N. H. <em>Cuestionario de Dependencia Emocional: manual</em>. Bogotá: Universidad San Buenaventura, 2006.</li>
+    <li>McWILLIAMS, N. <em>Diagnóstico psicanalítico: estrutura de personalidade e processo psicoterápico</em>. 2. ed. Porto Alegre: Artmed, 2014.</li>
+    <li>SANTOS, T. de O.; CAMARGO, M. R. Dependência emocional em relacionamentos conjugais: possíveis fatores e consequências. <em>Psicologia USP</em>, São Paulo, v. 35, e220002, 2024. DOI 10.1590/0103-6564e220002.</li>
+    <li>SCHOR, D. <em>Heranças invisíveis do abandono afetivo</em>. São Paulo: Edgard Blücher, 2017. (Série Psicanálise Contemporânea; coordenação Flávio Ferraz).</li>
+  </ul>
+
+  <h3>Notas de método</h3>
+  <p class="small">Citações extraídas diretamente das obras: Schor (2017, extratos verificados das p. 19, 20 e 28), Dias (2021, p. 91 e p. 237), Klein (2023, passagem do artigo de 1940; citação por artigo, sem página impressa extraível), McWilliams (2014, p. 113 e p. 131, edição impressa Artmed), Freud (1921) via registro de Laplanche e Pontalis (2007). Dados de pesquisa: Bution e Wechsler (2016), Santos e Camargo (2024), Lemos e Londoño (2006). O caso da abertura é composto com fins didáticos: não descreve pessoa real, e qualquer semelhança é coincidência. Nenhum conteúdo deste módulo constitui diagnóstico, prescrição ou substituição de atendimento profissional.</p>
+</section>
+
+</body>
+</html>

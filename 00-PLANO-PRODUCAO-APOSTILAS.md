@@ -62,14 +62,14 @@
 
 ## 6. Estado
 
-- Base de conhecimento: **223 materiais (180 únicos)** — ver `../base-conhecimento/00-INDICE-MATERIAIS-RECEBIDOS.md`.
-- Fila de OCR: 17 itens (processar sob demanda, na redação de cada apostila).
-- Lacunas de pesquisa a fechar: Fonagy, Kernberg, Van der Kolk, neurociência afetiva (Solms/Damásio/Panksepp), Klein *Inveja e Gratidão*, Badinter, Bowlby (apego — crítico para a apostila 03).
-- Entrega: sem repositório GitHub definido; PDFs ficam em `/workspace/produto/`.
+- Base de conhecimento: catálogo original (223 materiais / 180 únicos) perdido em reset do ambiente; sobrevivem **41 lotes de upload** em `/mnt/vibefs/uploads/` — catálogo sendo reconstruído progressivamente. Reenvios de materiais perdidos são bem-vindos.
+- Fila de OCR: reconstruir sob demanda, na redação de cada apostila.
+- Entrega: repositório GitHub `felixportalsolution-cmd/meu-primeiro-projeto` — apostilas 01–02 mescladas via PR #1; apostila 03 em PR #2 (draft).
 
 ### Aprovadas
 - **Apostila 01 — Ansiedade**: FINAL, 28 p., acento teal `#2f5d62`. QA completo (programático + visual).
 - **Apostila 02 — Depressão**: FINAL, 29 p., acento slate `#47566e`. QA completo.
+- **Apostila 03 — Dependência Emocional**: FINAL, 30 p., acento vinho suave `#6b4a55` (fundo de caixa `#f5f2f5`). Fontes verificadas por extração direta: Schor (2017), Dias/Winnicott (2021, p. 91 e p. 237), Klein (2023), McWilliams (2014, p. 113 e p. 131), Laplanche e Pontalis (2007, verbete Ideal do eu), DSM-5-TR (menção). Pesquisa externa verificada: Bution e Wechsler (2016), Santos e Camargo (Psicologia USP, 2024), Lemos e Londoño (2006/CDE), Bowlby (1969/2002). QA completo (programático + visual 8/8).
 
 ### Lições técnicas consolidadas
 - Quebra de página determinística = `<pdf:nextpage/>`; `page-break-before:always` em `<section>` é não confiável no xhtml2pdf (em `h2`/`h3` inline funciona).
@@ -78,4 +78,7 @@
 - Modelo de imagem alucina texto pequeno de cabeçalho; confirmar sempre programaticamente.
 
 ### Em produção
-- **Apostila 03 — Dependência Emocional**: fontes mapeadas no catálogo — Schor *Heranças invisíveis do abandono* (nº 16 tese / nº 80 livro, citável), Winnicott ambiente facilitador/desamparo e *Teoria do amadurecimento*, Klein *Amor, culpa e reparação*, Ana Suy (divulgação — apoio didático, não citável tecnicamente). Pesquisa externa pendente: Bowlby/apego, SciELO dependência emocional.
+- **Apostila 04 — Baixa Autoestima**: FINAL, 30 p., acento café `#6b5d43` (fundo de caixa `#f6f4ef`). Fontes verificadas por extração direta: Freud OC v.16 *O Eu e o Id* (1923/2011 — aritmética da culpa, monumento, severidade do ideal do eu, reação terapêutica negativa), Fromm *Ter ou ser?* (2002, p. 29 e p. 110), McWilliams (2014, p. 203 e p. 213), Nasio org. *Lições sobre os 7 conceitos cruciais* (1989, cap. narcisismo/S. Le Poulichet), Klein (2023), Laplanche e Pontalis (2007), DSM-5-TR (menção). Pesquisa externa verificada: James (1890, fórmula autoestima = sucesso ÷ pretensões), Rosenberg (1965, "good enough" via Sowislo & Orth 2013), Sowislo e Orth (2013, Psychological Bulletin, modelo de vulnerabilidade), Orth e Robins (2022, American Psychologist). QA completo (programático sem defeitos + visual 8/8).
+
+### Próximas
+- Apostila 05 — Procrastinação e Autossabotagem.

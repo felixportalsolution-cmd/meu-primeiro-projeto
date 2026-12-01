@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apostila de Exercícios Psicanalíticos para Procrastinação e Autossabotagem — Módulo 05 de 16</title>
+<style>
+  /* ============ DESIGN SYSTEM — SÉRIE SÓBRIO ============ */
+  @page cover{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+  }
+  @page normal{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+    @frame header_frame{ -pdf-frame-content:header_content; left:56pt; width:483pt; top:28pt; height:14pt; }
+    @frame footer_frame{ -pdf-frame-content:footer_content; left:56pt; width:483pt; top:806pt; height:18pt; }
+  }
+
+  body{ font-family:Georgia,"Times New Roman",serif; color:#1c1e21;
+        font-size:10.5pt; line-height:1.6; margin:0; }
+
+  /* ---- Tipografia ---- */
+  h1{ font-size:23pt; line-height:1.25; font-weight:normal; margin:0 0 2mm; color:#1c1e21; }
+  h2{ font-size:14.5pt; font-weight:normal; color:#7a4a3c;
+      border-bottom:0.5pt solid #d8d5cf; padding-bottom:1.8mm; margin:10mm 0 4mm; }
+  h3{ font-size:11.5pt; font-weight:bold; margin:6mm 0 2mm; color:#1c1e21; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  ul{ margin:1mm 0 3mm 6mm; padding:0; }
+  li{ margin-bottom:1.4mm; }
+  em{ font-style:italic; }
+  .kicker{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; letter-spacing:0.18em;
+           text-transform:uppercase; color:#7a4a3c; margin-bottom:2mm; }
+  .small{ font-size:9pt; color:#565b60; }
+
+  /* ---- Cabeçalho e rodapé correntes ---- */
+  #header_content{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:6.4pt;
+                   letter-spacing:0; text-transform:uppercase; color:#8a8d90; text-align:right; }
+  #footer_content{ font-family:Georgia,serif; font-size:9pt; color:#565b60; text-align:center; }
+
+  /* ---- Capa e contracapa ---- */
+  .cover{ -pdf-page-break:always; padding:38mm 22mm 0; }
+  .cover .module{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.5pt;
+                  letter-spacing:0.22em; text-transform:uppercase; color:#565b60; }
+  .cover .rule{ border-top:1.6pt solid #1c1e21; width:44mm; margin:6mm 0 8mm; }
+  .cover h1{ font-size:30pt; line-height:1.22; }
+  .cover .series{ margin-top:40mm; font-size:9.5pt; color:#565b60; line-height:1.7; }
+  .ficha{ page-break-before:always; padding-top:6mm; }
+  .ficha table{ width:100%; border-collapse:collapse; font-size:9pt; color:#3a3d40; }
+  .ficha td{ padding:1.4mm 0; border-bottom:0.4pt solid #d8d5cf; vertical-align:top; }
+  .ficha td.k{ width:38mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.1em; text-transform:uppercase; color:#7a4a3c; padding-right:4mm; }
+
+  /* ---- Abertura de parte ---- */
+  .part{ page-break-before:always; padding-top:26mm; }
+  .part .num{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:44pt; color:#d8d5cf; line-height:1; }
+  .part h2{ font-size:21pt; color:#1c1e21; border-bottom:none; margin:4mm 0 6mm; }
+  .part p{ max-width:150mm; }
+
+  /* ---- Caixas ---- */
+  .box{ border:0.5pt solid #d8d5cf; border-left:2.2pt solid #7a4a3c;
+        background:#f7f2ef; padding:4mm 5mm 3mm; margin:4mm 0 5mm;
+        page-break-inside:avoid; }
+  .box .label{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.16em; text-transform:uppercase; color:#7a4a3c;
+               display:block; margin-bottom:1.6mm; }
+  .box p{ margin-bottom:2mm; }
+  .box ul{ margin:1mm 0 2mm 5mm; }
+  .box li{ margin-bottom:1.4mm; }
+  .box.care{ border-left-color:#7a3b3b; background:#faf6f5; }
+  .box.care .label{ color:#7a3b3b; }
+  .box.exercise{ background:#fbfbf9; }
+  .box.exercise .label{ color:#1c1e21; }
+  .box.key{ border-left-color:#565b60; background:#f7f6f3; }
+  .box.key .label{ color:#565b60; }
+  .meta{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; color:#565b60; margin-bottom:2mm; }
+
+  /* ---- Registro de escrita guiado ---- */
+  .lines{ border-bottom:0.4pt solid #b9b5ad; height:7mm; margin-bottom:1.5mm; }
+
+  /* ---- Caso clínico ---- */
+  .vignette{ font-style:italic; color:#3a3d40; padding:1mm 6mm; margin:4mm 0;
+             border-left:0.5pt solid #b9b5ad; page-break-inside:avoid; }
+  .vignette p{ margin-bottom:2mm; }
+
+  /* ---- Resumo de seção ---- */
+  .summary{ margin:5mm 0 2mm; padding:2.5mm 0 0; border-top:0.4pt solid #d8d5cf;
+            font-size:9.5pt; color:#565b60; page-break-inside:avoid; }
+  .summary strong{ color:#1c1e21; font-weight:bold; }
+
+  /* ---- Mapa da apostila (índice) ---- */
+  .map table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm; }
+  .map td{ padding:1.6mm 2mm; border-bottom:0.4pt solid #e6e3dd; vertical-align:top; }
+  .map td.n{ width:9mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt;
+             color:#7a4a3c; text-align:right; padding-right:3mm; }
+  .map td.pg{ width:16mm; text-align:right; color:#565b60; font-size:8.5pt; white-space:nowrap; }
+
+  /* ---- Tabelas de conteúdo (diário etc.) ---- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 4mm; }
+  table.grid th{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt; letter-spacing:0.08em;
+                 text-transform:uppercase; color:#7a4a3c; text-align:left;
+                 border-bottom:0.8pt solid #7a4a3c; padding:1.5mm 2mm; }
+  table.grid td{ border-bottom:0.4pt solid #d8d5cf; padding:2mm 2mm; color:#3a3d40; }
+
+  /* ---- Referências ---- */
+  .refs{ font-size:9pt; line-height:1.55; }
+  .refs li{ margin-bottom:2mm; }
+</style>
+</head>
+<body>
+
+<div id="header_content">Módulo 05 · Procrastinação e Autossabotagem</div>
+<div id="footer_content"><pdf:pagenumber></div>
+
+<!-- ==================== CAPA ==================== -->
+<section style="page-break-before:always;">
+  <div style="padding-top:38mm;">
+    <div class="module">Módulo 05 de 16</div>
+    <div class="rule"></div>
+    <h1>Apostila de Exercícios<br>Psicanalíticos<br>para Procrastinação<br>e Autossabotagem</h1>
+    <div class="series">
+      Formação Psicanalítica para Estudo Independente<br>
+      Série Exercícios Clínicos Aplicados<br><br>
+      <span class="small">Material de estudo — não substitui tratamento clínico.</span>
+    </div>
+  </div>
+</section>
+
+<pdf:nexttemplate name="normal"/>
+<pdf:nextpage/>
+
+<!-- ==================== FICHA ==================== -->
+<section class="ficha">
+  <div class="kicker">Ficha do módulo</div>
+  <h2 style="margin-top:2mm;">Procrastinação e autossabotagem: o módulo 05</h2>
+  <table>
+    <tr><td class="k">Tema</td><td>O ato de adiar o que se reconhece como importante — e, mais fundo, o movimento interno que boicota o próprio crescimento. A psicanálise nomeia os dois fenômenos: a inibição como limitação das funções do eu (Freud, comentado por Roudinesco e Plon) e o benefício secundário do sintoma (Laplanche e Pontalis); Zimerman descreve o "contra-ego", uma instância que ataca, boicota e sabota de dentro as capacidades do sujeito; Klein mostra as inibições no brincar, no trabalho e na aprendizagem como efeito de conflitos não elaborados; Yalom lê a procrastinação clínica pelo seu significado e pela sua recompensa; e a pesquisa contemporânea (Psychological Bulletin, Social and Personality Psychology Compass, Personality and Individual Differences) demonstra que adiar é, antes de tudo, uma falha de autorregulação a serviço do alívio imediato do humor.</td></tr>
+    <tr><td class="k">Para quem</td><td>Estudantes de psicanálise em formação, estudando sozinhos, sem tutor.</td></tr>
+    <tr><td class="k">O que você saberá fazer ao final</td><td>Distinguir adiar normal, procrastinação crônica, inibição neurótica e autossabotagem; nomear o benefício secundário de cada adiamento; localizar o contra-ego e as frases com que ele opera; reconhecer a autossabotagem diante do sucesso e sua ligação com culpa e reparação pendente; auditar o conflito entre o eu presente e o eu futuro; aplicar protocolos de passo mínimo e autoperdão; reconhecer os sinais que exigem encaminhamento profissional imediato.</td></tr>
+    <tr><td class="k">Tempo de estudo</td><td>8 a 12 sessões de 60 a 90 minutos. Módulo dimensionado para um mês de estudo em ritmo constante.</td></tr>
+    <tr><td class="k">Material necessário</td><td>Caderno exclusivo do curso (ou pasta digital), caneta e um horário fixo e tranquilo de estudo.</td></tr>
+    <tr><td class="k">Fontes do módulo</td><td>Roudinesco e Plon (1998), Laplanche e Pontalis (2007), Klein (2023 [1932]), Zimerman (1999), Yalom (2002), DSM-5-TR (menção), Steel (2007), Lay, Knish e Zanatta (1992), Wohl, Pychyl e Bennett (2010), Sirois e Pychyl (2013), Brito e Bakos (2013), Enumo e Kerbauy (1999).</td></tr>
+  </table>
+
+  <div class="box care">
+    <strong>Aviso de conteúdo e segurança.</strong> Este módulo discute autossabotagem, culpa e comportamentos de evitação. Se durante o estudo surgirem pensamentos recorrentes de morte, ideação suicida ou um sofrimento que comprometa o funcionamento cotidiano, interrompa o trabalho escrito e procure atendimento profissional. No Brasil, o Centro de Valorização da Vida (CVV) atende gratuitamente pelo telefone <strong>188</strong>, a qualquer hora, e pelo chat em cvv.org.br.
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== COMO USAR ==================== -->
+<section>
+  <div class="kicker">Como usar esta apostila</div>
+  <h2 style="margin-top:2mm;">Cinco regras de estudo</h2>
+  <ol>
+    <li><strong>Leia com caneta na mão.</strong> Cada seção da Parte I termina em uma pergunta. Responda-a no caderno antes de seguir: as perguntas não são retóricas, e as respostas escritas voltam nos exercícios.</li>
+    <li><strong>Respeite a ordem das partes.</strong> Parte I compreende conceitos; Parte II observa os fenômenos em você; Parte III treina o registro clínico; Parte IV aprofunda. Quem pula direto aos exercícios os executa raso.</li>
+    <li><strong>Escreva mesmo o que parecer banal.</strong> Em procrastinação, a matéria-prima clínica é pequena: a aba aberta, o vídeo iniciado, o prazo remarcado. Registre o minúsculo.</li>
+    <li><strong>Não se autodiagnostique com os instrumentos.</strong> Eles organizam observação, não substituem avaliação profissional. Ao primeiro sinal de sofrimento intenso, use o aviso da ficha do módulo.</li>
+    <li><strong>Estude em duas passadas.</strong> Primeira: leitura corrida, sem parar. Segunda: leitura com exercícios, uma fase por semana. As chaves de verificação, no final, servem para conferir — nunca para copiar antes.</li>
+  </ol>
+  <div class="box key">
+    <strong>A pergunta da abertura</strong> — que guia o módulo inteiro — é: <em>"O que exatamente o meu adiamento protege — e de quem é a voz que decide por mim quando eu deixe de agir?"</em> Anote-a na primeira página do seu caderno.
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== ABERTURA ==================== -->
+<section>
+  <div class="kicker">Abertura</div>
+  <h2>O relógio que muda de lugar</h2>
+  <div class="vignette">
+    <p><strong>D., 34 anos, designer.</strong> Procura atendimento porque perdeu o segundo contrato grande do ano. A história é sempre a mesma: recebe o briefing, abre o arquivo, e sente uma vertigem. "Eu sei exatamente o que fazer. Eu consigo desenhar o projeto inteiro na cabeça." O arquivo fica aberto, minimizado. Ela organiza a pasta de fontes, responde e-mails antigos, aceita um trabalho pequeno que "só toma um dia". Nos últimos dez dias do prazo, trabalha a noite inteira. Entrega — e o cliente diz que está bom, mas percebe pressa nas bordas. D. descreve a cena do insucesso com um detalhe que ela mesma destaca: "O pior não é entregar ruim. É que, quando estou procrastinando, eu me sinto <em>bem</em>. É a única hora do dia em que ninguém pode dizer que aquilo que fiz não foi bom o suficiente."</p>
+    <p>Na terceira sessão, o analista pergunta o que acontece no instante em que ela abre o arquivo. D. demora. Depois responde: "Eu escuto minha mãe. Não é nada grave, ela nunca me cobrou grande coisa. Mas quando eu tinha dez anos, ganhei uma bolsa numa escola melhor. Eu chorava todos os dias lá. Quando mudei de volta para a escola do bairro, ela disse que foi bom, que eu estava 'de volta às minhas origens'. Desde então, toda vez que algo grande começa a dar certo, eu sinto que estou me distanciando de alguém."</p>
+  </div>
+  <p>O caso de D. reúne os três movimentos deste módulo. Primeiro, o <strong>adiar</strong> como regulação de humor: a tarefa evoca algo aversivo, e o adiamento devolve alívio imediato. Segundo, o <strong>boicote interno</strong>: uma instância que age "desde dentro", como escreve Zimerman, sabotando capacidades e a ânsia de crescimento. Terceiro, o <strong>benefício secundário</strong>: o adiamento protege algo — no caso de D., um vínculo que parecia ameaçado pelo próprio êxito. Procrastinar é, quase sempre, uma decisão tomada a favor de uma parte de você — decisão que a parte consciente não reconhece como sua.</p>
+  <div class="box key">
+    <strong>Pergunta da abertura:</strong> <em>O que exatamente o meu adiamento protege — e de quem é a voz que decide por mim quando eu deixe de agir?</em>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== PARTE I ==================== -->
+<section class="part">
+  <div class="num">Parte I</div>
+  <h2>Compreender</h2>
+  <p class="lead">Oito seções. Cada uma entrega um conceito e termina com uma pergunta de registro. O objetivo desta parte não é encontrar explicações conclusivas, mas construir o vocabulário com que você vai ler os seus próprios adiamentos — e os dos pacientes que um dia atenderá.</p>
+  <ul>
+    <li>1. Vocabulário: adiar, procrastinar, inibir, sabotar</li>
+    <li>2. Inibição: a limitação normal das funções do eu</li>
+    <li>3. O humor primeiro: por que o cérebro escolhe o alívio de agora</li>
+    <li>4. O contra-ego: a sabotagem que age de dentro</li>
+    <li>5. Autossabotagem diante do sucesso: culpa e reparação pendente</li>
+    <li>6. Klein: inibições no brincar, no trabalho e na aprendizagem</li>
+    <li>7. Yalom: o significado e a recompensa da procrastinação</li>
+    <li>8. Fronteira descritiva: onde o adiamento deixa de ser normal</li>
+  </ul>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 1 ==================== -->
+<section>
+  <h2>1. Vocabulário: adiar, procrastinar, inibir, sabotar</h2>
+  <p>Quatro palavras circulam neste módulo e não são sinônimos. <strong>Adiar</strong> é neutro: toda vida humana adia, e boa parte dos adiamentos é decisão sensata — adiar por falta de informação, por priorização, por cansaço legítimo. <strong>Procrastinar</strong> já implica erro reconhecido pelo próprio sujeito: o atraso é irracional, feito contra o próprio interesse, e percebido como prejudicial. A revisão integrativa de Brito e Bakos define a procrastinação como "atraso de tarefas e decisões comumente associada a um sofrimento psicológico significativo", um comportamento complexo que envolve "componentes cognitivos, emocionais e comportamentais que fornecem ao procrastinador um conforto temporário diante de uma tarefa aversiva" (Brito; Bakos, 2013).</p>
+  <p><strong>Inibir</strong> é o termo freudiano: uma limitação, uma restrição de uma função — pensar, trabalhar, amar, mover-se. A inibição não fabrica sintomas novos; ela apenas reduz o alcance de uma função que continua existindo. <strong>Sabotar</strong>, por fim, acrescenta intenção inconsciente e alvo: não é apenas que a função diminui — é que algo ativo, interno, opera contra ela. Zimerman chamará esse algo de contra-ego (seção 4).</p>
+  <div class="box">
+    <div class="t">Conceito — o teste da irracionalidade</div>
+    <p>Piers Steel, na maior revisão meta-analítica do tema até hoje, define a procrastinação como uma "forma prevalente e perniciosa de falha da autorregulação": o atraso é voluntário, mas irracional — o sujeito sabe que o custo virá, e adia mesmo assim (Steel, 2007). É esse o teste que separa procrastinação de simples reorganização de agenda: <em>você atrasa sabendo que se arrependerá?</em> Se a resposta é sim, a pergunta psicanalítica imediata não é "como parar de atrasar", mas "o que este atraso produz de vantagem — para quem?"</p>
+  </div>
+  <p>No Brasil, o estudo clássico de Enumo e Kerbauy descreveu comportamentos de procrastinação em estudantes e transeuntes de uma capital brasileira e chamou atenção para as crenças que sustentam o adiamento — entre elas, "tenho que ser perfeito" e "é mais seguro não fazer nada do que correr o risco e falhar" (Enumo; Kerbauy, 1999). Note que essas crenças já apontam para o interior do tema: o adiamento não nasce da preguiça, mas de uma aritmética silenciosa entre o custo de agir e o custo de arriscar-se.</p>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>No seu caderno, escreva uma tarefa que você adia há mais de um mês e responda: <em>eu a atraso porque não sei fazê-la, porque não quero fazê-la, ou porque fazê-la me custa algo que o adiamento me evita?</em> Não tente acertar; apenas descreva o que percebe.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 2 ==================== -->
+<section>
+  <h2>2. Inibição: a limitação normal das funções do eu</h2>
+  <p>Freud formulou o conceito de inibição na maturidade do sistema teórico, em <em>Inibições, sintomas e angústia</em> (1926). O dicionário de Roudinesco e Plon resume a doutrina: Freud define a inibição "como uma limitação normal das funções do eu", e o sintoma, ao contrário, como "uma manifestação (ou sinal) da modificação patológica dessas mesmas funções" (Roudinesco; Plon, 1998, p. 382). A distinção é preciosa para o clínico: na inibição, a função continua existindo, apenas encurtada; no sintoma, algo a substitui.</p>
+  <p>O mesmo verbete registra a lista de funções que Freud distinguiu como sujeitas a inibições: "função sexual, alimentação, locomoção, trabalho social e inibições específicas" (Roudinesco; Plon, 1998, p. 382). Duas observações para o leitor em formação. Primeira: o <em>trabalho social</em> figura ao lado das funções mais básicas — a psicanálise considera a capacidade de trabalhar um alcance pulsional, não um gesto administrativo. Segunda: "inibições específicas" é a categoria mais interessante — inibições circunscritas, discretas: o sujeito escreve qualquer coisa, menos o que importa; fala em público com fluidez, menos quando a própria carreira está em jogo.</p>
+  <div class="box">
+    <div class="t">Conceito — o benefício secundário</div>
+    <p>Laplanche e Pontalis registram que a noção de <em>benefício secundário</em> — a vantagem que o sintoma continua produzindo para o sujeito, para além da vantagem primária de contornar o conflito — é trabalhada por Freud justamente no capítulo III de <em>Inibições, sintoma e angústia</em> (1926), o mesmo em que a inibição é definida (Laplanche; Pontalis, 2007). Traduzindo para o nosso tema: se a inibição do trabalho social tem uma vantagem, quem a inibe "ganha" algo com ela. Procrastinação crônica raramente sobrevive ao inventário honesto do seu próprio benefício.</p>
+  </div>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>Retome a tarefa adiada da seção anterior. <em>Se essa tarefa fosse finalmente realizada, o que mudaria na sua vida — e qual dessas mudanças poderia incomodar alguém (inclusive você)?</em></p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 3 ==================== -->
+<section>
+  <h2>3. O humor primeiro: por que o cérebro escolhe o alívio de agora</h2>
+  <p>A pesquisa contemporânea chegou, por via experimental, a um ponto que a clínica já suspeitava: a procrastinação não é um problema de gestão de tempo, é um problema de gestão de afeto. Sirois e Pychyl propõem que a procrastinação resulta da <em>prioridade da regulação de humor de curto prazo</em>: diante de uma tarefa aversiva, o sujeito dá prioridade à reparação imediata do próprio estado emocional — e as consequências desse empréstimo "são tipicamente arcadas pelo eu futuro" (Sirois; Pychyl, 2013). O adiamento compra serenidade agora com juros para depois.</p>
+  <p>Essa formulação descreve com precisão o que D. chamava de "a única hora do dia em que ninguém pode dizer que aquilo que fiz não foi bom o suficiente": o alívio é real, não é fingimento. Por isso os conselhos clássicos de produtividade falham com o procrastinador crônico — eles atacam o calendário, não a emoção. A meta-análise de Steel confirma o quadro: entre os preditores consistentes da procrastinação estão a aversividade da tarefa, a impulsividade, a baixa autoeficácia e as facetas de conscienciosidade ligadas à autodisciplina e à organização; a prevalência do fenômeno, nota o autor, "parece estar crescendo" (Steel, 2007).</p>
+  <p>Há ainda um dado que interessa diretamente à formação psicanalítica. Lay, Knish e Zanatta compararam, antes de uma avaliação, o comportamento de prática de dois grupos: os procrastinadores crônicos e os que se autossabotam por autopreparo insuficiente (<em>self-handicapping</em>). Ambos praticaram menos do que os demais — o primeiro grupo por evitação, o segundo, de forma quase deliberada, fabricando uma desculpa antecipada para o fracasso (Lay; Knish; Zanatta, 1992). O adiamento e a sabotagem não são o mesmo fenômeno, mas compartilham o mesmo travesseiro: <em>proteger a imagem de si da prova</em>.</p>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>Descreva, em uma frase, a emoção que antecede o seu adiamento mais recente — não a culpa depois, <em>a emoção antes</em>. De que essa emoção é precursora: tédio, medo, ressentimento, vertigem?</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 4 ==================== -->
+<section>
+  <h2>4. O contra-ego: a sabotagem que age de dentro</h2>
+  <p>David E. Zimerman, em seu manual de técnica, batiza de <em>contra-ego</em> o complexo que mais de perto descreve o que a linguagem comum chama de autossabotagem: um "complexo jogo dinâmico" que, "a partir do próprio ego do sujeito, no qual ela está sediada, e agindo desde dentro dele, processa um verdadeiro ato de constante ataque, boicote e sabotagem contra as capacidades sadias e criativas e a ânsia de crescimento dele mesmo" (Zimerman, 1999, p. 113). Três detalhes tornam essa definição clinicamente operante.</p>
+  <p>Primeiro: o contra-ego <em>sedia-se no próprio ego</em> — não é um invasor estranho; é uma fração de nós operando como inimiga. Por isso o procrastinador se descreve como "guerrilheirinho" consigo mesmo: há sempre a sensação de que quem boicota sabe exatamente onde os pontos vitais estão. Segundo: o alvo não é o trabalho em si, mas <em>as capacidades sadias e criativas e a ânsia de crescimento</em> — ou seja, aquilo que há de mais vivo no sujeito. Terceiro: a operação é de <em>constância</em>; não é um tropeço isolado, é um regime.</p>
+  <div class="box">
+    <div class="t">Conceito — como o contra-ego fala</div>
+    <p>Zimerman observa que a atuação do contra-ego tem alta frequência na clínica cotidiana e relevância decisiva na evolução do tratamento (Zimerman, 1999, p. 113). No material dos pacientes — e dos estudantes —, ele aparece por frases e microdecisões: "depois eu faço", "não é o momento", "só quando estiver pronto", "se eu tentar de verdade e falhar, aí não há mais desculpa". A última frase é a mais reveladora: ela confessa que a sabotagem existe para <em>preservar uma possibilidade não testada</em>. Enquanto não tento de verdade, continuo potencialmente brilhante.</p>
+  </div>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>Escreva a frase exata — literal, com as suas palavras — que costuma falar em você no instante em que abandona uma tarefa importante. Guardaremos essa frase: ela volta no exercício 6.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 5 ==================== -->
+<section>
+  <h2>5. Autossabotagem diante do sucesso: culpa e reparação pendente</h2>
+  <p>Há uma variedade de sabotagem que merece seção própria porque costuma passar despercebida: a que ataca não o fracasso, mas o <em>sucesso</em>. Zimerman descreve a situação clínica de "indivíduos que se sabotam ou se deprimem diante de seus sucessos na vida adulta, nos casos em que eles tenham tido irmãos precocemente falecidos, ou com sérias limitações orgânicas e psíquicas, ou malsucedidos de forma geral" (Zimerman, 1999, p. 378). A formulação é dura e clínica ao mesmo tempo — e ele oferece duas vias de entrada para a culpa inconsciente:</p>
+  <p>Primeira: "culpas inconscientes por terem concretizado o triunfo de uma antiga rivalidade entre os irmãos" — o triunfo realiza, a posteriori, uma vitória que o sujeito não queria vencer daquele modo. Segunda, mais pungente: "para não humilhar e fazer sofrer os que não acompanharam o seu sucesso, o sujeito faça um <em>voto de solidariedade às vítimas</em> e boicote o seu próprio crescimento enquanto não conseguir fazer uma <em>'reparação'</em>" (Zimerman, 1999, p. 378). O adiamento crônico, nesta via, não é vagar — é tributo. O sujeito paga com o próprio crescimento uma dívida que ninguém lhe cobrou.</p>
+  <div class="box">
+    <div class="t">Conceito — a hipótese diagnóstica do tributo</div>
+    <p>A pista clínica do tributo é a desproporção: o fracasso não condiz com o esforço, ou a vitória vem seguida de queda inexplicável — a promoção seguida de erro grosseiro, o projeto premiado seguido de sumiço. Quando o adiamento se localiza precisamente <em>na etapa final</em> das coisas, suspeite do tributo: a distância final é a que separa o sujeito dos que ele deixou para trás. A pergunta terapêutica muda de "por que você não termina?" para "para quem é difícil que você chegue?"</p>
+  </div>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>Pense na última vez em que algo importante deu certo com você. <em>O que aconteceu nas semanas seguintes?</em> Registre sem interpretar: fatos, decisões, desaparecimentos, dores.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 6 ==================== -->
+<section>
+  <h2>6. Klein: inibições no brincar, no trabalho e na aprendizagem</h2>
+  <p>Melanie Klein deu ao conceito de inibição um campo de observação que a teoria freudiana havia apontado mas não percorrido: as crianças. Em <em>A psicanálise de crianças</em>, ela formula uma tese geral sobre a origem das inibições da atividade: "as inibições no brincar e no trabalho têm origem em uma repressão indevidamente forte dessas fantasias, e com elas de toda a vida imaginativa da criança" (Klein, 2023 [1932], p. 29). A repressão em causa é a das fantasias que sustentam o brincar — e, com o brincar, tudo o que nele se elabora: agressividade, culpa, reparação, desejo.</p>
+  <p>O contraponto aparece quando o conflito é elaborado. Klein observa que, com a diminuição do sentimento de culpa, "desejos sádicos que foram anteriormente reprimidos podem ser sublimados. Isso aparece na remoção de inibições tanto no brincar quanto na aprendizagem e no surgimento de um grande número de novos interesses e atividades" (Klein, 2023 [1932], p. 33). A leitura é exata e invertida em relação ao senso comum: quem se libera para trabalhar não é quem eliminou a agressividade, é quem pôde elaborá-la. A inibição do trabalho é, com frequência, agressividade não-negociada — medo do próprio poder sobre as coisas e sobre as pessoas.</p>
+  <p>Klein também documenta o quadro que o clínico encontrará na vida adulta sob outra roupagem: a menina que, "em flagrante contraste com suas graves inibições na aprendizagem e na escrita", brincava de escritório com a analista, "era a gerente que dava ordens de todo tipo e ditava cartas" (Klein, 2023 [1932], p. 81). A inibição é sempre seletiva: é preciso perguntar por que justamente <em>esta</em> função, <em>este</em> objeto, <em>este</em> público.</p>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>A tarefa que você adia: <em>ela toca em alguém?</em> Escrever pode significar ser lido; terminar pode significar ser avaliado; vencer pode significar vencer alguém. Nomeie a pessoa ou o público que a tarefa, no fundo, envolve.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 7 ==================== -->
+<section>
+  <h2>7. Yalom: o significado e a recompensa da procrastinação</h2>
+  <p>Irvin Yalom dedicou páginas preciosas à procrastinação clínica em <em>Os desafios da terapia</em>. Seu relato do paciente Jared é paradigmático: um paciente que não conseguia renovar o próprio visto e cujo adiamento ameaçava expulsá-lo do país, do trabalho e da terapia. Yalom sabe que "havia questões dinâmicas subjacentes à sua procrastinação", mas toma uma decisão técnica: primeiro ajuda o paciente a <em>agir</em> — juntos definem tarefas concretas para a semana — e só depois, resolvida a crise, volta a atenção "para o significado de sua procrastinação, seus sentimentos sobre minha intervenção, seu desejo de que eu assumisse seu lugar e sua necessidade de ser observado e socorrido" (Yalom, 2002). A lição de ordem: o adiamento pode ser um pedido de socorro disfarçado de desorganização.</p>
+  <p>No mesmo capítulo, Yalom relata o médico "paralisado pela procrastinação" — uma montanha de centenas de prontuários por preencher — e sintetiza o que a intervenção visava alcançar: a exploração "do significado e da recompensa da procrastinação e dos anseios de dependência" (Yalom, 2002). Recompensa, não defeito. Toda procrastinação persistente paga algo a alguém.</p>
+  <p>E há um terceiro relato, de um outro registro: Yalom recorda Fritz Perls trabalhando com um homem que sonhava com um carro que não pegava por causa de uma vela ruim. A intervenção "lançou luz sobre sua procrastinação e sua ambivalência paralisantes; ele não queria continuar com sua vida como ele a tinha definido e, em vez disso, Perls o ajudou a explorar outros caminhos não percorridos e outra vocação, ignorada" (Yalom, 2002). Esta é a hipótese mais desconfortável do módulo: <em>às vezes o adiamento está certo</em> — não sobre o prazo, mas sobre o conteúdo. O sujeito adia porque a vida que está adiando não é a que deseja.</p>
+  <div class="box exercise">
+    <div class="t">Pergunta de registro</div>
+    <p>Sobre a tarefa adiada: <em>se ela fosse feita, a vida a que ela pertence é a vida que você quer?</em> Escreva uma resposta de três linhas, sem apelar para o dever.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SEÇÃO 8 ==================== -->
+<section>
+  <h2>8. Fronteira descritiva: onde o adiamento deixa de ser normal</h2>
+  <p>A tabela abaixo organiza os quatro fenômenos discutidos no módulo. Ela é uma <strong>bússola descritiva, não um instrumento diagnóstico</strong>: nenhuma destas categorias é diagnóstico, e a vida real as mistura. O DSM-5-TR não traz a procrastinação como diagnóstico nem como critério isolado; adiamentos e dificuldades de gratificação aparecem, em outros contextos, como fenômenos que podem acompanhar quadros definidos — no TDAH, por exemplo, a impulsividade é descrita inclusive como "incapacidade de postergar a gratificação", e na personalidade obsessivo-compulsiva o devotamento ao trabalho pode excluir o lazer a ponto de as férias "jamais ocorrerem" (APA, 2023; menção descritiva). Quando o sofrimento é intenso ou a função está seriamente comprometida, o caminho é a avaliação profissional.</p>
+  <table class="grid">
+    <tr>
+      <th></th>
+      <th>Adiar normal</th>
+      <th>Procrastinação crônica</th>
+      <th>Inibição neurótica</th>
+      <th>Autossabotagem</th>
+    </tr>
+    <tr>
+      <td class="k">O que acontece</td>
+      <td>Atraso pontual, revogável, com motivo reconhecível.</td>
+      <td>Atraso irracional repetido, sabendo do prejuízo (Steel, 2007).</td>
+      <td>Função encurtada de modo estável — trabalho social, decisão (Roudinesco; Plon, 1998).</td>
+      <td>Operação ativa contra a própria capacidade ou sucesso (Zimerman, 1999).</td>
+    </tr>
+    <tr>
+      <td class="k">O que se sente</td>
+      <td>Leveza ou indiferença.</td>
+      <td>Alívio imediato, depois culpa (Sirois; Pychyl, 2013).</td>
+      <td>Vazio, "trava", sem alívio claro.</td>
+      <td>Alívio disfarçado; sensação de falsidade no êxito.</td>
+    </tr>
+    <tr>
+      <td class="k">O que alivia de fato</td>
+      <td>O tempo.</td>
+      <td>Reparar o humor de agora e perdoar-se para retomar (Wohl et al., 2010).</td>
+      <td>Elaborar o conflito; não há atalho técnico.</td>
+      <td>Nomear o benefício e a dívida de reparação em jogo.</td>
+    </tr>
+    <tr>
+      <td class="k">Pergunta-chave</td>
+      <td>"Preciso mesmo fazer isso agora?"</td>
+      <td>"Que emoção esta tarefa me obriga a ter?"</td>
+      <td>"Por que exatamente esta função?"</td>
+      <td>"O que meu adiamento protege — e para quem é difícil que eu chegue?"</td>
+    </tr>
+  </table>
+  <div class="box key">
+    <strong>Em resumo (Parte I).</strong> Procrastinar é falha de autorregulação a serviço do humor de agora (Sirois; Pychyl, 2013; Steel, 2007); inibir é encurtar uma função do eu sem substituí-la (Freud, via Roudinesco; Plon, 1998); sabotar é uma operação interna ativa — o contra-ego — contra as capacidades mais vivas do sujeito (Zimerman, 1999); e toda procrastinação persistente tem significado e recompensa, que podem incluir um pedido de socorro ou mesmo um protesto contra a própria vida (Yalom, 2002).
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== PARTE II ==================== -->
+<section class="part">
+  <div class="num">Parte II</div>
+  <h2>Reconhecer em si</h2>
+  <p class="lead">Quatro instrumentos de observação. Faça-os em dias diferentes, com calma, e não os releia imediatamente: eles serão o material dos exercícios da Parte III. Não há notas, nem acertos — apenas registro.</p>
+  <ul>
+    <li><strong>Instrumento A</strong> — Diário do adiamento (7 dias)</li>
+    <li><strong>Instrumento B</strong> — Balança do benefício secundário</li>
+    <li><strong>Instrumento C</strong> — Mapa do contra-ego</li>
+    <li><strong>Instrumento D</strong> — Inventário do sucesso interrompido</li>
+  </ul>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h2>Instrumento A — Diário do adiamento</h2>
+  <p>Durante sete dias, a cada vez que perceber que adiou algo importante, preencha uma linha. Seja literal: a justificativa que o momento produziu deve ser copiada palavra por palavra, como um relatório de ato falho.</p>
+  <table class="grid">
+    <tr><th>Dia</th><th>Tarefa adiada</th><th>Emoção antes (0–10)</th><th>O que fiz em vez</th><th>Justificativa literal</th></tr>
+    <tr><td>1</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>2</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>3</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>4</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>5</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>6</td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>7</td><td></td><td></td><td></td><td></td></tr>
+  </table>
+  <div class="box exercise">
+    <div class="meta">Tempo · 5 min/dia &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · 7 dias</div>
+    <p><strong>O que esperar:</strong> na primeira leitura, as justificativas parecerão variadas; aos poucos, uma família de frases reaparece.</p>
+    <p><strong>Se travar:</strong> registre apenas o dia e a tarefa. A coluna da justificativa tolera o vazio por um dia.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h2>Instrumento B — Balança do benefício secundário</h2>
+  <p>Escolha <em>uma</em> tarefa adiada há mais de um mês. Divida a página em duas colunas e preencha sem censura — a balança só funciona se ambos os pratos pesarem.</p>
+  <table class="grid">
+    <tr><th>Se eu realizar, ganho…</th><th>Enquanto eu adio, ganho…</th></tr>
+    <tr><td style="height:26mm;"></td><td></td></tr>
+    <tr><td style="height:26mm;"></td><td></td></tr>
+    <tr><td style="height:26mm;"></td><td></td></tr>
+  </table>
+  <p>Depois, responda no caderno: <em>qual prato pesa mais de verdade — e qual pesa mais na minha conta consciente?</em></p>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h2>Instrumento C — Mapa do contra-ego</h2>
+  <p>Colete, ao longo de três dias, as frases internas que acompanham seus adiamentos e recuos. Copie-as literais. Ao lado de cada uma, marque de 0 a 10 a crueldade do tom — como se avaliasse o tom de voz de alguém falando com uma criança cansada.</p>
+  <table class="grid">
+    <tr><th>Frase literal</th><th>Situação em que falou</th><th>Crueldade (0–10)</th></tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td></tr>
+  </table>
+  <p>Feito o mapa, sublinhe a frase com maior frequência e a frase com maior crueldade. Guardar: o exercício 8 usa esta página.</p>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h2>Instrumento D — Inventário do sucesso interrompido</h2>
+  <p>Volte à seção 5. Escreva três momentos em que algo importante deu certo — um ingresso, um reconhecimento, uma conquista pequena mas sentida. Para cada um, descreva o que veio depois (não interprete: descreva).</p>
+  <table class="grid">
+    <tr><th>O sucesso</th><th>O que veio depois (fatos)</th><th>Quem ficou para trás, se alguém</th></tr>
+    <tr><td style="height:24mm;"></td><td></td><td></td></tr>
+    <tr><td style="height:24mm;"></td><td></td><td></td></tr>
+    <tr><td style="height:24mm;"></td><td></td><td></td></tr>
+  </table>
+  <div class="box exercise">
+    <div class="meta">Tempo · 20–30 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · calma; pode evocar choro</div>
+    <p><strong>O que esperar:</strong> padrões repetidos — os mesmos atos de distância, desgaste ou sumiço após cada conquista.</p>
+    <p><strong>Se travar:</strong> comece pelo sucesso mais antigo e menor. Este inventário não tem prazo.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== PARTE III ==================== -->
+<section class="part">
+  <div class="num">Parte III</div>
+  <h2>Treinar</h2>
+  <p class="lead">Quatorze exercícios graduados em três fases. A Fase 1 nomeia; a Fase 2 articula os achados com os conceitos da Parte I; a Fase 3 integra em protocolos sustentáveis. Faça um exercício por dia de estudo, no máximo dois.</p>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h3>Fase 1 — Nomear</h3>
+
+  <div class="box exercise">
+    <div class="t">1. Nomear o adiamento</div>
+    <div class="meta">Tempo · 25 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · leitura da Parte I</div>
+    <p>Retome a tarefa adiada da seção 1. Escreva o seu verbete clínico: <em>procrastinação, inibição ou sabotagem?</em> Use o teste da irracionalidade (seção 1), a tabela da seção 8 e a pergunta da recompensa (seção 7). Justifique a escolha em uma página.</p>
+    <p><strong>O que esperar:</strong> a palavra final importa menos que o argumento; note qual conceito fez o seu material "encaixar".</p>
+    <p><strong>Se travar:</strong> descreva a tarefa para um leitor imaginário que nunca a viu — e observe em que ponto da descrição você muda de assunto.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">2. O diário lido</div>
+    <div class="meta">Tempo · 35 min &nbsp;·&nbsp; Material · Instrumento A &nbsp;·&nbsp; Requer · 7 dias de registro</div>
+    <p>Releia as sete linhas do diário. Sublinhe as justificativas que pertencem à mesma família. Responda: <em>qual é o contrato implícito — "eu adio se…" — que todas elas renova?</em></p>
+    <p><strong>O que esperar:</strong> um contrato de uma única frase, com cláusula de escambo: o que o adiamento cobra e o que paga.</p>
+    <p><strong>Se travar:</strong> leia apenas a coluna "o que fiz em vez". O que as substituições têm em comum?</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">3. Dicionário do "depois"</div>
+    <div class="meta">Tempo · 30 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · exercício 2</div>
+    <p>Faça o dicionário dos seus tempos vazios: liste todas as palavras com que o seu pensamento marca o futuro do adiamento — "depois", "quando eu estiver pronto", "ano que vem", "numa segunda-feira". Para cada uma, escreva a cena concreta a que ela remete. Onde essa cena já aconteceu antes — e o que aconteceu nela?</p>
+    <p><strong>O que esperar:</strong> descobrir que o "depois" tem endereço: quase sempre remete a uma época passada, não a uma futura.</p>
+    <p><strong>Se travar:</strong> escolha a única palavra da lista que você também ouve na voz de alguém da sua história.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">4. O humor antes da tarefa</div>
+    <div class="meta">Tempo · 25 min &nbsp;·&nbsp; Material · Instrumento A &nbsp;·&nbsp; Requer · leitura da seção 3</div>
+    <p>A partir da coluna "emoção antes" do seu diário, descreva a sequência completa de um adiamento recente, minuto a minuto, como um registro comportamental: onde você estava, o que sentiu primeiro, qual foi o gesto que marcou a desistência, o que veio em seguida, como o alívio chegou.</p>
+    <p><strong>O que esperar:</strong> perceber que o alívio é condicionado e instantâneo — e que por isso nenhum argumento racional o vence sozinho.</p>
+    <p><strong>Se travar:</strong> descreva apenas o gesto da desistência (fechar a aba, deslizar a tela, levantar da cadeira).</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">5. Inventário da herança do tributo</div>
+    <div class="meta">Tempo · 40 min &nbsp;·&nbsp; Material · Instrumento D &nbsp;·&nbsp; Requer · leitura da seção 5</div>
+    <p>Releia o seu inventário de sucessos interrompidos. Escreva o ensaio de uma página: <em>quem são, na minha história, as pessoas para quem é difícil que eu chegue — e qual seria, para mim, a reparação ainda não feita?</em> Não confunda reparação com penitência: reparação é tornar bom algo que ficou ruim, não punir-se.</p>
+    <p><strong>O que esperar:</strong> emergir a figura do(s) destinatário(s) inconsciente(s) do seu boicote.</p>
+    <p><strong>Se travar:</strong> responda primeiro pela pessoa viva mais próxima que passou por uma derrota no campo em que você vence.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h3>Fase 2 — Articulação</h3>
+
+  <div class="box exercise">
+    <div class="t">6. O boicote em cartão</div>
+    <div class="meta">Tempo · 30 min &nbsp;·&nbsp; Material · caderno e cartão pequeno &nbsp;·&nbsp; Requer · seção 4</div>
+    <p>Retome a frase literal do seu contra-ego. No cartão, transcreva-a; embaixo, escreva o que ela realmente diz quando traduzida sem eufemismo (ex.: "depois eu faço" → "prefiro não arriscar este valor hoje"). Carregue o cartão por uma semana e anote toda vez que a frase falou.</p>
+    <p><strong>O que esperar:</strong> o cartão criar uma fração de segundo entre a frase e a ação — espaço suficiente para escolher.</p>
+    <p><strong>Se travar:</strong> escreva a frase na terceira pessoa: "ele prefere não arriscar…".</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">7. A vantagem traduzida</div>
+    <div class="meta">Tempo · 30 min &nbsp;·&nbsp; Material · Instrumento B &nbsp;·&nbsp; Requer · seção 2 (benefício secundário)</div>
+    <p>Releia a sua balança. Redija o benefício secundário do seu adiamento em uma única frase na forma de ganho, sem ironia: "Ao adiar, eu <em>ganho</em>…". Depois escreva a segunda frase: "O preço que pago por esse ganho é…". Leia as duas em voz alta.</p>
+    <p><strong>O que esperar:</strong> a construção de uma negociação real — não existe balança com um prato só.</p>
+    <p><strong>Se travar:</strong> pergunte-se o que você teria de sentir se tivesse de fazer a tarefa hoje.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">8. Crueldade auditada: o teste do colega</div>
+    <div class="meta">Tempo · 30 min &nbsp;·&nbsp; Material · Instrumento C &nbsp;·&nbsp; Requer · seção 4</div>
+    <p>Pegue a frase de maior crueldade do seu mapa e responda por escrito: <em>eu diria essa frase, neste tom, a um colega iniciante que travou na mesma tarefa?</em> Descreva o que aconteceria com ele se você dissesse. Depois escreva a versão que você diria — e que ainda assim fosse verdadeira.</p>
+    <p><strong>O que esperar:</strong> constatar que o tom cru não é rigor: é redundância — a mesma informação existe num tom suportável.</p>
+    <p><strong>Se travar:</strong> escreva a frase em voz de quem a ensinou a você, antes de escrever a sua.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">9. O eu futuro em primeira pessoa</div>
+    <div class="meta">Tempo · 35 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · seção 3 (Sirois; Pychyl)</div>
+    <p>Sirois e Pychyl mostram que a conta do adiamento é paga pelo eu futuro. Escreva uma carta de meia página <em>do</em> seu eu de daqui a um ano <em>para</em> o eu de hoje, sobre a tarefa adiada: o que ele sabe que você ainda não sabe? O que ele teria preferido que você fizesse nesta semana exata?</p>
+    <p><strong>O que esperar:</strong> reduzir a distância temporal que a procrastinação explora; o eu futuro deixa de ser abstrato.</p>
+    <p><strong>Se travar:</strong> comece pela frase "Eu sou o resultado da sua semana, e eu queria te contar que…".</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">10. Autoperdão auditado</div>
+    <div class="meta">Tempo · 25 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · seção 8 (Wohl et al., 2010)</div>
+    <p>Wohl, Pychyl e Bennett encontraram que estudantes que se perdoaram por ter procrastinado na preparação de uma prova procrastinaram menos na prova seguinte — e que o mecanismo passa pela redução do afeto negativo ligado à tarefa (Wohl; Pychyl; Bennett, 2010). Redija o seu ato de autoperdão em três orações: nomeie o adiamento sem minimizar ("eu adiava…"), reconheça o custo ("isso me custou…"), e declare a retomada ("e eu vou retomar por…"). Assine e guarde.</p>
+    <p><strong>O que esperar:</strong> distinguir autoperdão (reduz culpa, libera ação) de autocomplacência (nega custo, perpetua).</p>
+    <p><strong>Se travar:</strong> escreva primeiro a versão que você <em>não</em> assinaria — e observe o que a impede.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h3>Fase 3 — Integrar</h3>
+
+  <div class="box exercise">
+    <div class="t">11. Contrato dos cinco minutos</div>
+    <div class="meta">Tempo · 20 min + prática &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · exercícios 2 e 4</div>
+    <p>Se a procrastinação prioriza o humor de agora, o protocolo precisa dar ao humor o seu lugar. Escreva o seu contrato: <em>"Eu vou abrir a tarefa por cinco minutos, sem exigência de qualidade; eu permito que o meu humor seja ruim durante esses cinco minutos; ao fim deles, eu sou livre para parar."</em> Assine. Execute por cinco dias consecutivos e registre, a cada dia, se continuou além dos cinco minutos.</p>
+    <p><strong>O que esperar:</strong> descobrir que a maioria das sessões continua — o obstáculo era a entrada, não a permanência.</p>
+    <p><strong>Se travar:</strong> reduza para dois minutos. O contrato vale quando cumprido, não quando ambicioso.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">12. Reunião das vozes</div>
+    <div class="meta">Tempo · 45 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · exercícios 6, 8 e 10</div>
+    <p>Convoque três vozes para uma reunião por escrito: o <strong>contra-ego</strong> (a frase de boicote), o <strong>procurador do eu futuro</strong> (a carta do exercício 9) e o <strong>reparador</strong> (a reparação pendente do exercício 5). Dê a cada um uma página em primeira pessoa. Depois escreva a ata: o que as três vozes concordam? Qual é a decisão mínima que todas aceitam?</p>
+    <p><strong>O que esperar:</strong> descobrir que o contra-ego também defende alguém — e que a ata registra esse interesse.</p>
+    <p><strong>Se travar:</strong> conduza a reunião por perguntas: "o que você teme perder?", "o que você propõe?"</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">13. Protocolo do passo mínimo (14 dias)</div>
+    <div class="meta">Tempo · 10 min/dia &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · exercício 11</div>
+    <p>Defina, para cada dia útil das próximas duas semanas, um <em>passo mínimo</em> ligado à tarefa adiada — tão pequeno que rejeitá-lo seja mais trabalhoso que executá-lo. Registre diariamente: passo do dia, executado (sim/não), emoção antes, emoção depois. Ao fim do 14º dia, releia e escreva o relatório: qual passo foi o mais resistente e <em>o que ele toca</em>?</p>
+    <p><strong>O que esperar:</strong> o mapa do seu ponto exato de boicote — ele se localiza em um tipo de passo, não em todos.</p>
+    <p><strong>Se travar:</strong> não reprograme os dias perdidos; o protocolo mede, não cobra.</p>
+  </div>
+
+  <div class="box exercise">
+    <div class="t">14. Mapa final</div>
+    <div class="meta">Tempo · 40 min &nbsp;·&nbsp; Material · caderno &nbsp;·&nbsp; Requer · tudo o que veio antes</div>
+    <p>Produza, em uma página única, o seu mapa do módulo: o seu adiamento principal, o conceito que melhor o descreve, o benefício secundário em uma frase, a voz do contra-ego com o seu tom, o destinatário do tributo (se houver), o alvo da reparação, o contrato de cinco minutos e o relatório dos 14 dias. Feche com a resposta atualizada à pergunta da abertura.</p>
+    <p><strong>O que esperar:</strong> uma página que funcione como ficha de continuidade — o ponto de partida do próximo estudo.</p>
+    <p><strong>Se travar:</strong> copie apenas os títulos das oito linhas e preencha a que hoje fizer mais sentido.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== PARTE IV ==================== -->
+<section class="part">
+  <div class="num">Parte IV</div>
+  <h2>Aprofundar</h2>
+  <p class="lead">Cinco leituras comentadas, para quem quiser seguir além do módulo. Todas foram verificadas nesta apostila; procure-as pelas referências completas no fim do volume.</p>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h3>Leituras comentadas</h3>
+  <p><strong>Zimerman (1999), capítulo "Contra-ego"</strong> — a fonte primária da hipótese da sabotagem interna, com a distinção semântica que o autor faz entre os termos do campo. Leia depois de completar a Parte II: o capítulo ganha quando já se tem um mapa próprio para confrontar.</p>
+  <p><strong>Klein (2023 [1932]), capítulos iniciais</strong> — os fundamentos da análise de crianças e a tese das inibições. Para o leitor de clínica adulta, o interesse é metodológico: ver a inibição surgindo na brincadeira ensina a encontrá-la, no adulto, em gestos igualmente pequenos.</p>
+  <p><strong>Yalom (2002)</strong> — os relatos de Jared, do médico dos prontuários e do sonho do carro ficam melhor na íntegra: a forma como Yalom dosa a intervenção prática e a exploração dinâmica é uma aula de técnica.</p>
+  <p><strong>Steel (2007)</strong> — a meta-análise completa, para o leitor que quiser os números e a teoria da motivação temporal. Atenção ao que ela desfaz: neuroticismo, rebeldia e busca de sensações mostram apenas ligação fraca com a procrastinação; o que pesa é a autoeficácia, a impulsividade e as facetas da conscienciosidade.</p>
+  <p><strong>Sirois e Pychyl (2013)</strong> — o artigo-chave da hipótese do humor de curto prazo e da disjunção entre eu presente e eu futuro; curto, denso e o melhor par para o exercício 9.</p>
+  <div class="box care">
+    <strong>Fontes clínicas e limites do material.</strong> Este módulo é material de estudo. Procrastinação crônica com sofrimento intenso, inibição global do funcionamento, ideação suicida ou quadros que a tabela da seção 8 não dá conta exigem avaliação profissional individual. O CVV (188) atende gratuitamente, 24 horas. Instrumentos protegidos — escalas e critérios de manuais como o DSM-5-TR — são aqui apenas mencionados, nunca reproduzidos.
+  </div>
+</section>
+
+<pdf:nextpage/>
+
+<!-- ==================== SÍNTESE ==================== -->
+<section>
+  <div class="kicker">Síntese e revisão</div>
+  <h2>Mapa do módulo</h2>
+  <div class="map">
+    <ol>
+      <li><strong>Procrastinação</strong> — atraso irracional, sabendo do prejuízo; falha de autorregulação (Steel, 2007).</li>
+      <li><strong>Humor primeiro</strong> — prioridade da regulação afetiva de curto prazo; a conta fica para o eu futuro (Sirois; Pychyl, 2013).</li>
+      <li><strong>Inibição</strong> — limitação de uma função do eu; o trabalho social está entre as funções inibíveis (Freud, via Roudinesco; Plon, 1998).</li>
+      <li><strong>Benefício secundário</strong> — a vantagem que o adiamento produz; nenhuma procrastinação persistente sobrevive ao seu inventário (Laplanche; Pontalis, 2007).</li>
+      <li><strong>Contra-ego</strong> — ataque, boicote e sabotagem agindo de dentro, contra as capacidades e a ânsia de crescimento (Zimerman, 1999).</li>
+      <li><strong>Tributo ao sucesso</strong> — sabotagem diante do êxito, ligada a culpa inconsciente e à reparação pendente (Zimerman, 1999).</li>
+      <li><strong>Inibições elaboráveis</strong> — a remoção das inibições acompanha a elaboração da culpa, não a sua negação (Klein, 2023).</li>
+      <li><strong>Significado e recompensa</strong> — o adiamento clínico pede socorro, depende ou protesta contra uma vida mal definida (Yalom, 2002); o autoperdão reduz a procrastinação futura (Wohl et al., 2010).</li>
+    </ol>
+  </div>
+
+  <h2>Dez perguntas de revisão</h2>
+  <ol class="rev">
+    <li>Qual é o teste que separa procrastinação de simples reorganização de agenda?</li>
+    <li>Que função, além da sexual e da alimentar, Freud lista entre as sujeitas a inibição — e por que isso interessa ao nosso tema?</li>
+    <li>Em que difere a inibição do sintoma, segundo a doutrina freudiana resumida por Roudinesco e Plon?</li>
+    <li>Por que os conselhos de gestão de tempo falham com o procrastinador crônico, segundo a pesquisa do humor de curto prazo?</li>
+    <li>Quem paga a conta do adiamento, na formulação de Sirois e Pychyl?</li>
+    <li>De onde se sedia o contra-ego e qual é o seu alvo, segundo Zimerman?</li>
+    <li>Quais são as duas vias de culpa que sustentam a autossabotagem diante do sucesso?</li>
+    <li>O que Klein observa sobre a remoção das inibições quando a culpa diminui?</li>
+    <li>Que três hipóteses os relatos de Yalom sugerem sobre a procrastinação clínica?</li>
+    <li>Que diferença o estudo de Wohl, Pychyl e Bennett estabelece entre autoperdão e autocomplacência?</li>
+  </ol>
+</section>
+
+<pdf:nextpage/>
+
+<section>
+  <h2>Chaves de verificação</h2>
+  <div class="summary">
+    <p><strong>1.</strong> O teste da irracionalidade: atrasar sabendo que se arrependerá. <strong>2.</strong> O trabalho social. <strong>3.</strong> Na inibição a função continua existindo, apenas encurtada; no sintoma, algo a substitui (formação de compromisso). <strong>4.</strong> Porque o alvo real é o alívio do humor de agora, não o calendário; a tarefa aversiva é evitada por sua carga afetiva. <strong>5.</strong> O eu futuro. <strong>6.</strong> No próprio ego; o alvo são as capacidades sadias e criativas e a ânsia de crescimento. <strong>7.</strong> Culpa pelo triunfo de uma rivalidade antiga; o voto de solidariedade às vítimas, suspenso enquanto não houver reparação. <strong>8.</strong> Que ela acompanha a sublimação e o surgimento de novos interesses — elaboração, não fraqueza. <strong>9.</strong> Pedido de socorro (Jared), anseio de dependência a explorar (o médico), protesto contra a própria vida (Perls e a vocação ignorada). <strong>10.</strong> O autoperdão reduz o afeto negativo ligado à tarefa e libera a retomada; a autocomplacência nega o custo e perpetua o ciclo.</p>
+  </div>
+
+  <div class="box key">
+    <strong>A pergunta da abertura, relida.</strong> <em>O que exatamente o meu adiamento protege — e de quem é a voz que decide por mim quando eu deixe de agir?</em> Se o seu mapa final responde essas duas perguntas com nomes próprios — um benefício, uma voz, um destinatário —, o módulo cumpriu o seu papel.
+  </div>
+</section>
+
+<!-- ==================== REFERÊNCIAS ==================== -->
+<pdf:nextpage/>
+<section class="refs">
+  <div class="kicker">Referências</div>
+  <h2 style="margin-top:2mm;">Referências (ABNT)</h2>
+  <p>AMERICAN PSYCHIATRIC ASSOCIATION. <em>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</em>. Tradução da 5. ed. texto revisado. Porto Alegre: Artmed, 2023. (Menção descritiva; critérios não reproduzidos.)</p>
+  <p>BRITO, Fernanda de Souza; BAKOS, Daniela Di Giorgio Schneider. Procrastinação e terapia cognitivo-comportamental: uma revisão integrativa. <em>Revista Brasileira de Terapias Cognitivas</em>, São Paulo, v. 9, n. 1, p. 34-41, 2013. DOI: 10.5935/1808-5687.20130006.</p>
+  <p>ENUMO, Sônia Regina Fiorim; KERBAUY, Raquel Rodrigues. Procrastinação: descrição de comportamento de estudantes e transeuntes de uma capital brasileira. <em>Revista Brasileira de Terapia Comportamental e Cognitiva</em>, São Paulo, v. 1, n. 2, p. 125-133, 1999.</p>
+  <p>KLEIN, Melanie. <em>A psicanálise de crianças</em>. Tradução Mary Amazonas Leite de Barros Fanti. São Paulo: Martins Fontes, 2023. Original publicado em 1932.</p>
+  <p>LAPLANCHE, Jean; PONTALIS, J.-B. <em>Vocabulário da psicanálise</em>. Tradução Pedro Elarrat et al. São Paulo: Martins Fontes, 2007. Verbete "Benefício secundário".</p>
+  <p>LAY, Clarry H.; KNISH, Susan; ZANATTA, Rita. Self-handicappers and procrastinators: a comparison of their practice behavior prior to an evaluation. <em>Journal of Research in Personality</em>, v. 26, n. 3, p. 242-257, 1992.</p>
+  <p>ROUDINESCO, Elisabeth; PLON, Michel. <em>Dicionário de psicanálise</em>. Tradução Vera Ribeiro et al. Rio de Janeiro: Zahar, 1998. Verbete "Inibições, sintomas e angústia", p. 382.</p>
+  <p>SIROIS, Fuschia M.; PYCHYL, Timothy A. Procrastination and the priority of short-term mood regulation: consequences for future self. <em>Social and Personality Psychology Compass</em>, v. 7, n. 2, p. 115-127, 2013. DOI: 10.1111/spc3.12011.</p>
+  <p>STEEL, Piers. The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. <em>Psychological Bulletin</em>, v. 133, n. 1, p. 65-94, 2007. DOI: 10.1037/0033-2909.133.1.65.</p>
+  <p>WOHL, Michael J. A.; PYCHYL, Timothy A.; BENNETT, Shannon H. I forgive myself, now I can study: how self-forgiveness for procrastinating can reduce future procrastination. <em>Personality and Individual Differences</em>, v. 48, n. 7, p. 803-808, 2010. DOI: 10.1016/j.paid.2010.01.029.</p>
+  <p>YALOM, Irvin D. <em>Os desafios da terapia</em>. Tradução Manuela Vilarinho. Porto Alegre: Artmed, 2002. (Páginas impressas não extraíveis do exemplar em análise; citações por ano.)</p>
+  <p>ZIMERMAN, David E. <em>Manual de técnica psicanalítica: uma revisão</em>. Porto Alegre: Artmed, 1999. p. 113 e p. 378.</p>
+
+  <h3>Notas de método</h3>
+  <p>Todas as citações de obras impressas foram verificadas por extração direta do texto dos exemplares que fundamentaram o módulo; quando a paginação impressa não pôde ser extraída com segurança (Yalom, 2002), a referência é feita por ano, conforme a nota. As obras de instrumentos protegidos (DSM-5-TR) são apenas mencionadas e nunca reproduzidas. A vinheta clínica da abertura é ficção didática; qualquer semelhança com pessoas reais é coincidência.</p>
+</section>

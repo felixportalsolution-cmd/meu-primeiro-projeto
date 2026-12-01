@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Apostila de Exercícios Psicanalíticos para Baixa Autoestima — Módulo 04 de 16</title>
+<style>
+  /* ============ DESIGN SYSTEM — SÉRIE SÓBRIO ============ */
+  @page cover{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+  }
+  @page normal{
+    size:A4 portrait;
+    margin:22mm 20mm 20mm 20mm;
+    @frame header_frame{ -pdf-frame-content:header_content; left:56pt; width:483pt; top:28pt; height:14pt; }
+    @frame footer_frame{ -pdf-frame-content:footer_content; left:56pt; width:483pt; top:806pt; height:18pt; }
+  }
+
+  body{ font-family:Georgia,"Times New Roman",serif; color:#1c1e21;
+        font-size:10.5pt; line-height:1.6; margin:0; }
+
+  /* ---- Tipografia ---- */
+  h1{ font-size:23pt; line-height:1.25; font-weight:normal; margin:0 0 2mm; color:#1c1e21; }
+  h2{ font-size:14.5pt; font-weight:normal; color:#6b5d43;
+      border-bottom:0.5pt solid #d8d5cf; padding-bottom:1.8mm; margin:10mm 0 4mm; }
+  h3{ font-size:11.5pt; font-weight:bold; margin:6mm 0 2mm; color:#1c1e21; }
+  p{ margin:0 0 3mm; text-align:justify; }
+  ul{ margin:1mm 0 3mm 6mm; padding:0; }
+  li{ margin-bottom:1.4mm; }
+  em{ font-style:italic; }
+  .kicker{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; letter-spacing:0.18em;
+           text-transform:uppercase; color:#6b5d43; margin-bottom:2mm; }
+  .small{ font-size:9pt; color:#565b60; }
+
+  /* ---- Cabeçalho e rodapé correntes ---- */
+  #header_content{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+                   letter-spacing:0.14em; text-transform:uppercase; color:#8a8d90; text-align:right; }
+  #footer_content{ font-family:Georgia,serif; font-size:9pt; color:#565b60; text-align:center; }
+
+  /* ---- Capa e contracapa ---- */
+  .cover{ -pdf-page-break:always; padding:38mm 22mm 0; }
+  .cover .module{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:9.5pt;
+                  letter-spacing:0.22em; text-transform:uppercase; color:#565b60; }
+  .cover .rule{ border-top:1.6pt solid #1c1e21; width:44mm; margin:6mm 0 8mm; }
+  .cover h1{ font-size:30pt; line-height:1.22; }
+  .cover .series{ margin-top:40mm; font-size:9.5pt; color:#565b60; line-height:1.7; }
+  .ficha{ page-break-before:always; padding-top:6mm; }
+  .ficha table{ width:100%; border-collapse:collapse; font-size:9pt; color:#3a3d40; }
+  .ficha td{ padding:1.4mm 0; border-bottom:0.4pt solid #d8d5cf; vertical-align:top; }
+  .ficha td.k{ width:38mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.1em; text-transform:uppercase; color:#6b5d43; padding-right:4mm; }
+
+  /* ---- Abertura de parte ---- */
+  .part{ page-break-before:always; padding-top:26mm; }
+  .part .num{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:44pt; color:#d8d5cf; line-height:1; }
+  .part h2{ font-size:21pt; color:#1c1e21; border-bottom:none; margin:4mm 0 6mm; }
+  .part p{ max-width:150mm; }
+
+  /* ---- Caixas ---- */
+  .box{ border:0.5pt solid #d8d5cf; border-left:2.2pt solid #6b5d43;
+        background:#f6f4ef; padding:4mm 5mm 3mm; margin:4mm 0 5mm;
+        page-break-inside:avoid; }
+  .box .label{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt;
+               letter-spacing:0.16em; text-transform:uppercase; color:#6b5d43;
+               display:block; margin-bottom:1.6mm; }
+  .box p{ margin-bottom:2mm; }
+  .box ul{ margin:1mm 0 2mm 5mm; }
+  .box li{ margin-bottom:1.4mm; }
+  .box.care{ border-left-color:#7a3b3b; background:#faf6f5; }
+  .box.care .label{ color:#7a3b3b; }
+  .box.exercise{ background:#fbfbf9; }
+  .box.exercise .label{ color:#1c1e21; }
+  .box.key{ border-left-color:#565b60; background:#f7f6f3; }
+  .box.key .label{ color:#565b60; }
+  .meta{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt; color:#565b60; margin-bottom:2mm; }
+
+  /* ---- Registro de escrita guiado ---- */
+  .lines{ border-bottom:0.4pt solid #b9b5ad; height:7mm; margin-bottom:1.5mm; }
+
+  /* ---- Caso clínico ---- */
+  .vignette{ font-style:italic; color:#3a3d40; padding:1mm 6mm; margin:4mm 0;
+             border-left:0.5pt solid #b9b5ad; page-break-inside:avoid; }
+  .vignette p{ margin-bottom:2mm; }
+
+  /* ---- Resumo de seção ---- */
+  .summary{ margin:5mm 0 2mm; padding:2.5mm 0 0; border-top:0.4pt solid #d8d5cf;
+            font-size:9.5pt; color:#565b60; page-break-inside:avoid; }
+  .summary strong{ color:#1c1e21; font-weight:bold; }
+
+  /* ---- Mapa da apostila (índice) ---- */
+  .map table{ width:100%; border-collapse:collapse; font-size:9.5pt; margin:2mm 0 4mm; }
+  .map td{ padding:1.6mm 2mm; border-bottom:0.4pt solid #e6e3dd; vertical-align:top; }
+  .map td.n{ width:9mm; font-family:"Helvetica Neue",Arial,sans-serif; font-size:8pt;
+             color:#6b5d43; text-align:right; padding-right:3mm; }
+  .map td.pg{ width:16mm; text-align:right; color:#565b60; font-size:8.5pt; white-space:nowrap; }
+
+  /* ---- Tabelas de conteúdo (diário etc.) ---- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9pt; margin:3mm 0 4mm; }
+  table.grid th{ font-family:"Helvetica Neue",Arial,sans-serif; font-size:7.5pt; letter-spacing:0.08em;
+                 text-transform:uppercase; color:#6b5d43; text-align:left;
+                 border-bottom:0.8pt solid #6b5d43; padding:1.5mm 2mm; }
+  table.grid td{ border-bottom:0.4pt solid #d8d5cf; padding:2mm 2mm; color:#3a3d40; }
+
+  /* ---- Referências ---- */
+  .refs{ font-size:9pt; line-height:1.55; }
+  .refs li{ margin-bottom:2mm; }
+</style>
+</head>
+<body>
+
+<div id="header_content">Módulo 04 · Baixa Autoestima</div>
+<div id="footer_content"><pdf:pagenumber></div>
+
+<!-- ==================== CAPA ==================== -->
+<section style="page-break-before:always;">
+  <div style="padding-top:38mm;">
+    <div class="module">Módulo 04 de 16</div>
+    <div class="rule"></div>
+    <h1>Apostila de Exercícios<br>Psicanalíticos<br>para Baixa Autoestima</h1>
+    <div class="series">
+      Formação Psicanalítica para Estudo Independente<br>
+      Série Exercícios Clínicos Aplicados<br><br>
+      <span class="small">Material de estudo — não substitui tratamento clínico.</span>
+    </div>
+  </div>
+</section>
+
+<pdf:nexttemplate name="normal"/>
+<pdf:nextpage/>
+
+<!-- ==================== FICHA ==================== -->
+<section class="ficha">
+  <div class="kicker">Ficha do módulo</div>
+  <h2 style="margin-top:2mm;">Baixa autoestima: o módulo 04</h2>
+  <table>
+    <tr><td class="k">Tema</td><td>A autoestima como relação interna entre o que se é e o que se exige de si. A psicanálise localiza o juiz — o ideal do eu e o super-eu (Freud) — e mostra por que ele pode se tornar cruel; Klein e McWilliams descrevem o perfeccionismo e a crítica crônica; Fromm separa o valor que vem do ter do valor que vem do ser; e a pesquisa contemporânea (Psychological Bulletin, American Psychologist) mede o custo real da baixa autoestima ao longo da vida.</td></tr>
+    <tr><td class="k">Para quem</td><td>Estudantes de psicanálise em formação, estudando sozinhos, sem tutor.</td></tr>
+    <tr><td class="k">O que você saberá fazer ao final</td><td>Distinguir autoestima, autoimagem e narcisismo; localizar o promotor interno e nomear de quem é a voz; auditar a diferença entre fato e julgamento nos próprios registros; reconhecer o perfeccionismo como defesa; renegociar exigências internas com protocolos graduados; reconhecer os sinais que exigem encaminhamento profissional imediato.</td></tr>
+    <tr><td class="k">Tempo de estudo</td><td>8 a 12 sessões de 60 a 90 minutos. Módulo dimensionado para um mês de estudo em ritmo constante.</td></tr>
+    <tr><td class="k">Material necessário</td><td>Caderno exclusivo do curso (ou pasta digital), caneta e um horário fixo e tranquilo de estudo.</td></tr>
+    <tr><td class="k">Fontes do módulo</td><td>Freud (1923/2011, <em>O Eu e o Id</em>, OC v. 16), Laplanche e Pontalis (2007), Klein (2023), McWilliams (2014), Fromm (1976/2002), Nasio (org., 1989), James (1890/2007), Rosenberg (1965), Sowislo e Orth (2013), Orth e Robins (2022), DSM-5-TR (APA, 2023). Lista completa em Referências.</td></tr>
+  </table>
+
+  <div class="box care" style="margin-top:8mm;">
+    <span class="label">Cuidado e ética — leia primeiro</span>
+    <p>Este material é de estudo. Ele ensina a compreender e elaborar padrões de autoestima deprecada do cotidiano e serve de base de formação para quem atende. Ele <strong>não substitui</strong> psicoterapia, psicanálise, psiquiatria ou atendimento de emergência.</p>
+    <p>Autoestima deprecada intensa não se enfrenta só com exercício de escrita. Se houver, na sua vida ou na de quem você acompanha: sofrimento persistente com ideação de morte ou de suicídio (<strong>CVV — 188</strong>, ligação gratuita, 24 horas, sigilosa, ou chat em cvv.org.br), uso de álcool ou outras substâncias para suportar o dia, autodegradação física, ou incapacidade crescente de trabalhar e cuidar de si — procure um profissional de saúde.</p>
+  </div>
+</section>
+
+<!-- ==================== COMO USAR ==================== -->
+<pdf:nextpage/>
+<section>
+  <div class="kicker">Antes de começar</div>
+  <h2>Como usar esta apostila</h2>
+
+  <p>Você vai estudar sozinho, e este módulo foi escrito para isso: cada conceito é definido antes de ser usado, cada exercício traz instruções completas na própria página. O método tem quatro partes — conceito, cena, exercício, registro — e um ciclo que se repete: compreender, reconhecer em si, executar, reler.</p>
+
+  <h3>O caderno é metade do método</h3>
+  <p>Nenhuma parte desta apostila funciona sem escrita. Não é diário íntimo: é registro de observação, com data, frase literal e releitura. O que não é escrito não pode ser relido; o que não é relido não produz comparação; sem comparação, a voz que deprecia permanece invisível — justamente porque ela fala desde dentro, com a autoridade de quem nunca foi contrariado.</p>
+
+  <h3>As quatro partes e o ciclo de estudo</h3>
+  <div class="box">
+    <span class="label">O ciclo</span>
+    <p class="map"><strong>Parte I — Compreender</strong> (oito seções de teoria aplicada) → <strong>Parte II — Reconhecer em si</strong> (quatro instrumentos de auto-observação) → <strong>Parte III — Exercícios</strong> (catorze, em três fases de dificuldade crescente) → <strong>Parte IV — Aprofundar</strong> (leituras comentadas). Ao fim, Síntese e revisão com dez perguntas.</p>
+  </div>
+
+  <h3>Como estudar (regra prática)</h3>
+  <ol>
+    <li>Sessões curtas e regulares vencem maratonas: 60 a 90 minutos, três a quatro vezes por semana.</li>
+    <li>Leia com caneta na mão. Sublinhe uma frase por seção — a que descreve algo que você reconhece.</li>
+    <li>Não pule os instrumentos da Parte II nem a ordem dos exercícios da Parte III. A graduação é parte do método.</li>
+    <li>Releia os registros de cada semana antes de começar a seguinte. A releitura é onde o padrão aparece.</li>
+  </ol>
+
+  <div class="box care">
+    <span class="label">Aviso de conteúdo</span>
+    <p>Este módulo trata de autocrítica, vergonha e depreciação de si. Se você está em fase aguda de depressão ou passa por sofrimento intenso, os exercícios de registro podem pesar. Nesse caso, comece pelas seções 7 e 8 e pelos instrumentos C e D — os mais descritivos e os menos acusatórios — e retome a sequência completa quando houver apoio terapêutico.</p>
+  </div>
+
+  <p class="summary"><strong>Em resumo:</strong> sessões curtas, caneta na mão, sequência em ordem, releitura obrigatória. Você se obriga a: escrever. A psicanálise que este módulo ensina não fica em hipótese e analogia: ela é verificada no seu próprio registro.</p>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== ABERTURA ==================== -->
+<section>
+  <div class="kicker">Abertura</div>
+  <h2>A prova que ninguém passa</h2>
+
+  <div class="vignette">
+    <p>R., 28 anos, concluiu a apresentação do trimestre sob aplauso da diretoria. No corredor, um colega elogia: "estava impecável". R. sorri, agradece — e antes de chegar ao elevador já reescreveu a cena: <em>"gostaram porque o tema era fácil; qualquer um teria feito melhor; na próxima vão perceber que eu não sei".</em> Em casa, a noite é gasta relendo um slide com um gráfico que "deu para fazer melhor". Ninguém apontou erro nenhum. O promotor não precisa de provas; ele trabalha sem elas.</p>
+  </div>
+
+  <p>A cena de R. é mais comum do que qualquer estatística sugere — e mais silenciosa. A baixa autoestima raramente aparece como "eu não me valorizo". Ela aparece como uma <em>prova interna permanente</em>, cujo resultado já vem assinado: não importa o que aconteça lá fora, lá dentro o veredito é o mesmo. O elogio desliza (não me convence); o erro gruda (eu sabia); a comparação fere (todos conseguem). É um tribunal que funciona sem advogado de defesa.</p>
+
+  <p>A psicanálise tem uma hipótese precisa sobre esse tribunal: ele tem endereço, história e gramática. Freud o descreveu como uma instância interna — o ideal do eu e o super-eu — formada a partir das imagens que nos julgaram antes de sabermos nos defender; e observou que alguns juízes internos <em>enfurecem-se com o Eu de forma cruel</em>. Klein mostrou o que esse juiz faz com o amor que recebemos (não o registra). McWilliams descreveu a defesa que ele instala (o perfeccionismo). Fromm mostrou a armadilha econômica em que ele se modernizou (o valor que vem do ter). E a pesquisa contemporânea mediu o custo: a baixa autoestima não é apenas um sintoma que a depressão deixa — ela é um fator que <em>antecipa</em> a depressão (SOWISLO; ORTH, 2013).</p>
+
+  <p class="summary"><strong>Em resumo:</strong> a baixa autoestima é um tribunal interno de veredito pré-assinado — elogio desliza, erro gruda. Este módulo dá endereço, história e gramática a esse tribunal, e propõe o único caminho que a tradição psicanalítica conhece para mudá-lo: conhecer sua sentença de perto, por escrito, e contradizê-la com dados.</p>
+
+  <div class="box key">
+    <span class="label">A pergunta que organiza o módulo</span>
+    <p><em>"Que exigência interna eu jamais conseguiria cumprir — e quem, na minha história, me ensinou a esperar essa punição?"</em> Você não vai respondê-la agora. Vai respondê-la no exercício 14, com quatorze exercícios e quatro instrumentos de registro no meio.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE I ==================== -->
+<section class="part">
+  <div class="num">I</div>
+  <h2>Compreender</h2>
+  <p>Oito seções de teoria aplicada. Cada conceito é definido antes de ser usado e ilustrado com cena do cotidiano. Leia com caneta: o que você sublinhar aqui voltará nos instrumentos da Parte II.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>1. Vocabulário: autoestima, autoimagem, narcisismo</h2>
+  <p>Três palavras que o uso cotidiano mistura e que este módulo precisa separar desde o início.</p>
+  <p><strong>Autoimagem</strong> é o retrato: a descrição que cada um faz de si — "sou tímida", "sou bom com números", "sou desorganizado". Pode ser precisa ou não; pode ser dura sem ser cruel. A autoimagem é um <em>mapa</em>.</p>
+  <p><strong>Autoestima</strong> é o valor: o afeto com que se habita esse mapa — o quanto a pessoa se trata como alguém que merece cuidado, respeito e espaço. Rosenberg, que construiu o instrumento de medida de referência da área, definiu a autoestima alta como o sentimento de que se é <em>"suficientemente bom"</em> — <em>good enough</em> (ROSENBERG, 1965; formulação registrada em SOWISLO; ORTH, 2013). Note o critério: <em>suficientemente</em>. Autoestima saudável não é a certeza de ser excepcional; é a disposição de se tratar como alguém que basta, com defeitos incluídos.</p>
+  <p><strong>Narcisismo</strong>, em psicanálise, não é vaidade: é o nome técnico do investimento em si mesmo — o amor que cada um dirige a si (LAPLANCHE; PONTALIS, 2007). Toda estrutura de personalidade precisa de uma função narcisista: como resume McWilliams, <em>"todas as estruturas de personalidade têm uma função narcisista: preservar a autoestima por meio de determinadas defesas"</em> (McWILLIAMS, 2014, p. 213). A baixa autoestima, portanto, não é ausência de narcisismo — é um narcisismo que trabalha <em>no sentido da depreciação</em>: as defesas que deveriam preservar o valor de si (exigência, comparação, perfeccionismo) são as que o cobram.</p>
+  <p>A primeira definição formal é de William James, em 1890, e continua sendo a mais útil para o estudo: <em>autoestima = sucesso ÷ pretensões</em> (JAMES, 1890/2007). O valor de si depende não só do que se consegue, mas do que se exige; por isso uma vida objetivamente bem-sucedida pode conviver com desvalimento crônico — basta que a pretensão cresça sempre um pouco mais rápido que o êxito. Guarde essa aritmética: ela volta na seção 3 como aritmética da culpa e no Instrumento B como balança de registro.</p>
+  <div class="box">
+    <span class="label">Conceito</span>
+    <p><strong>Autoestima</strong> = o valor que se reconhece a si, medido pela distância entre o que se é e o que se exige de si (James). Ela é sustentada por dentro, mas é <em>instalada</em> por fora — pelas vozes que nos julgaram antes de nos defendermos. Baixa autoestima não é falta de mérito: é uma aritmética em que o denominador (exigência) é mantido deliberadamente alto.</p>
+  </div>
+  <p class="summary"><strong>Em resumo:</strong> autoimagem é o mapa; autoestima é o valor que se reconhece a quem o habita — "suficientemente bom" (Rosenberg, 1965); narcisismo é o investimento em si, que em toda estrutura trabalha para preservar a autoestima (McWilliams, 2014, p. 213). A aritmética de James (1890/2007) — sucesso ÷ pretensões — explica como êxito real e desvalimento crônico convivem.</p>
+</section>
+
+<section>
+  <h2>2. Freud (1914): o ideal do eu — o trono vazio</h2>
+  <p>De onde vem a exigência que compõe o denominador da aritmética de James? A resposta freudiana passa por uma instância interna: o <strong>ideal do eu</strong> — a representação interna do que se deveria ser, formada a partir das admirações da infância e das exigências dos primeiros educadores. Laplanche e Pontalis registram a genealogia: no texto de 1921, Freud descreve o mecanismo pelo qual <em>"uma pessoa estranha é colocada pelo sujeito no lugar do seu ideal do eu"</em> — a fascinação amorosa, a submissão ao líder (formulação registrada em LAPLANCHE; PONTALIS, 2007). O módulo 03 usou essa fórmula para a dependência emocional; aqui interessa o outro lado: o que acontece quando o lugar do ideal não é ocupado por ninguém <em>de fora</em> — e funciona como tribunal permanente <em>de dentro</em>.</p>
+  <p>O ideal do eu é, por construção, <em>inaudado</em>: ninguém jamais o alcança plenamente, porque ele não foi desenhado para ser alcançado — foi desenhado para dirigir. Na autoestima saudável, ele funciona como bússola: aponta direções, admite distâncias, celebra aproximações. Na autoestima deprecada, ele funciona como promotor: converte cada distância em culpa, cada direção em cobrança. A diferença não está no ideal (os ideais podem ser idênticos) — está na função que ele exerce: bússola ou promotor.</p>
+  <p>Este módulo trabalha a distinção como operacional: uma exigência interna é <strong>ideal orientador</strong> quando pode ser cumprida em graus e a pessoa se reconhece no progresso; é <strong>sentença</strong> quando só admite dois estados — cumprimento perfeito ou condenação. O exercício 11 pedirá que você classifique as próprias exigências nessa régua.</p>
+  <p class="summary"><strong>Em resumo:</strong> o ideal do eu é a instância interna do que se deveria ser (Laplanche e Pontalis, 2007, sobre Freud). Ele pode funcionar como bússola (admite graus) ou como promotor (só admite perfeito ou condenado). A baixa autoestima não exige mudar o ideal — exige mudar a função que ele exerce.</p>
+</section>
+
+<section>
+  <h2>3. Freud (1923): a aritmética da culpa e a crueldade do juiz</h2>
+  <p>Nove anos depois, em <em>O Eu e o Id</em>, Freud organiza a instância crítica num quadro completo — o super-eu — e descreve sua economia com precisão cirúrgica. Três passagens deste texto são o núcleo teórico deste módulo.</p>
+  <p><strong>Primeira: a sentença de inferioridade é culpa disfarçada.</strong> O sentimento de culpa consciente "baseia-se na tensão entre o Eu e o ideal do Eu, expressa uma condenação do Eu por sua instância crítica. Os conhecidos sentimentos de inferioridade dos neuróticos não se achariam distantes dele" (FREUD, 1923/2011). Leia duas vezes: o que a pessoa com baixa autoestima vive como <em>evidência de valor</em> ("sou inferior mesmo") é, na hipótese freudiana, uma <em>condenação</em> — um veredito da instância crítica, não um dado de realidade. A inferioridade não é medida; é sentença.</p>
+  <p><strong>Segunda: o juiz é memória de dependência.</strong> O super-eu "é o monumento que recorda a anterior fraqueza e dependência do Eu, e que mantém seu predomínio sobre o Eu maduro" (FREUD, 1923/2011). O adulto que se deprecia obedece a uma autoridade interna formada <em>quando ele não tinha defesa</em>. A voz que condena fala com a gramática de outra época — e frequentemente com a entonação de alguém específico: pai, mãe, professora, um registro familiar inteiro. O exercício 5 trabalha exatamente isso: <em>de quem é essa voz?</em></p>
+  <p><strong>Terceira: existem juízes que enfurecem.</strong> Em certos quadros, "o ideal do Eu exibe uma severidade especial, muitas vezes enfurecendo-se com o Eu de forma cruel" (FREUD, 1923/2011). Freud descreve também o paradoxo clínico da <em>reação terapêutica negativa</em>: pessoas que pioram justamente quando recebem elogio ou avançam no tratamento — que <em>não toleram reconhecimento</em>. Quem convive com autoestima deprecada reconhece o padrão: o elogio desliza porque o tribunal não o registra como prova; e a melhora, às vezes, desperta desconforto — porque condenação era o resultado esperado, e esperar outra coisa desorganiza.</p>
+  <div class="box key">
+    <span class="label">A frase que organiza o módulo</span>
+    <p>Inferioridade sentida não é medida de valor — é <strong>sentença da instância crítica</strong> (Freud, 1923/2011). Toda a Parte III deste módulo trabalha uma única operação: transformar a sentença em dado — separar o fato ("fiz X") do veredito ("logo, sou Y").</p>
+  </div>
+  <p class="summary"><strong>Em resumo:</strong> em O Eu e o Id (1923/2011), Freud descreve a inferioridade como culpa disfarçada (tensão Eu × ideal do Eu), o super-eu como monumento da dependência infantil (por isso a voz fala com gramática antiga) e a severidade que enfurece — inclusive a intolerância ao elogio (reação terapêutica negativa). A consequência prática: o veredito interno não é prova; precisa ser tratado como hipótese e confrontado com registro.</p>
+</section>
+
+<section>
+  <h2>4. Klein: o crítico que recusa o amor recebido</h2>
+  <p>Existe um enigma na baixa autoestima que a teoria da instância crítica ainda não resolve: por que o elogio <em>não entra</em>? Não é modéstia — é recusa de registro. Klein oferece a resposta mais completa.</p>
+  <p>Para Klein, o psiquismo opera desde cedo em uma economia de amor, culpa e reparação: o bebê e a criança acumulam, ao lado das feridas, também as provas de bondade recebida — e a saúde psíquica depende de que essas provas sejam <em>registradas e integradas</em>. O artigo de 1940 descreve o mecanismo inverso, que este módulo chama de <strong>crítico de recusa de registro</strong>: a ansiedade de perder o objeto amado levanta a culpa, e a culpa — em vez de devolver o gesto de reparação — passa a se alimentar de si (KLEIN, 2023). Traduzindo para o cotidiano do módulo: quem não pôde confiar que o amor recebido era seguro passa a não confiar em <em>nenhuma prova</em> de valor — nem a que vem de fora (elogio desliza), nem a que vem de dentro (conquista vira acaso: "foi sorte").</p>
+  <p>A mesma tradição oferece a saída, e ela é o motor da Parte III deste módulo: para Klein, o impulso de <strong>reparação</strong> — restaurar o que se teme ter danificado — é a resposta criativa à culpa. Aplicado à autoestima: cada registro de fato que contradiz a sentença é um ato de reparação <em>dirigida a si</em>. O exercício 7 nomeia essa operação; o protocolo do exercício 13 a torna prática de duas semanas.</p>
+  <p class="summary"><strong>Em resumo:</strong> na baixa autoestima, o elogio não entra porque o crítico trabalha com recusa de registro — nenhuma prova de valor é contabilizada (Klein, 1940/2023). O caminho kleiniano é a reparação: registrar o fato que contradiz a sentença é restaurar, prova por prova, a contabilidade do próprio valor.</p>
+</section>
+
+<section>
+  <h2>5. McWilliams: perfeccionismo — a defesa que cobra</h2>
+  <p>Entre a sentença e a punição existe uma defesa organizada, e McWilliams a descreve com precisão clínica: o <strong>perfeccionismo</strong>. Pessoas movidas por dinâmicas narcisistas "apegam-se a ideais não realistas e/ou se convencem de que os atingiram (o resultado grandioso) ou reagem a eles se sentindo inerentemente fracassadas em vez de seres humanos falhos (o resultado depressivo). A demanda por perfeição é expressa por meio de uma crítica constante e crônica de si mesmas e dos outros" (McWILLIAMS, 2014, p. 203).</p>
+  <p>A distinção no miolo dessa citação é a mais importante da seção: <strong>fracasso inerente</strong> ("eu <em>sou</em> um fracasso") contra <strong>falha humana</strong> ("eu, como todo ser humano, <em>falhei</em> nisso"). O perfeccionismo não elimina essa diferença — ele a apaga. Toda falha vira identidade; todo erro vira veredito sobre o ser. E note o espelho: o mesmo tribunal que condena a si condena os outros — a crítica crônica é bidirecional. Quem se trata com rigor de sentença costuma tratar os próximos com o mesmo rigor; e vice-versa.</p>
+  <p>McWilliams oferece também o critério diagnóstico funcional: <em>"ofensas à autoestima podem levar qualquer um a agir temporariamente como um narcisista"</em> — e toda estrutura de personalidade mantém sua função narcisista de preservar a autoestima por meio de defesas (McWILLIAMS, 2014, p. 213). A baixa autoestima crônica é, nessa leitura, uma função narcisista invertida: as defesas (exigência desmedida, comparação permanente, antecipação da crítica alheia) preservam o sujeito da vergonha de <em>tentar e falhar diante dos outros</em> — ao custo de falhar primeiro, por dentro, em todos os julgamentos.</p>
+  <div class="box">
+    <span class="label">Conceito — a lógica da antecipação</span>
+    <p>Antecipar a própria condenação é uma defesa contra a condenação vinda de fora: se eu me condeno primeiro, ninguém mais pode me pegar desprevenido. É por isso que a autocrítica crônica se sente, paradoxalmente, <em>segura</em>. O preço: nenhuma prova de valor é admitida, porque o tribunal precisa manter a sentença vigente.</p>
+  </div>
+  <p class="summary"><strong>Em resumo:</strong> o perfeccionismo apaga a diferença entre falha humana e fracasso inerente, instala crítica crônica bidirecional (contra si e contra os outros) e funciona como defesa de antecipação — condenar-se primeiro para não ser condenado (McWILLIAMS, 2014, p. 203 e p. 213).</p>
+</section>
+
+<section>
+  <h2>6. Fromm: o valor que vem do ter e o valor que vem do ser</h2>
+  <p>A aritmética de James (sucesso ÷ pretensões) opera em um mercado, e Fromm descreveu esse mercado melhor que qualquer outro: a sociedade em que "a avidez por dinheiro, fama e poder se tornou a questão preponderante da vida" — uma sociedade "centrada sobre as coisas" e não sobre as pessoas (FROMM, 1976/2002, p. 29). Nesse ambiente, o valor de si é cotado: currículo, seguidores, metragem, cargo. A autoestima vira <em>portfólio</em> — e portfólio oscila.</p>
+  <p>Fromm dá a consequência clínica com uma frase que este módulo adota como régua: <em>"A ansiedade e insegurança criadas pelo medo de perder o que se tem estão ausentes no modo ser. Se eu sou quem sou e não o que tenho, ninguém mo pode tirar ou ameaçar a minha segurança e a minha noção de identidade"</em> (FROMM, 1976/2002, p. 110). A autoestima ancorada no <em>ter</em> é sempre ansiosa, porque tudo que se tem pode ser perdido — para um concorrente, para um crachá, para um algoritmo. A autoestima ancorada no <em>ser</em> — capacidades em exercício, vínculos em cuidado, uma história em construção — tem outro estatuto: não é imune à perda, mas não depende dela para existir.</p>
+  <p>Aplique à baixa autoestima: muito do que ela sofre não é depreciação do ser — é <em>flutuação de cotação</em> tratada como depreciação do ser. O dia ruim no trabalho vira "eu não presto"; o rejeito social vira "não sou desejável". O Instrumento D e o exercício 3 trabalham essa separação: <em>o que exatamente está sendo avaliado quando você se deprecia — o seu ser, ou um bem que flutua?</em></p>
+  <p class="summary"><strong>Em resumo:</strong> na sociedade centrada nas coisas, o valor de si é cotado como portfólio — e portfólio oscila (Fromm, 1976/2002, p. 29). A régua de Fromm: valor ancorado no que se tem é sempre ansioso; valor ancorado no que se é não depende da perda para existir (1976/2002, p. 110). Boa parte da baixa autoestima é flutuação de cotação lida como sentença sobre o ser.</p>
+</section>
+
+<section>
+  <h2>7. O que a pesquisa mostra: vulnerabilidade, não apenas cicatriz</h2>
+  <p>Duas hipóteses disputavam, até recentemente, a relação entre autoestima e depressão. O <strong>modelo da vulnerabilidade</strong>: a baixa autoestima antecipa e predispõe à depressão. O <strong>modelo da cicatriz</strong> (<em>scar model</em>): a depressão deixa como marca uma autoestima mais baixa. A meta-análise de Sowislo e Orth reuniu os dados longitudinais disponíveis — 77 estudos sobre depressão e 18 sobre ansiedade — e o resultado foi claro: para a depressão, prevalece o modelo da vulnerabilidade; o efeito da autoestima sobre a depressão futura foi significativamente maior que o efeito inverso (SOWISLO; ORTH, 2013). Em linguagem direta: a autoestima deprecada não é apenas consequência do sofrimento — é um fator que <em>vai na frente</em>.</p>
+  <p>Uma década depois, a revisão de Orth e Robins em <em>American Psychologist</em> consolidou o quadro: a autoestima tem benefícios documentados e longitudinalmente sustentados — relações sociais mais estáveis, melhor saúde, menores riscos de depressão —, e intervenções bem desenhadas para fortalecê-la têm valor (ORTH; ROBINS, 2022). Note o que a pesquisa <em>não</em> diz: ela não endossa o elogio vazio nem a autoafirmação de cartaz. O que sustenta a autoestima ao longo do tempo, nos estudos, é o mesmo que a tradição psicanalítica propõe desde Freud: a relação entre o que se é e o que se exige — reequilibrada dos dois lados, com dados.</p>
+  <p>Este módulo assume a convergência como diretriz de método: os exercícios da Parte III não pedem para "se amar mais" — pedem para <em>equalizar a aritmética</em>: registrar fatos (aumentar o numerador com precisão, não com elogio) e renegociar pretensões (ajustar o denominador onde ele é sentença, não bússola).</p>
+  <p class="summary"><strong>Em resumo:</strong> a meta-análise de 77 estudos sustenta o modelo da vulnerabilidade: baixa autoestima antecipa a depressão, e não apenas o contrário (SOWISLO; ORTH, 2013). A revisão de Orth e Robins (2022) documenta os benefícios de autoestima saudável — construída por equilíbrio real entre fatos e exigências, não por elogio vazio.</p>
+</section>
+
+<section>
+  <h2>8. Fronteira descritiva: quatro estados que não são a mesma coisa</h2>
+  <p>Um alerta de honestidade clínica antes dos instrumentos: "baixa autoestima" <strong>não é diagnóstico</strong>. Não há um código para ela no DSM-5-TR (APA, 2023); o manual descreve quadros em que o desvalimento aparece como sintoma — depressão, transtorno de personalidade dependente, transtornos de personalidade narcisista — mas a autoestima deprecada enquanto padrão do cotidiano é uma <em>configuração subjetiva</em>, descrita pela tradição psicanalítica e pela pesquisa empírica. A tabela a seguir separa quatro estados que o discurso comum embaralha.</p>
+  <pdf:nextpage/>
+<table class="grid">
+    <tr><th style="width:34mm;">Dimensão</th><th>Autoestima deprecada</th><th>Depressão</th><th>Narcisismo de fome</th><th>Humildade saudável</th></tr>
+    <tr><td><strong>Veredito</strong></td><td>"Sou insuficiente."</td><td>"Sou insuficiente — e nada vai mudar."</td><td>"Preciso que me digam o contrário."</td><td>"Sou humano — há o que eu faço bem e o que não faço."</td></tr>
+    <tr><td><strong>Elogio</strong></td><td>Desliza; não entra no registro.</td><td>Nada entra; tudo é cinza.</td><td>Entra e evapora; exige reposição rápida.</td><td>Entra, é agradecido e arquivado.</td></tr>
+    <tr><td><strong>Erro</strong></td><td>Gruda: vira sentença sobre o ser.</td><td>Confirmam o caso já fechado.</td><td>Não é registrado (ou é projetado).</td><td>É registrado como fato, sem condenação.</td></tr>
+    <tr><td><strong>Funcionamento</strong></td><td>Funciona — e se cobra pelo custo.</td><td>Funcionamento cai (sono, apetite, vontade).</td><td>Funciona enquanto há plateia.</td><td>Funciona, com boas e más semanas.</td></tr>
+  </table>
+  <p class="small">Régua descritiva — não é instrumento de diagnóstico. O que decide o acionamento do material deste módulo é o <em>custo</em>: se a coluna da esquerda descreve dor recorrente, os instrumentos se aplicam. Se descrever anedonia persistente, sono e apetite alterados, desesperança — procure avaliação profissional; o módulo 02 (Depressão) e a ficha de abertura (CVV 188) valem aqui.</p>
+  <p class="summary"><strong>Em resumo:</strong> baixa autoestima é configuração subjetiva, não diagnóstico do DSM-5-TR (APA, 2023). A régua de quatro estados separa deprecada (veredito sem caso), depressiva (veredito + desesperança + funcionamento em queda), narcísica de fome (veredito dependente de plateia) e humilde saudável (registro de fato sem condenação). O critério é o custo.</p>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE II ==================== -->
+<section class="part">
+  <div class="num">II</div>
+  <h2>Reconhecer em si</h2>
+  <p>Os quatro instrumentos desta parte convertem teoria em dados pessoais. Eles não pedem interpretação — pedem <em>registro</em>. Faça-os antes da Parte III: os exercícios vão usar o que aqui você anotar. Como nos módulos anteriores, escreva no caderno, com data, e não corrija o que escrever enquanto registra.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento A — Diário do promotor interno</h2>
+  <p>Durante <strong>7 dias</strong>, registre cada episódio em que a voz crítica interna apareceu de forma nítida. Uma linha por episódio. A regra mais importante: <strong>transcreva a frase literal</strong>, sem traduzir, sem suavizar — o tribunal condena em palavras próprias, e é dessas palavras que o módulo vai precisar depois.</p>
+  <div class="meta">Tempo: 3 a 5 minutos por registro · Material: caderno ou a tabela abaixo copiada · Requer: nenhum preparo</div>
+  <table class="grid">
+    <tr><th style="width:16mm;">Dia</th><th>Frase literal do promotor</th><th style="width:30mm;">Gatilho (o que aconteceu antes)</th><th style="width:14mm;">Crueldade 0–10</th></tr>
+    <tr><td>1</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>2</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>3</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>4</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>5</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>6</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>7</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <p class="small">Crueldade 0–10: 0 = observação técnica ("isso pode melhorar"); 10 = condenação de ser ("sou uma decepção"). Você está medindo o <em>tom</em>, não o conteúdo.</p>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>Ao fim da semana, a maioria dos registrantes nota duas coisas: (1) o promotor tem <em>horários e lugares</em> — aparece mais no espelho, na fila do trabalho, depois de certas conversas; (2) as frases literais têm uma gramática repetida — poucas construções recicladas mil vezes. Essa repetição é a maior notícia do instrumento: uma voz que recita é uma voz <em>instalada</em>, não uma percepção.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>A voz crítica é automática — no momento em que ela fala, você não "a escuta": você <em>acredita</em>. Por isso o registro é retroativo: ao fim do dia, percorra os momentos de desconforto e pergunte "o que eu me disse ali?". A frase literal costuma voltar inteira.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento B — A balança de James</h2>
+  <p>O módulo usa a aritmética de James (1890/2007): autoestima = sucesso ÷ pretensões. Esta balança aplica a fórmula aos <strong>5 domínios</strong> que mais pesam no seu valor de si. Para cada domínio, dê duas notas de 0 a 10: quanto você <em>realmente consegue</em> (sucesso, com honestidade) e quanto você <em>exige de si</em> (pretensão, sem indulgência).</p>
+  <div class="meta">Tempo: 30 minutos · Material: caderno · Requer: nenhum preparo</div>
+  <table class="grid">
+    <tr><th style="width:34mm;">Domínio</th><th style="width:26mm;">Sucesso (0–10)</th><th style="width:26mm;">Pretensão (0–10)</th><th>Razão (S ÷ P)</th></tr>
+    <tr><td>Trabalho/estudo</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Corpo/aparência</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Vínculos afetivos</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Dinheiro/segurança</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>Caráter (quem eu devo ser)</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>Procure os dois padrões clássicos: (1) a <strong>coluna de pretensão inflada</strong> — domínios em que a pretensão é 9 ou 10 para qualquer sucesso possível (são eles que produzem razões abaixo de 0,5); (2) a <strong>pretensão vagante</strong> — domínios em que a exigência sobe sempre um degrau acima do êxito, o que James previa: a razão pode nunca ser maior que 1. O domínio com a pior razão não é o seu pior atributo — é o seu <em>denominador mais rígido</em>. Guarde esta frase; o exercício 11 vai usá-la.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Se todas as linhas parecerem igualmente péssimas, comece pelo domínio em que <em>outra pessoa</em> diria que você vai bem. A distância entre a sua nota e a que um colega honesto daria é exatamente o que o instrumento quer medir.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Instrumento C — Mapa das fontes de valor</h2>
+  <p>Onde está depositado o seu valor de si? Este mapa percorre as três fontes que a teoria do módulo distinguiu — aprovação (o outro valida), desempenho (o êxito valida) e posse (o que se tem valida) — e mede o <strong>concentração</strong> de cada uma. Para cada fonte, liste: de quem você busca essa validação, com que frequência, e o que acontece com o seu valor de si quando ela falta.</p>
+  <div class="meta">Tempo: 30 minutos · Material: caderno · Requer: nenhum preparo (melhor após o Instrumento B)</div>
+  <table class="grid">
+    <tr><th style="width:26mm;">Fonte</th><th>De quem/como busco</th><th>O que acontece com meu valor quando falta</th></tr>
+    <tr><td><strong>Aprovação</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Desempenho</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td><strong>Posse</strong></td><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <p>Relacionado a Fromm (1976/2002, p. 110): a coluna da direita mede a ansiedade estrutural de cada fonte. Valor depositado em posse oscila com a cotação; valor depositado em aprovação oscila com a plateia; valor depositado apenas em desempenho entra em colapso nas semanas ruins. A concentração em uma única fonte — em qualquer delas — é o dado relevante, não a escolha da fonte em si.</p>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>Quase sempre uma fonte concentra mais de metade do investimento. Esse é o seu <strong>grupo gerador</strong> — as situações que disparam o promotor do Instrumento A serão, na maioria, situações de ameaça a essa fonte específica. Cruze os dois instrumentos: cada frase literal do diário costuma ser a fala do valor de si quando a fonte dominante treme.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Releia o Instrumento A e pergunte para cada frase literal: "o que teria que existir para esta frase não doer?". A resposta revela a fonte: aprovação ("que ele me elogie"), desempenho ("que eu tenha feito melhor"), posse ("que eu tivesse o que ela tem").</p>
+  </div>
+</section>
+
+<section>
+  <h2>Instrumento D — Inventário ter × ser</h2>
+  <p>Com duas colunas, o inventário separa o que sustenta o seu valor. Na primeira, liste <strong>o que você tem</strong> que hoje sustenta seu valor de si (bens, cargos, reconhecimentos, relações status). Na segunda, liste <strong>o que você é</strong> que hoje sustenta seu valor de si (capacidades em exercício, modos de cuidado, uma história, um caráter em construção). Cinco itens por coluna, mínimos. Depois responda por escrito: se tudo da primeira coluna fosse retirado amanhã, o que restaria da segunda?</p>
+  <div class="meta">Tempo: 30 a 40 minutos · Material: caderno · Requer: Instrumento C (ajuda, não é pré-requisito)</div>
+  <table class="grid">
+    <tr><th>O que eu TENHO que sustenta meu valor</th><th>O que eu SOU que sustenta meu valor</th></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+    <tr><td>&nbsp;</td><td>&nbsp;</td></tr>
+  </table>
+  <div class="box">
+    <span class="label">O que esperar</span>
+    <p>A coluna da direita costuma ser a mais difícil — não porque a segunda lista seja curta, mas porque escrevê-la desperta o promotor ("isso não vale nada"). Registre a objeção também: ela é a frase literal de um episódio do Instrumento A, agora aplicada ao próprio inventário. O exercício 8 vai usá-la.</p>
+  </div>
+  <div class="box key">
+    <span class="label">Se travar</span>
+    <p>Comece pela pergunta de Fromm invertida: o que em você ninguém pode tirar com uma demissão, um término ou uma crise? Capacidades exercidas (cozinhar, ouvir, ensinar, cuidar) são o melhor ponto de partida — "em exercício" é o critério: o que você <em>faz</em>, não o que exibe.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE III ==================== -->
+<section class="part">
+  <div class="num">III</div>
+  <h2>Exercícios</h2>
+  <p>Catorze exercícios em três fases de dificuldade crescente. A Fase 1 nomeia o promotor e sua gramática; a Fase 2 articula teoria e registro — é onde a sentença começa a ser contradita; a Fase 3 testa a nova aritmética na vida real. Não pule fases: a graduação é parte do método. Faça um exercício por sessão de estudo, no máximo dois.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 1 — Nomear</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 1 · Nomear o promotor</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Partes I e II lidas</div>
+    <p><strong>Tarefa.</strong> Em uma página, escreva a sua própria definição de baixa autoestima — não a da apostila. Use pelo menos três dados concretos: uma frase literal do Diário do promotor (Instrumento A), uma razão da balança de James (Instrumento B) e uma fonte do Mapa (Instrumento C). Termine com uma frase que comece por "Nos meus registros, meu promotor é..."</p>
+    <p><strong>O que esperar.</strong> A primeira definição tende a ser um resumo genérico ("eu me cobro demais"). Reforce: sem dado concreto citado, não vale. A versão reescrita — com a frase literal transcrita, a razão anotada e a fonte nomeada — é a primeira sentença do tribunal <em>escrita por quem a sofre</em>, e isso muda a relação de forças.</p>
+    <p><strong>Se travar.</strong> Copie a frase literal mais frequente do Instrumento A e responda: em que dia ela apareceu, diante de que gatilho, com que nota de crueldade? Três respostas curtas já são uma definição de fato.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 2 · O diário lido</span>
+    <div class="meta">Tempo: 25 min · Material: caderno · Requer: Instrumento A completo</div>
+    <p><strong>Tarefa.</strong> Releia os 7 dias do Diário do promotor e responda por escrito: (a) qual gatilho se repetiu mais vezes?; (b) as frases literais — quantas construções diferentes existem de fato? Liste as três mais recorrentes; (c) em que horários e lugares a voz aparece mais; (d) a nota de crueldade média — e o episódio de nota máxima: o que tinha de especial nele?</p>
+    <p><strong>O que esperar.</strong> O item (b) costuma ser o mais revelador: sete dias de registro costumam produzir apenas duas ou três frases-molde. A repetição é a evidência de que a voz é <em>recitada</em>, não percebida — o primeiro passo para deixá-la de ser verdade e passar a ser objeto de estudo.</p>
+    <p><strong>Se travar.</strong> Agrupe as frases por verbo: as que começam por "eu sou", as que começam por "eu deveria", as que comparam ("todo mundo consegue..."). A distribuição já organiza o exercício 3.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 3 · Dicionário dos "tenho que"</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Exercício 2</div>
+    <p><strong>Tarefa.</strong> Construa o dicionário das suas exigências internas. Reúna todas as frases do tipo <em>"eu tenho que..."</em>, <em>"eu deveria..."</em>, <em>"uma pessoa como eu não pode..."</em> — dos registros do módulo e da memória recente. Cada verbete deve ter: a exigência, o castigo previsto pelo descumprimento, e de quem é a voz (quem, na sua história, dizia isso — ou algo funcionalmente equivalente). Mínimo de cinco verbetes.</p>
+    <p><strong>O que esperar.</strong> A coluna "de quem é a voz" raramente fica em branco — e frequentemente aparece mais de um nome (o módulo 03 mostrou o mesmo com o "Eu ruim" de Schor: vozes de época, reeditadas). É comum a exigência ter sido útil uma vez — proteger uma criança de uma crítica — e ter virado custo permanente no adulto.</p>
+    <p><strong>Se travar.</strong> Comece pelo castigo: escreva o que você teme que aconteça se falhar. O castigo nomeado costuma arrastar consigo a exigência que o gera.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 4 · A balança lida</span>
+    <div class="meta">Tempo: 25 min · Material: caderno · Requer: Instrumento B</div>
+    <p><strong>Tarefa.</strong> Releia a balança de James e responda: (a) qual domínio tem a pior razão (S ÷ P)?; (b) nesse domínio, a pretensão é específica (exigência definida, alcançável em graus) ou vagante (sobe sempre um degrau acima do êxito)?; (c) classifique cada pretensão na régua do módulo: <strong>bússola</strong> (admite graus e progresso) ou <strong>sentença</strong> (só admite perfeito ou condenado); (d) qual pretensão você defenderia que é legítima — e qual reconhece que é herança, não escolha?</p>
+    <p><strong>O que esperar.</strong> A resposta do item (b) para o pior domínio é, quase sempre, "vagante" — e essa descoberta muda o problema: não falta sucesso; sobra denominador. É a aritmética de James vista de dentro, com os seus números.</p>
+    <p><strong>Se travar.</strong> Compare as notas de pretensão com as de um colega honesto (ou imagine alguém que você admira sem idealizá-la): quantas exigências suas superam as que essa pessoa faria a si mesma?</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 5 · Inventário da herança</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: Exercício 3</div>
+    <p><strong>Tarefa.</strong> Freud descreve o super-eu como "monumento que recorda a anterior fraqueza e dependência do Eu" (FREUD, 1923/2011). Este exercício visita o monumento. Para cada exigência do dicionário do exercício 3, escreva: em que época da sua vida ela se instalou? Que situação a justificava então? O que ela custa agora? Três linhas por exigência, mínimo de três exigências visitadas.</p>
+    <p><strong>O que esperar.</strong> O objetivo não é julgar quem instalou a voz — é <em>datá-la</em>. Uma exigência datada deixa de ser lei da natureza e passa a ser artefato histórico: montada em um contexto, mantida por hábito, passível de revisão pelo adulto que agora escreve. Não force memórias precisas; a datação aproximada ("na escola primária", "na adolescência") já cumpre a função.</p>
+    <p><strong>Se travar.</strong> Trabalhe apenas com a exigência de castigo mais duro. Uma exigência datada já abre o inventário.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 2 — Articular</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 6 · O ideal em cartão</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: Exercícios 3 e 4</div>
+    <p><strong>Tarefa.</strong> O ideal do eu responde, silenciosamente, às perguntas do valor de si. Liste as três perguntas que o seu faz com mais frequência ("estou no nível que deveria?", "mereço este lugar?", "sou da altura das minhas pretensões?"). Para cada uma, escreva em um cartão (ou parágrafo): o ideal na versão bússola — a exigência expressa em <em>graus</em> ("estou mais perto do que no ano passado") — e o ideal na versão sentença — a exigência expressa em <em>veredito</em> ("ou você é, ou você não é").</p>
+    <p><strong>O que esperar.</strong> O exercício não pede para abolir o ideal — pede para mudar a função. Na releitura dos cartões, observe qual das duas versões soa mais familiar: a familiaridade com a versão sentença é a medida de quanto o tribunal domina a fala interna.</p>
+    <p><strong>Se travar.</strong> Pegue uma exigência do exercício 3 e pergunte: como seria cobrar isso de uma criança de 8 anos que você gosta? A versão gentil e em graus que você produzir é a versão bússola.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 7 · A sentença traduzida</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Exercícios 1 e 2</div>
+    <p><strong>Tarefa.</strong> Pegue as três frases literais mais recorrentes do seu diário e traduza cada uma em duas versões. Versão 1 — em <strong>fatos</strong>: o que aconteceu de fato, em tempo de verbo ("errei um slide", "não consegui ligar para minha amiga"). Versão 2 — em <strong>alcance</strong>: a condenação reescrita no tamanho real ("errei um slide e a apresentação foi bem avaliada"; "não liguei hoje; ligo amanhã"). Escreva as duas versões lado a lado, com data.</p>
+    <p><strong>O que esperar.</strong> A tradução não nega o fato — nega a <em>generalização</em>. O promotor opera por salto ("errei um slide" → "sou incapaz"); a tradução devolve cada evento ao seu tamanho. Klein chama a operação subjacente de reparação: cada tradução é um ato de restauração do registro — prova por prova, a contabilidade do valor volta ao balanço (KLEIN, 2023).</p>
+    <p><strong>Se travar.</strong> Comece pelo fato mais fácil — um episódio pequeno e recente. A tradução é mais honesta quando o evento é pequeno: o salto do promotor fica visível por inteiro.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 8 · Crueldade auditada</span>
+    <div class="meta">Tempo: 30 min · Material: caderno · Requer: Instrumento D</div>
+    <p><strong>Tarefa.</strong> Releia o Instrumento D e encontre a objeção do promotor à coluna do ser ("isso não vale nada", "qualquer um faz"). Faça o teste do amigo: se um amigo próximo tivesse escrito exatamente a mesma lista — as mesmas capacidades em exercício, os mesmos modos de cuidado —, o que você diria a ele? Escreva o seu comentário ao amigo, literalmente. Depois releia a objeção original e pergunte: são o mesmo julgamento, aplicado a pessoas diferentes?</p>
+    <p><strong>O que esperar.</strong> O teste expõe a bidirecionalidade descrita por McWilliams (2014, p. 203): a crítica crônica se dirige tanto a si quanto aos outros — e o módulo trabalha a hipótese de que ela é <em>uma</em> voz com dois alvos. O comentário escrito ao amigo é a primeira peça da Fase 2 em que a voz do módulo (não a do promotor) aparece por extenso no caderno. Guarde a página.</p>
+    <p><strong>Se travar.</strong> Se dizer algo gentil ao amigo parecer falso, escreva o comentário <em>técnico</em> que um bom colega faria: uma força, uma limitação, um próximo passo. Precisão também é cuidado.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 9 · Perfeccionismo: letra pequena</span>
+    <div class="meta">Tempo: 35 min · Material: caderno · Requer: seção 5 lida</div>
+    <p><strong>Tarefa.</strong> McWilliams distingue duas leituras do mesmo evento: sentir-se <em>"inerentemente fracassado"</em> ou <em>"um ser humano falho"</em> (McWILLIAMS, 2014, p. 203). Liste três falhas recentes suas (pequenas ou grandes). Para cada uma, escreva: a versão "fracasso inerente" como seu promotor a formulou; a versão "ser humano falho" no mesmo evento; e a diferença <em>prática</em> entre as duas — o que cada versão manda fazer amanhã.</p>
+    <p><strong>O que esperar.</strong> A versão "fracasso inerente" não manda fazer nada — manda se recolher. A versão "ser humano falho" manda corrigir, avisar, tentar de novo. A diferença prática é o critério do exercício: a leitura que produz um próximo passo é a que respeita a realidade do evento.</p>
+    <p><strong>Se travar.</strong> Comece por uma falha já resolvida, antiga e sem custo atual — a distância emocional torna as duas versões mais fáceis de escrever lado a lado.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 10 · Reescrita pelo colega interno</span>
+    <div class="meta">Tempo: 40 min · Material: caderno · Requer: Exercícios 7 e 8</div>
+    <p><strong>Tarefa.</strong> Você tem, nos exercícios 7 e 8, dois conjuntos de frases: as traduções em fatos e o comentário ao amigo. Reescreva agora a página mais cruel do seu Diário do promotor (a de nota máxima de crueldade) como se a escrevesse esse <em>colega interno</em> — o autor do comentário do exercício 8. Regras: em segunda pessoa ("você"), com os fatos do dia, sem elogio vazio, com um próximo passo concreto no final.</p>
+    <p><strong>O que esperar.</strong> A reescrita não substitui a voz do promotor — instala um segundo registro na mesma página. O objetivo do módulo não é silenciar o promotor (ele tem função de bússola quando retomada); é deixá-lo de ser <em>monólogo</em>. Duas vozes escritas, comparáveis na releitura, é o primeiro estado do plural interno.</p>
+    <p><strong>Se travar.</strong> Escreva primeiro três fatos do dia com hora. O tom do colega se instala pela matéria-prima factual, não pela intenção gentil.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Fase 3 — Integrar</h2>
+
+  <div class="box exercise">
+    <span class="label">Exercício 11 · Contrato de exigências</span>
+    <div class="meta">Tempo: 40 min · Material: caderno · Requer: Exercício 4</div>
+    <p><strong>Tarefa.</strong> Da balança de James, escolha as três pretensões classificadas como <strong>sentença</strong> no exercício 4. Para cada uma, redija um contrato de três linhas: (1) a exigência na versão atual, literal; (2) a versão renegociada — específica, em graus, alcançável ("entregar o trabalho com revisão dupla", e não "nunca errar"); (3) o critério de cumprimento — como você saberá, em fato, que a versão nova foi cumprida. Assine com data.</p>
+    <p><strong>O que esperar.</strong> Renegociar pretensão não é baixar a régua para nunca mais se exigir nada — é devolver à exigência a função de bússola (seção 2). O contrato funciona como os contratos do módulo 03 funcionaram com funções: escrito, datado, verificável. A releitura semanal dos contratos é parte do protocolo.</p>
+    <p><strong>Se travar.</strong> Comece pela pretensão do domínio com pior razão. Se a versão renegociada parecer "mole", compare-a com a exigência que você faria ao colega do exercício 8 — essa é a régua externa honesta.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 12 · Reunião das vozes</span>
+    <div class="meta">Tempo: 40 min · Material: caderno · Requer: Exercícios 5, 10 e 11</div>
+    <p><strong>Tarefa.</strong> Reúna as três vozes que o caderno revelou: <em>o promotor</em> (o que condena com frases-molde), <em>o monumento</em> (a voz herdada, datada no exercício 5, que repete a gramática de outro tempo) e <em>o colega</em> (a voz factual do exercício 10). Escreva um diálogo de uma página entre as três sobre o episódio de maior crueldade do seu diário. Regras: cada voz fala na sua língua; o colega não convence os outros — apenas registra fatos e propõe passos.</p>
+    <p><strong>O que esperar.</strong> A distinção promotor/monumento costuma aparecer sozinha na escrita: o promotor fala no presente ("você é"), o monumento fala no passado com autoridade emprestada ("uma pessoa de verdade não..."). Dar endereço e época às vozes — a mesma operação dos módulos anteriores — é o que as torna objetos de trabalho em vez de clima permanente.</p>
+    <p><strong>Se travar.</strong> Dê a cada voz no máximo três falas. Brevidade obriga cada voz ao essencial.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 13 · Protocolo de dois registros</span>
+    <div class="meta">Tempo: 10 min por dia, 14 dias · Material: caderno · Requer: Exercícios 7 e 10</div>
+    <p><strong>Tarefa.</strong> Por duas semanas, ao fim de cada dia, registre em duas colunas: <strong>Coluna 1 — Fatos</strong>: o que aconteceu, em tempo de verbo, sem adjetivos (mínimo de três itens por dia, incluindo itens neutros); <strong>Coluna 2 — Sentenças</strong>: toda frase de depreciação que apareceu durante o dia, transcrita literalmente. Regra do protocolo: <em>nenhuma sentença entra na coluna 1; nenhum fato entra na coluna 2</em>. Ao fim de cada semana, releia e escreva a proporção aproximada entre fatos neutros/positivos registrados e sentenças recorrentes.</p>
+    <p><strong>O que esperar.</strong> O protocolo equaliza a aritmética de James pelos dois lados: alimenta o numerador com fatos precisos (não elogios) e expõe o denominador como lista fechada de frases repetidas (não percepções). A maioria dos praticantes nota, na segunda semana, que as sentenças novas são raras — e que a coluna 1 contém dias inteiros que o promotor tinha descartado.</p>
+    <p><strong>Se travar.</strong> Se escrever fatos parecer presunção ("nada digno de nota aconteceu"), registre o que <em>foi feito</em>: café feito, e-mail enviado, caminhada, ligação atendida. Fato é o que aconteceu — não o que impressionou.</p>
+  </div>
+
+  <div class="box exercise">
+    <span class="label">Exercício 14 · Mapa final</span>
+    <div class="meta">Tempo: 45 min · Material: caderno completo · Requer: tudo o que veio antes</div>
+    <p><strong>Tarefa.</strong> Releia o caderno inteiro do módulo e escreva o mapa final: (a) o seu tribunal em três descrições — o promotor (frases-molde), o monumento (época e gramática), a sentença (a exigência central, agora na versão de contrato); (b) o que mudou e o que não mudou — com dados (proporções do protocolo, razões da balança, frases literais); (c) a resposta atual à pergunta da abertura: <em>"Que exigência interna eu jamais conseguiria cumprir — e quem, na minha história, me ensinou a esperar essa punição?"</em>; (d) o próximo passo concreto — um contrato em vigência, um protocolo mantido, uma voz nomeada.</p>
+    <p><strong>O que esperar.</strong> Compare este mapa com o exercício 1: a distância entre as duas definições é a medida real do módulo. Se a distância for pequena, releia os registros em uma semana — a consolidação às vezes acontece depois da página, não nela.</p>
+    <p><strong>Se travar.</strong> Responda apenas (c). Uma resposta honesta à pergunta da abertura, ancorada em dados, já é o mapa.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== PARTE IV ==================== -->
+<section class="part">
+  <div class="num">IV</div>
+  <h2>Aprofundar</h2>
+  <p>Leituras comentadas para quem quiser ir além deste módulo. Nenhuma é obrigatória; todas são verificáveis. Prefira, na ordem: as duas leituras de entrada, depois as teóricas.</p>
+</section>
+
+<pdf:nextpage/>
+<section>
+  <h2>Leituras comentadas</h2>
+  <ul class="refs">
+    <li><strong>McWILLIAMS, N. <em>Diagnóstico psicanalítico</em> (2014).</strong> A porta de entrada mais clara. O capítulo sobre a personalidade narcisista — onde estão as passagens citadas nas seções 1 e 5 — é a melhor síntese clínica em português acessível sobre a economia da autoestima: perfeccionismo, fome de reconhecimento, defesas. Leia depois da Parte III: cada parágrafo vai reconhecer seus registros.</li>
+    <li><strong>FROMM, E. <em>Ter ou ser?</em> (1976/2002).</strong> Leitura fluida e autônoma em relação ao resto da lista. O capítulo sobre os dois modos de existência ilumina o Instrumento D; a frase-registra ("se eu sou quem sou e não o que tenho...") sustenta a seção 6 inteira.</li>
+    <li><strong>FREUD, S. <em>O Eu e o Id</em> (1923/2011).</strong> O texto teórico central do módulo — denso. Leia a seção III (O Eu e o Super-Eu [Ideal do Eu]) com o exercício 5 feito: o "monumento" muda de natureza quando você datou as vozes próprias.</li>
+    <li><strong>KLEIN, M. <em>Amor, culpa e reparação e outros trabalhos</em> (2023).</strong> Para a dinâmica culpa-reparação que sustenta o exercício 7. O ensaio que dá título ao volume é a leitura mais direta; o artigo de 1940 sobre o luto amplia o quadro.</li>
+    <li><strong>NASIO, J.-D. (org.). <em>Lições sobre os 7 conceitos cruciais da psicanálise</em> (1989).</strong> A lição sobre o narcisismo (de Sylvie Le Poulichet) apresenta a evolução do conceito em Freud e Lacan em poucas páginas — bom mapa de entrada antes dos textos primários.</li>
+    <li><strong>SOWISLO, J. F.; ORTH, U. Does low self-esteem predict depression and anxiety? (2013).</strong> Artigo de acesso aberto (repositório dos autores) que sustenta a seção 7. Leia ao menos a introdução e a discussão: a distinção vulnerabilidade × cicatriz é uma das mais úteis da literatura contemporânea para o trabalho clínico.</li>
+    <li><strong>ORTH, U.; ROBINS, R. W. Is high self-esteem beneficial? (2022).</strong> A atualização da discussão em <em>American Psychologist</em>: benefícios documentados, limites do mito do elogio vazio, e o que a intervenção bem desenhada exige. Completa o quadro da seção 7.</li>
+    <li><strong>ROSENBERG, M. <em>Society and the adolescent self-image</em> (1965).</strong> O clássico que estabeleceu a medida da autoestima. Para quem trabalha com grupos, vale conhecer a escala — referência internacional, de uso livre em pesquisa — e a tese social do livro: a autoestima é instalada nas relações, e é nelas que se reequilibra.</li>
+  </ul>
+
+  <h3>Fontes clínicas e de proteção</h3>
+  <div class="box">
+    <span class="label">Se o desvalimento pesa demais</span>
+    <p>Sofrimento persistente, ideação de morte ou de suicídio: <strong>CVV — 188</strong> (ligação gratuita, 24 h, sigilo) ou chat em cvv.org.br. Uso de substâncias para suportar o dia, autodegradação, incapacidade crescente de trabalhar e cuidar de si: procure psicólogo(a) ou médico(a). Estudar sobre um padrão não substitui tratá-lo.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== SÍNTESE ==================== -->
+<section>
+  <div class="kicker">Síntese e revisão</div>
+  <h2>O que este módulo ensinou</h2>
+
+  <h3>O mapa do módulo</h3>
+  <div class="box">
+    <ul>
+      <li><strong>1.</strong> Autoimagem é o mapa; autoestima é o valor de quem o habita — "suficientemente bom" (Rosenberg, 1965); narcisismo é o investimento em si que, em toda estrutura, preserva a autoestima por defesas (McWilliams, 2014, p. 213).</li>
+      <li><strong>2.</strong> A aritmética de James (1890/2007): autoestima = sucesso ÷ pretensões. A baixa autoestima crônica é um denominador mantido alto — não um numerador condenado.</li>
+      <li><strong>3.</strong> A exigência interna tem endereço: o ideal do eu, instância que pode funcionar como bússola (graus, progresso) ou como promotor (perfeito ou condenado) (Laplanche e Pontalis, 2007).</li>
+      <li><strong>4.</strong> A inferioridade sentida é culpa disfarçada: condenação da instância crítica, não medida de valor (Freud, 1923/2011).</li>
+      <li><strong>5.</strong> O juiz é memória: o super-eu é o monumento da dependência infantil — a voz fala com a gramática de outro tempo (Freud, 1923/2011). Datar a voz é o primeiro passo da revisão.</li>
+      <li><strong>6.</strong> O elogio não entra porque o crítico trabalha com recusa de registro (Klein, 2023). A reparação — registrar o fato que contradiz a sentença — é o caminho de volta.</li>
+      <li><strong>7.</strong> O perfeccionismo apaga a diferença entre falha humana e fracasso inerente, e a crítica crônica é bidirecional (McWilliams, 2014, p. 203).</li>
+      <li><strong>8.</strong> O valor ancorado no que se tem oscila como portfólio; o valor ancorado no que se é não depende da perda para existir (Fromm, 1976/2002, p. 110). E a pesquisa confirma o custo: baixa autoestima antecipa a depressão (Sowislo e Orth, 2013; Orth e Robins, 2022).</li>
+    </ul>
+  </div>
+
+  <h3>Dez perguntas de revisão</h3>
+  <p class="small">Responda por escrito, sem consultar o texto. Depois confira as chaves. Se errar duas ou mais, releia a seção indicada na chave — não a resposta.</p>
+  <ol>
+    <li>Distinga autoestima, autoimagem e narcisismo, com uma frase para cada.</li>
+    <li>Explique a fórmula de James e por que êxito real e desvalimento crônico podem conviver.</li>
+    <li>O que é o ideal do eu e qual a diferença entre a versão bússola e a versão sentença?</li>
+    <li>Por que Freud descreve a inferioridade sentida como culpa disfarçada?</li>
+    <li>O que significa dizer que o super-eu é um "monumento"?</li>
+    <li>Por que o elogio "desliza" na autoestima deprecada — qual é o mecanismo segundo Klein?</li>
+    <li>Quais as duas leituras de um fracasso segundo McWilliams, e qual a diferença prática entre elas?</li>
+    <li>Por que a crítica crônica é descrita como bidirecional?</li>
+    <li>Como Fromm explica a ansiedade do valor ancorado no ter?</li>
+    <li>O que a meta-análise de Sowislo e Orth (2013) concluiu sobre vulnerabilidade e cicatriz?</li>
+  </ol>
+
+  <h3>Chaves de verificação</h3>
+  <ol class="small refs">
+    <li>Autoimagem: o retrato descritivo de si. Autoestima: o valor afetivo de quem habita o retrato — "suficientemente bom". Narcisismo: o investimento em si, presente em toda estrutura, função de preservar a autoestima. (Seção 1)</li>
+    <li>Autoestima = sucesso ÷ pretensões; se a pretensão sobe sempre um degrau acima do êxito, a razão nunca passa de 1 — a vida pode ser objetivamente boa e a conta, condenatória. (Seção 1)</li>
+    <li>Ideal do eu: instância interna do que se deveria ser. Bússola: admite graus e progresso. Sentença: só admite perfeito ou condenado. (Seção 2)</li>
+    <li>Porque se baseia na tensão entre o Eu e o ideal do Eu — é condenação da instância crítica, não dado de realidade. (Seção 3)</li>
+    <li>Recorda a anterior fraqueza e dependência do Eu: a voz interna tem a gramática e a época em que ninguém podia contradizê-la. (Seção 3)</li>
+    <li>Pelo crítico de recusa de registro: nenhuma prova de valor é contabilizada; a culpa se alimenta de si. (Seção 4)</li>
+    <li>Fracasso inerente ("eu sou") × ser humano falho ("eu falhei"): a primeira manda recolher-se; a segunda manda corrigir e tentar de novo. (Seção 5)</li>
+    <li>Porque é uma só voz com dois alvos: a mesma régua de sentença se aplica a si e aos próximos. (Seção 5)</li>
+    <li>Porque tudo que se tem pode ser perdido; o medo da perda é estrutural ao modo ter — e a autoestima-cotização oscila com ele. (Seção 6)</li>
+    <li>Que o modelo da vulnerabilidade prevalece para a depressão: o efeito da autoestima sobre a depressão futura é maior que o inverso — baixa autoestima vai na frente, não apenas atrás. (Seção 7)</li>
+  </ol>
+
+  <div class="box key">
+    <span class="label">A pergunta da abertura, relida</span>
+    <p><em>"Que exigência interna eu jamais conseguiria cumprir — e quem, na minha história, me ensinou a esperar essa punição?"</em> Depois de 14 exercícios, a pergunta mudou de natureza: a exigência é agora um contrato renegociado, e o "quem" tem nome, época e gramática. A pergunta continua válida; a resposta, a partir de agora, é mantida em dia pelo caderno.</p>
+  </div>
+</section>
+
+<pdf:nextpage/>
+<!-- ==================== REFERÊNCIAS ==================== -->
+<section>
+  <div class="kicker">Referências</div>
+  <h2>Fontes de referência</h2>
+  <ul class="refs">
+    <li>AMERICAN PSYCHIATRIC ASSOCIATION. <em>Manual diagnóstico e estatístico de transtornos mentais: DSM-5-TR</em>. Tradução Maria Izabel Azevedo et al. Porto Alegre: Artmed, 2023.</li>
+    <li>FROMM, E. <em>Ter ou ser?</em> Tradução Isabel Fraga. Lisboa: Editorial Presença, 2002. Original de 1976.</li>
+    <li>FREUD, S. O Eu e o Id, "Autobiografia" e outros textos (1923-1925). Tradução Paulo César de Souza. São Paulo: Companhia das Letras, 2011. (Obras completas, v. 16).</li>
+    <li>JAMES, W. <em>The principles of psychology</em>. Vol. 1. New York: Henry Holt, 1890.</li>
+    <li>KLEIN, M. <em>Amor, culpa e reparação e outros trabalhos (1921-1945)</em>. Tradução André Cardoso; coordenação Elias M. da Rocha Barros. Rio de Janeiro: Ubu; Imago, 2023.</li>
+    <li>LAPLANCHE, J.; PONTALIS, J.-B. <em>Vocabulário da psicanálise</em>. São Paulo: Martins Fontes, 2007.</li>
+    <li>McWILLIAMS, N. <em>Diagnóstico psicanalítico: estrutura de personalidade e processo psicoterápico</em>. 2. ed. Porto Alegre: Artmed, 2014.</li>
+    <li>NASIO, J.-D. (org.). <em>Lições sobre os 7 conceitos cruciais da psicanálise</em>. Tradução Vera Ribeiro. Rio de Janeiro: Jorge Zahar, 1989.</li>
+    <li>ORTH, U.; ROBINS, R. W. Is high self-esteem beneficial? Revisiting a classic question. <em>American Psychologist</em>, v. 77, n. 1, p. 5-17, 2022. DOI 10.1037/amp0000922.</li>
+    <li>ROSENBERG, M. <em>Society and the adolescent self-image</em>. Princeton: Princeton University Press, 1965.</li>
+    <li>SOWISLO, J. F.; ORTH, U. Does low self-esteem predict depression and anxiety? A meta-analysis of longitudinal studies. <em>Psychological Bulletin</em>, v. 139, n. 1, p. 213-240, 2013. DOI 10.1037/a0028931.</li>
+  </ul>
+
+  <h3>Notas de método</h3>
+  <p class="small">Citações extraídas diretamente das obras: Freud (1923/2011, extratos verificados na edição Cia. das Letras v. 16; citação por ano do texto, sem página impressa extraível), Fromm (2002, p. 29 e p. 110, edição Presença), McWilliams (2014, p. 203 e p. 213, edição impressa Artmed), Klein (2023, artigo de 1940; citação por artigo, sem página impressa extraível), Laplanche e Pontalis (2007, verbete Ideal do eu), Nasio (1989, lição sobre narcisismo). Dados de pesquisa: James (1890/2007), Rosenberg (1965), Sowislo e Orth (2013), Orth e Robins (2022). O caso da abertura é composto com fins didáticos: não descreve pessoa real, e qualquer semelhança é coincidência. Nenhum conteúdo deste módulo constitui diagnóstico, prescrição ou substituição de atendimento profissional.</p>
+</section>
+
+</body>
+</html>
